@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-41 resources. Updated 2026-11-28.
+47 resources. Updated 2026-11-29.
 
 ## Start here
 
@@ -120,6 +120,16 @@ Turns instructions and examples into reusable prefixes, adapters, and encoded in
 
 [Published paper](https://aclanthology.org/2023.acl-long.631/) · [Paper](https://arxiv.org/abs/2212.10315) · [Research profile](https://weightspaceprogramming.tech/research/hint/)
 
+### [Generative Adapter: Contextualizing Language Models in Parameters with A Single Forward Pass](https://proceedings.iclr.cc/paper_files/paper/2025/hash/447708674d7f30492ca5338b36b07d0c-Abstract-Conference.html)
+
+Tong Chen, Hao Fang, Patrick Xia, Xiaodong Liu, Benjamin Van Durme, Luke Zettlemoyer, Jianfeng Gao, Hao Cheng.
+
+ICLR 2025 · 2024-11-08
+
+Generative Adapter turns document passages, demonstrations or conversation history into low-rank adapters for a frozen language model. On StreamingQA with 512 tokens of context, Mistral-7B scored 51.5 F1 with the adapter and 47.2 with in-context prompting.
+
+[Published paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/447708674d7f30492ca5338b36b07d0c-Abstract-Conference.html) · [Full text](https://arxiv.org/html/2411.05877v1) · [Code](https://github.com/chentong0/generative-adapter) · [Research profile](https://weightspaceprogramming.tech/research/generative-adapter/)
+
 ### [Text-to-LoRA: Instant Transformer Adaption](https://proceedings.mlr.press/v267/charakorn25a.html)
 
 Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange.
@@ -159,6 +169,26 @@ EMNLP 2026 System Demonstrations · 2026-09-03
 Compiles a function description into a reusable local program by generating training examples and optimizing an adapter.
 
 [Paper](https://aclanthology.org/2026.emnlp-demos.78/) · [Code](https://github.com/programasweights/compile-by-training) · [Original full text](https://arxiv.org/html/2609.04199v1) · [Research profile](https://weightspaceprogramming.tech/research/compile-by-training/)
+
+### [program-as-weights-github (independent reimplementation)](https://github.com/NatBrian/program-as-weights-github)
+
+NatBrian.
+
+GitHub · 2026-07-13
+
+NatBrian reimplements Program-as-Weights for tasks on GitHub issues and pull requests. A .pawgh directory stores the text program and adapter. Qwen3-0.6B loads them to process new inputs offline.
+
+[Code](https://github.com/NatBrian/program-as-weights-github) · [PAW citation](https://github.com/NatBrian/program-as-weights-github/blob/19f8d877de1fe0c6f1e6e70b3293387f6488b9f6/CITATION.cff) · [Research profile](https://weightspaceprogramming.tech/research/paw-github-functions/)
+
+### [Frames2LoRA: Parametric Video Internalization for Vision-Language Models](https://arxiv.org/abs/2606.04351)
+
+Manan Suri, Sarvesh Baskar, Dinesh Manocha.
+
+arXiv · 2026-06-03
+
+Frames2LoRA stores a video in a reusable LoRA adapter for a vision-language model. A frozen SmolVLM2 encodes the frames. A Perceiver hypernetwork converts its layer activations into LoRA weights.
+
+[Paper](https://arxiv.org/abs/2606.04351) · [Full text](https://arxiv.org/html/2606.04351v2) · [Code](https://github.com/frames2lora/Frames2LoRA) · [Research profile](https://weightspaceprogramming.tech/research/frames2lora/)
 
 ### [Video-as-Weights: Compiling a Video Once into Parametric and Token Memory](https://arxiv.org/abs/2611.28221)
 
@@ -322,6 +352,16 @@ Uses a multimodal LLM editor to diagnose repetitive thinking in vision-language 
 
 [Paper](https://arxiv.org/abs/2611.25257) · [Full text](https://arxiv.org/html/2611.25257v1) · [Research profile](https://weightspaceprogramming.tech/research/keel/)
 
+### [Auto Weight-Space Programming (Part 1): Defining the Problem and Initial Experiments](https://atharva-naik.github.io/blog/awsp-part-1/)
+
+Atharva Naik, Emmy Liu, Varun Gangal.
+
+Auto Weight-Space Programming · 2026-11
+
+Can a language model read its own weights? A trained Qwen3.5-4B reader identifies the tokens a neuron promotes from 128 of its weight coordinates. Naik, Liu and Gangal trained a rank-32 LoRA on 64,000 examples. Each test item pairs an unseen neuron with four candidate token lists. The reader chose the correct list for 998 of 1,000 held-out items. Shuffling the coordinate values cut accuracy to 26.3%, with 25% expected by chance.
+
+[Original article](https://atharva-naik.github.io/blog/awsp-part-1/) · [Code](https://github.com/atharva-naik/auto-weight-space-programming/tree/blog-part1) · [Model checkpoints](https://huggingface.co/atharva-naik-1/awsp-readers) · [Data and experiment artifacts](https://huggingface.co/datasets/atharva-naik-1/awsp-neuron-reading) · [Research profile](https://weightspaceprogramming.tech/research/auto-weight-space-programming/)
+
 ## Replications, criticism and responses
 
 ### [The 'Astra can read and write weights to improve Qwen' post is misleading](https://honnibal.dev/blog/astra-read-write-misleading)
@@ -404,7 +444,27 @@ This study compares an agent writing weights, LoRA fine-tuning and LoRA trained 
 
 [Paper](https://doi.org/10.5281/zenodo.24530420) · [Full text](https://puneetbajaj.dev/papers/compile-learn-or-both/) · [Code](https://github.com/Puneet-Bajaj-IITM/wsp-vs-lora) · [Research profile](https://weightspaceprogramming.tech/research/compile-learn-or-both/)
 
+### [Weight-space programming: an open replication of Takehi et al. (2026), plus a bias weight-surgery experiment](https://github.com/SolshineCode/weight-space-programming-replication)
+
+Caleb DeLeeuw.
+
+GitHub · 2026-11-28
+
+Caleb DeLeeuw tested the original Sparks weight edit and a new Fable 5.2 edit on the same 500 math problems. With one answer per problem, the unedited model solved 36/500, the reconstructed patch solved 244/500 and the new edit solved 284/500.
+
+[Code](https://github.com/SolshineCode/weight-space-programming-replication) · [Data and experiment artifacts](https://github.com/SolshineCode/weight-space-programming-replication/blob/cd345e2615f9d7f4e5ec27227a1259f0de9c8c33/docs/headline_numbers.json) · [Research profile](https://weightspaceprogramming.tech/research/sparks-math-replication/)
+
 ## Tutorials, tools and collections
+
+### [Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing](https://zenodo.org/records/24578746)
+
+Shahzeb Khoso.
+
+Zenodo · 2026-11-27
+
+Shahzeb Khoso surveys 15 November 2026 arXiv studies in which language models read, write or edit network weights after the Sparks essay. The review groups experiments by operation, target network size and feedback available to the language model.
+
+[Paper](https://zenodo.org/records/24578746) · [Project](https://mrshahzebkhoso.github.io/weight-space-programming-review/) · [Curated collection](https://github.com/MrShahzebKhoso/Awesome-Weight-Space-Programming) · [Research profile](https://weightspaceprogramming.tech/research/weight-space-scoping-review/)
 
 ### [Weight-Space Programming — From Neural Programs to Qwen Repair](https://az9713.github.io/weight-space-programming/weight-space-programming-tutorial.html)
 

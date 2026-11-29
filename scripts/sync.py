@@ -15,8 +15,9 @@ GROUPS = [
         "fast-weight-memories", "a-neural-compiler", "thinking-like-transformers", "tracr", "spec2weights",
     ]),
     ("Trained compilers and weight generators", [
-        "hypernetworks", "hypter", "hypertuning", "hint", "text-to-lora",
-        "code-to-lora", "program-as-weights", "compile-by-training", "video-as-weights", "latent-merger",
+        "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
+        "code-to-lora", "program-as-weights", "compile-by-training", "paw-github-functions",
+        "frames2lora", "video-as-weights", "latent-merger",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -24,25 +25,33 @@ GROUPS = [
         "interpretable-weight-space-programming", "weightbench", "zero-shot-structured-data",
         "weight-space-tractor-control", "weight-space-diffusion-editing",
         "weight-space-without-transformers", "weightcode", "language-models-rewrite-own-weights", "keel",
+        "auto-weight-space-programming",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
         "weight-reading-audit", "sparks-response-to-comments", "replicating-weight-space-programming",
-        "blind-weight-editing", "compile-learn-or-both",
+        "blind-weight-editing", "compile-learn-or-both", "sparks-math-replication",
     ]),
     ("Tutorials, tools and collections", [
-        "wsp-visual-tutorial", "wsp-agent-harnesses", "awesome-wsp-boom5426", "awesome-wsp-brighterr",
+        "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
+        "awesome-wsp-boom5426", "awesome-wsp-brighterr",
     ]),
 ]
 
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
-    "spec2weights": "construction",
-    "video-as-weights": "construction",
-    "latent-merger": "execution",
-    "blind-weight-editing": "execution",
-    "compile-learn-or-both": "execution",
+    "paw-github-functions": ("execution",),
+    "generative-adapter": ("execution",),
+    "frames2lora": ("construction",),
+    "sparks-math-replication": ("execution",),
+    "weight-space-scoping-review": ("construction",),
+    "auto-weight-space-programming": ("training", "execution"),
+    "spec2weights": ("construction",),
+    "video-as-weights": ("construction",),
+    "latent-merger": ("execution",),
+    "blind-weight-editing": ("execution",),
+    "compile-learn-or-both": ("execution",),
 }
 
 
@@ -100,9 +109,8 @@ def markdown(data):
         for entry_id in ids:
             entry = entries[entry_id]
             primary = next((link for link in entry["links"] if link["kind"] == "paper"), entry["links"][0])
-            description = entry["en"]["summary"]
-            if entry_id in ENTRY_DETAILS:
-                description += " " + entry["en"][ENTRY_DETAILS[entry_id]]
+            fields = ("summary", *ENTRY_DETAILS.get(entry_id, ()))
+            description = " ".join(entry["en"][field] for field in fields)
             text.extend([
                 f"### [{entry['title']}]({primary['url']})",
                 "",

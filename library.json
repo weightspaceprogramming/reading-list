@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "entries": [
     {
       "id": "hypernetworks",
@@ -1915,6 +1915,275 @@
       ],
       "featured": false,
       "bibtex": "@misc{compile-learn-or-both,\n  title = {{Compile, Learn, or Both? When Weight-Space Programming Helps, What It Breaks, and Why Combining It with LoRA Matters}},\n  author = {Bajaj, Puneet},\n  year = {2026},\n  date = {2026-11-25},\n  publisher = {Zenodo},\n  version = {1.1.2},\n  doi = {10.5281/zenodo.24530420},\n  url = {https://doi.org/10.5281/zenodo.24530420}\n}\n"
+    },
+    {
+      "id": "paw-github-functions",
+      "title": "program-as-weights-github (independent reimplementation)",
+      "authors": [
+        "NatBrian"
+      ],
+      "date": "2026-07-13",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter",
+        "program"
+      ],
+      "en": {
+        "summary": "NatBrian reimplements Program-as-Weights for tasks on GitHub issues and pull requests.",
+        "construction": "A frozen compiler reads a task description and a text program. A learned mapper turns its hidden states into LoRA weights.",
+        "training": "Training updates the compiler’s prefix, the mapper and its shared LoRA bases. Both language models stay frozen.",
+        "execution": "A .pawgh directory stores the text program and adapter. Qwen3-0.6B loads them to process new inputs offline."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/NatBrian/program-as-weights-github",
+          "kind": "code"
+        },
+        {
+          "label": "PAW citation",
+          "url": "https://github.com/NatBrian/program-as-weights-github/blob/19f8d877de1fe0c6f1e6e70b3293387f6488b9f6/CITATION.cff",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{paw-github-functions,\n  title = {{program-as-weights-github (independent reimplementation)}},\n  author = {{NatBrian}},\n  year = {2026},\n  date = {2026-07-13},\n  url = {https://github.com/NatBrian/program-as-weights-github}\n}\n"
+    },
+    {
+      "id": "generative-adapter",
+      "title": "Generative Adapter: Contextualizing Language Models in Parameters with A Single Forward Pass",
+      "authors": [
+        "Tong Chen",
+        "Hao Fang",
+        "Patrick Xia",
+        "Xiaodong Liu",
+        "Benjamin Van Durme",
+        "Luke Zettlemoyer",
+        "Jianfeng Gao",
+        "Hao Cheng"
+      ],
+      "date": "2024-11-08",
+      "kind": "paper",
+      "venue": "ICLR 2025",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Generative Adapter turns document passages, demonstrations or conversation history into low-rank adapters for a frozen language model.",
+        "construction": "The generator reads each context chunk in one forward pass and produces adapter weights.",
+        "training": "The generator learns through next-token prediction while the base model stays frozen.",
+        "execution": "On StreamingQA with 512 tokens of context, Mistral-7B scored 51.5 F1 with the adapter and 47.2 with in-context prompting."
+      },
+      "links": [
+        {
+          "label": "Published paper",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/447708674d7f30492ca5338b36b07d0c-Abstract-Conference.html",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2411.05877v1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/chentong0/generative-adapter",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{generative-adapter,\n  title = {{Generative Adapter: Contextualizing Language Models in Parameters with A Single Forward Pass}},\n  author = {Chen, Tong and Fang, Hao and Xia, Patrick and Liu, Xiaodong and Van Durme, Benjamin and Zettlemoyer, Luke and Gao, Jianfeng and Cheng, Hao},\n  year = {2025},\n  booktitle = {The Thirteenth International Conference on Learning Representations},\n  url = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/447708674d7f30492ca5338b36b07d0c-Abstract-Conference.html}\n}\n"
+    },
+    {
+      "id": "frames2lora",
+      "title": "Frames2LoRA: Parametric Video Internalization for Vision-Language Models",
+      "authors": [
+        "Manan Suri",
+        "Sarvesh Baskar",
+        "Dinesh Manocha"
+      ],
+      "date": "2026-06-03",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Frames2LoRA stores a video in a reusable LoRA adapter for a vision-language model.",
+        "construction": "A frozen SmolVLM2 encodes the frames. A Perceiver hypernetwork converts its layer activations into LoRA weights.",
+        "training": "The hypernetwork learns by predicting response tokens while the vision-language model stays frozen.",
+        "execution": "The same model loads the adapter to answer new questions or caption the video without reading the frames again."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.04351",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2606.04351v2",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/frames2lora/Frames2LoRA",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{frames2lora,\n  title = {{Frames2LoRA: Parametric Video Internalization for Vision-Language Models}},\n  author = {Suri, Manan and Baskar, Sarvesh and Manocha, Dinesh},\n  year = {2026},\n  eprint = {2606.04351},\n  archivePrefix = {arXiv},\n  date = {2026-06-03},\n  url = {https://arxiv.org/abs/2606.04351}\n}\n"
+    },
+    {
+      "id": "sparks-math-replication",
+      "title": "Weight-space programming: an open replication of Takehi et al. (2026), plus a bias weight-surgery experiment",
+      "authors": [
+        "Caleb DeLeeuw"
+      ],
+      "date": "2026-11-28",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Caleb DeLeeuw tested the original Sparks weight edit and a new Fable 5.2 edit on the same 500 math problems.",
+        "construction": "DeLeeuw reconstructed the original Qwen3.5-0.8B patch. Fable 5.2 produced a second edit with ten forward passes.",
+        "execution": "With one answer per problem, the unedited model solved 36/500, the reconstructed patch solved 244/500 and the new edit solved 284/500."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/SolshineCode/weight-space-programming-replication",
+          "kind": "code"
+        },
+        {
+          "label": "Data and experiment artifacts",
+          "url": "https://github.com/SolshineCode/weight-space-programming-replication/blob/cd345e2615f9d7f4e5ec27227a1259f0de9c8c33/docs/headline_numbers.json",
+          "kind": "dataset"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{sparks-math-replication,\n  title = {{Weight-space programming: an open replication of Takehi et al. (2026), plus a bias weight-surgery experiment}},\n  author = {DeLeeuw, Caleb},\n  year = {2026},\n  date = {2026-11-28},\n  url = {https://github.com/SolshineCode/weight-space-programming-replication}\n}\n"
+    },
+    {
+      "id": "weight-space-scoping-review",
+      "title": "Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing",
+      "authors": [
+        "Shahzeb Khoso"
+      ],
+      "date": "2026-11-27",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [],
+      "en": {
+        "summary": "Shahzeb Khoso surveys 15 November 2026 arXiv studies in which language models read, write or edit network weights after the Sparks essay.",
+        "construction": "The review groups experiments by operation, target network size and feedback available to the language model."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24578746",
+          "kind": "paper"
+        },
+        {
+          "label": "Project",
+          "url": "https://mrshahzebkhoso.github.io/weight-space-programming-review/",
+          "kind": "source"
+        },
+        {
+          "label": "Curated collection",
+          "url": "https://github.com/MrShahzebKhoso/Awesome-Weight-Space-Programming",
+          "kind": "guide"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-space-scoping-review,\n  title = {{Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing}},\n  author = {Khoso, Shahzeb},\n  year = {2026},\n  doi = {10.5281/zenodo.24578746},\n  publisher = {Zenodo},\n  date = {2026-11-27},\n  url = {https://zenodo.org/records/24578746}\n}\n"
+    },
+    {
+      "id": "auto-weight-space-programming",
+      "title": "Auto Weight-Space Programming (Part 1): Defining the Problem and Initial Experiments",
+      "authors": [
+        "Atharva Naik",
+        "Emmy Liu",
+        "Varun Gangal"
+      ],
+      "date": "2026-11",
+      "kind": "article",
+      "venue": "Auto Weight-Space Programming",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "read"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Can a language model read its own weights? A trained Qwen3.5-4B reader identifies the tokens a neuron promotes from 128 of its weight coordinates.",
+        "training": "Naik, Liu and Gangal trained a rank-32 LoRA on 64,000 examples. Each test item pairs an unseen neuron with four candidate token lists.",
+        "execution": "The reader chose the correct list for 998 of 1,000 held-out items. Shuffling the coordinate values cut accuracy to 26.3%, with 25% expected by chance."
+      },
+      "links": [
+        {
+          "label": "Original article",
+          "url": "https://atharva-naik.github.io/blog/awsp-part-1/",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/atharva-naik/auto-weight-space-programming/tree/blog-part1",
+          "kind": "code"
+        },
+        {
+          "label": "Model checkpoints",
+          "url": "https://huggingface.co/atharva-naik-1/awsp-readers",
+          "kind": "model"
+        },
+        {
+          "label": "Data and experiment artifacts",
+          "url": "https://huggingface.co/datasets/atharva-naik-1/awsp-neuron-reading",
+          "kind": "dataset"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{auto-weight-space-programming,\n  title = {{Auto Weight-Space Programming}},\n  author = {Naik, Atharva and Liu, Emmy and Gangal, Varun},\n  year = {2026},\n  howpublished = {Blog series},\n  note = {Part 1: Defining the Problem and Initial Experiments},\n  url = {https://atharva-naik.github.io/blog/awsp/}\n}\n"
     }
   ]
 }
