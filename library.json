@@ -2156,9 +2156,9 @@
         "adapter"
       ],
       "en": {
-        "summary": "Can a language model read its own weights? A trained Qwen3.5-4B reader identifies the tokens a neuron promotes from 128 of its weight coordinates.",
+        "summary": "Given 128 weight coordinates from a Qwen3.5-4B neuron, a trained reader identifies the tokens that slice promotes and suppresses.",
         "training": "Naik, Liu and Gangal trained a rank-32 LoRA on 64,000 examples. Each test item pairs an unseen neuron with four candidate token lists.",
-        "execution": "The reader chose the correct list for 998 of 1,000 held-out items. Shuffling the coordinate values cut accuracy to 26.3%, with 25% expected by chance."
+        "execution": "After subtracting each list’s score with the weights hidden, the reader chose correctly on 998 of 1,000 items. Shuffling the values cut accuracy to 26.3%, against 25% by chance."
       },
       "links": [
         {

@@ -358,7 +358,7 @@ Atharva Naik, Emmy Liu, Varun Gangal.
 
 Auto Weight-Space Programming · 2026-11
 
-Can a language model read its own weights? A trained Qwen3.5-4B reader identifies the tokens a neuron promotes from 128 of its weight coordinates. Naik, Liu and Gangal trained a rank-32 LoRA on 64,000 examples. Each test item pairs an unseen neuron with four candidate token lists. The reader chose the correct list for 998 of 1,000 held-out items. Shuffling the coordinate values cut accuracy to 26.3%, with 25% expected by chance.
+Given 128 weight coordinates from a Qwen3.5-4B neuron, a trained reader identifies the tokens that slice promotes and suppresses. Naik, Liu and Gangal trained a rank-32 LoRA on 64,000 examples. Each test item pairs an unseen neuron with four candidate token lists. After subtracting each list’s score with the weights hidden, the reader chose correctly on 998 of 1,000 items. Shuffling the values cut accuracy to 26.3%, against 25% by chance.
 
 [Original article](https://atharva-naik.github.io/blog/awsp-part-1/) · [Code](https://github.com/atharva-naik/auto-weight-space-programming/tree/blog-part1) · [Model checkpoints](https://huggingface.co/atharva-naik-1/awsp-readers) · [Data and experiment artifacts](https://huggingface.co/datasets/atharva-naik-1/awsp-neuron-reading) · [Research profile](https://weightspaceprogramming.tech/research/auto-weight-space-programming/)
 
