@@ -4,13 +4,13 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-47 resources. Updated 2026-11-29.
+47 resources. Updated 2026-11-30.
 
 ## Start here
 
 - [How neural networks represent programs](https://weightspaceprogramming.tech/learn/how-neural-networks-represent-programs/) — concepts and concrete examples.
 - [Compare construction methods](https://weightspaceprogramming.tech/learn/comparing-methods/) — construction inputs, training, saved artifacts and execution.
-- [Choose a reading path](https://weightspaceprogramming.tech/learn/reading-paths/) — routes through the literature.
+- [Choose a reading path](https://weightspaceprogramming.tech/learn/reading-paths/).
 - [Research history](https://weightspaceprogramming.tech/history/) — contributions, dates and original sources.
 - [Build a reusable neural function](https://weightspaceprogramming.tech/build/reusable-neural-function/) — a Program-as-Weights example with a [playground](https://programasweights.com/playground).
 - [Code and implementations](https://weightspaceprogramming.tech/build/code-and-implementations/) — Python examples, original experiment repositories, models and setup instructions.
@@ -74,7 +74,7 @@ Soumik Bhattacharjee, Musa Tur Farazi, Md Nasir Uddin, Tishna Sabrina, Chowdhury
 
 arXiv · 2026-11-25
 
-A language model writes the weights of a small network from a specification. A certificate proves which inputs it handles exactly in float32. The writer produces Python that sets the weights. Section 2 cites Program-as-Weights for compiling fuzzy functions.
+A language model writes the weights of a small network from a specification. A certificate proves which inputs it handles exactly in float32. PAW compiles natural-language descriptions of fuzzy functions. In Spec2Weights, the language model writes Python that sets a network’s weights from an exact specification.
 
 [Paper](https://arxiv.org/abs/2611.34711) · [Full text](https://arxiv.org/html/2611.34711v1) · [PAW citation](https://arxiv.org/html/2611.34711v1#S2.SS0.SSS0.Px1.p1) · [Research profile](https://weightspaceprogramming.tech/research/spec2weights/)
 
@@ -196,7 +196,7 @@ Wentao Zhang, Ian Miao, Chen Qu, Bill Bi, Donna Schut, Yuntian Deng, Yale Song.
 
 arXiv · 2026-11-20
 
-A compiler watches a video once and generates LoRA weights and optional prefix tokens for a frozen vision-language model. Section 3.1 credits Program-as-Weights as the inspiration for the compiler and interpreter. Here the compiler reads a video before seeing any question.
+A compiler watches a video once and generates LoRA weights and optional prefix tokens for a frozen vision-language model. Video-as-Weights adapts PAW’s compiler–interpreter design to video. The compiler reads the video before seeing any questions.
 
 [Paper](https://arxiv.org/abs/2611.28221) · [Full text](https://arxiv.org/html/2611.28221v1) · [PAW citation](https://arxiv.org/html/2611.28221v1#S3.SS1.SSS0.Px1) · [Research profile](https://weightspaceprogramming.tech/research/video-as-weights/)
 
@@ -510,7 +510,7 @@ A reading collection connecting direct weight programming, community experiments
 
 Download `library.json` for stable record IDs, authors, dates, venues, summaries, method descriptions, source links and BibTeX. The `mechanisms`, `operations` and `artifacts` fields support filtering and analysis. `citations.bib` contains the citations for the collected works.
 
-Cite the original work when discussing its contribution. To identify the collection version used in an analysis, link to a dated release or a commit.
+To identify the collection version used in an analysis, link to a dated release or a commit.
 
 To rebuild the README and citations from a local copy of the research records:
 

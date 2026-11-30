@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "entries": [
     {
       "id": "hypernetworks",
@@ -1700,7 +1700,7 @@
       ],
       "en": {
         "summary": "A language model writes the weights of a small network from a specification. A certificate proves which inputs it handles exactly in float32.",
-        "construction": "The writer produces Python that sets the weights. Section 2 cites Program-as-Weights for compiling fuzzy functions.",
+        "construction": "PAW compiles natural-language descriptions of fuzzy functions. In Spec2Weights, the language model writes Python that sets a network’s weights from an exact specification.",
         "training": "The writer uses no training examples or gradient updates. The authors also train the same architectures by gradient descent.",
         "execution": "On 30 new specifications, 25 first submissions were certified exact for every allowed summation order."
       },
@@ -1750,7 +1750,7 @@
       ],
       "en": {
         "summary": "A compiler watches a video once and generates LoRA weights and optional prefix tokens for a frozen vision-language model.",
-        "construction": "Section 3.1 credits Program-as-Weights as the inspiration for the compiler and interpreter. Here the compiler reads a video before seeing any question.",
+        "construction": "Video-as-Weights adapts PAW’s compiler–interpreter design to video. The compiler reads the video before seeing any questions.",
         "training": "Each training example uses the same generated weights twice, once with the prefix tokens and once without them.",
         "execution": "Across six video question-answering benchmarks, the 0.8B interpreter with a 9B compiler outscored the same interpreter reading the full video by 4.3 percentage points in accuracy."
       },
