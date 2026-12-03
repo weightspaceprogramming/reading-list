@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-47 resources. Updated 2026-11-30.
+57 resources. Updated 2026-12-03.
 
 ## Start here
 
@@ -77,6 +77,16 @@ arXiv · 2026-11-25
 A language model writes the weights of a small network from a specification. A certificate proves which inputs it handles exactly in float32. PAW compiles natural-language descriptions of fuzzy functions. In Spec2Weights, the language model writes Python that sets a network’s weights from an exact specification.
 
 [Paper](https://arxiv.org/abs/2611.34711) · [Full text](https://arxiv.org/html/2611.34711v1) · [PAW citation](https://arxiv.org/html/2611.34711v1#S2.SS0.SSS0.Px1.p1) · [Research profile](https://weightspaceprogramming.tech/research/spec2weights/)
+
+### [The Singularity is 4 Bits: Compiling Bounded Specialist Chains for Local Neuromorphic Execution](https://zenodo.org/records/24142767)
+
+Jacob Westerbeck.
+
+Zenodo · 2026-11-11
+
+Westerbeck fits a classifier to examples from a written rule and packs its weights into four-bit synapses. Program-as-Weights uses a trained neural compiler to turn a natural-language function description into a LoRA adapter for a frozen interpreter. Both build the function once for repeated local use. The specialists pass typed state from one decision to the next. In the Akida simulator, they completed all 15 test trajectories across three tasks.
+
+[Paper](https://zenodo.org/records/24142767) · [Full text](https://zenodo.org/api/records/24142767/files/singularity-4bits-v4.pdf/content) · [Research profile](https://weightspaceprogramming.tech/research/compiling-bounded-specialist-chains/)
 
 ## Trained compilers and weight generators
 
@@ -180,6 +190,16 @@ NatBrian reimplements Program-as-Weights for tasks on GitHub issues and pull req
 
 [Code](https://github.com/NatBrian/program-as-weights-github) · [PAW citation](https://github.com/NatBrian/program-as-weights-github/blob/19f8d877de1fe0c6f1e6e70b3293387f6488b9f6/CITATION.cff) · [Research profile](https://weightspaceprogramming.tech/research/paw-github-functions/)
 
+### [Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at Two Orders of Magnitude Less Cost](https://arxiv.org/abs/2605.22502)
+
+Simon Dennis, Rivaan Patil, Kevin Shabahang, Hao Guo.
+
+arXiv · 2026-05-22
+
+A teacher model follows a workflow diagram to generate training dialogues. Each workflow gets its own fine-tuned language model. For travel booking, the authors fine-tuned all weights of Qwen2.5-3B on 1,912 dialogues. The trained model follows the procedure without seeing the diagram.
+
+[Paper](https://arxiv.org/abs/2605.22502) · [Full text](https://arxiv.org/html/2605.22502v1) · [Research profile](https://weightspaceprogramming.tech/research/compiling-agentic-workflows/)
+
 ### [Frames2LoRA: Parametric Video Internalization for Vision-Language Models](https://arxiv.org/abs/2606.04351)
 
 Manan Suri, Sarvesh Baskar, Dinesh Manocha.
@@ -209,6 +229,36 @@ NeurIPS 2026 · 2026-11-24
 Latent Merger combines several documents into one fixed-rank LoRA adapter for a frozen language model. On two-document SQuAD with Doc-to-LoRA, Latent Merger scored 50.7 F1. Averaging the encodings scored 47.6 and compressing the combined adapters with SVD scored 48.5.
 
 [Paper](https://arxiv.org/abs/2611.33048) · [Full text](https://arxiv.org/html/2611.33048v1) · [Project](https://agenticlearning.ai/latent-merger/) · [Code](https://github.com/agentic-learning-ai-lab/latent-merger) · [Research profile](https://weightspaceprogramming.tech/research/latent-merger/)
+
+### [Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation](https://arxiv.org/abs/2611.38292)
+
+Adhitya Kamakshidasan, Xiaoya Tang, Tolga Tasdizen.
+
+arXiv · 2026-12-01
+
+Proposal2Adapter uses a trained hypernetwork to turn a few unlabeled examples from a new domain into one adapter. It either averages the low-rank weight updates proposed for individual examples or averages their encodings before generating the weights.
+
+[Paper](https://arxiv.org/abs/2611.38292) · [Full text](https://arxiv.org/html/2611.38292v1) · [Research profile](https://weightspaceprogramming.tech/research/proposal2adapter/)
+
+### [Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition](https://arxiv.org/abs/2612.01155)
+
+Jianan Li, Shaoxin Wu, Yangtao Zhou, Zhifu Zhao, Hua Chu, Zhongkai Xie, Gairui Bai, Yang Li, Boxun Fu, Fu Li.
+
+arXiv · 2026-12-02
+
+A diffusion model converts an action description into weights for a text adapter. A learned mapping turns those weights into a second adapter for sequences of body joint positions. The classifier uses both adapters to recognize actions for which it has seen no training sequences.
+
+[Paper](https://arxiv.org/abs/2612.01155) · [Full text](https://arxiv.org/html/2612.01155v1) · [Research profile](https://weightspaceprogramming.tech/research/semantic-to-parameter-action-recognition/)
+
+### [Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation](https://arxiv.org/abs/2612.01435)
+
+Shideh Maleki, Mohammad Reza Mohammadi, Mohsen Soryani.
+
+arXiv · 2026-12-02
+
+HyPAdapter generates projection weights from query tokens in the mask decoder of the Segment Anything Model. On MSSEG 2016 MRI slices containing lesions, adding HyPAdapter to the model with dense guidance and standard adapters raised the mean Dice score from 61.62% to 71.49%.
+
+[Paper](https://arxiv.org/abs/2612.01435) · [Full text](https://arxiv.org/html/2612.01435v1) · [Research profile](https://weightspaceprogramming.tech/research/dense-prompt-hypadapter/)
 
 ## LLM reasoning over weights and experimental feedback
 
@@ -362,6 +412,46 @@ Given 128 weight coordinates from a Qwen3.5-4B neuron, a trained reader identifi
 
 [Original article](https://atharva-naik.github.io/blog/awsp-part-1/) · [Code](https://github.com/atharva-naik/auto-weight-space-programming/tree/blog-part1) · [Model checkpoints](https://huggingface.co/atharva-naik-1/awsp-readers) · [Data and experiment artifacts](https://huggingface.co/datasets/atharva-naik-1/awsp-neuron-reading) · [Research profile](https://weightspaceprogramming.tech/research/auto-weight-space-programming/)
 
+### [Does Small-Model Editing Experience Help an Agent Edit a Larger Language Model?](https://zenodo.org/records/24540643)
+
+Zhenyu Wang.
+
+Zenodo · 2026-11-25
+
+An agent edits Qwen3.5-0.8B to stop it repeating itself during math problems. A short description of the edit helps the agent find a different attention head to change in Qwen3.5-2B. With six queries to the larger model, the agent following the recipe produced a model that solved 118 of 128 held-out problems. Starting from scratch yielded 109 correct answers. The unedited model solved 98.
+
+[Paper](https://zenodo.org/records/24540643) · [Full text](https://zenodo.org/api/records/24540643/files/cross-scale-editing-v1.pdf/content) · [Research profile](https://weightspaceprogramming.tech/research/cross-scale-weight-editing/)
+
+### [PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks](https://arxiv.org/abs/2612.02938)
+
+Masayuki Shimoda.
+
+arXiv · 2026-12-03
+
+PolicyPolish uses network simulations to test edits that a language model makes to a routing policy’s weights. Across six policies, the edits reduced the share of blocked requests by 27–43% on NSFNET and 20–43% on JPN48, averaged over three runs per policy.
+
+[Paper](https://arxiv.org/abs/2612.02938) · [Full text](https://arxiv.org/html/2612.02938v1) · [Research profile](https://weightspaceprogramming.tech/research/policypolish/)
+
+### [Initial Controlled Studies of Weight Space Programming in Biological Foundation Models](https://arxiv.org/abs/2612.02470)
+
+Daanish Qureshi, Aakash Patel, Syed Asad Rizvi, David van Dijk.
+
+arXiv · 2026-12-03
+
+A language model edited a cell classifier’s weights to recognize three cell types withheld from training. At the same false-positive rates, lists of marker genes written by the same language model identified more cells of all three types.
+
+[Paper](https://arxiv.org/abs/2612.02470) · [Full text](https://arxiv.org/html/2612.02470v1) · [Code](https://github.com/daanishaqureshi/weight-space-biology) · [Research profile](https://weightspaceprogramming.tech/research/cell-type-weight-editing/)
+
+### [StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220)
+
+Qihong Lin, Xinyu Xie, Huabing Yan.
+
+arXiv · 2026-12-03
+
+StratEdit uses reasoning traces from easy and hard problems to identify weights that control how long a model reasons. Editing 0.24% of Qwen3.5-35B-A3B’s weights cut the mean reasoning length on MATH-512 from 7,745 tokens to 3,337. Accuracy rose from 83.3% to 93.3%.
+
+[Paper](https://arxiv.org/abs/2612.04220) · [Full text](https://arxiv.org/html/2612.04220v1) · [Research profile](https://weightspaceprogramming.tech/research/stratedit/)
+
 ## Replications, criticism and responses
 
 ### [The 'Astra can read and write weights to improve Qwen' post is misleading](https://honnibal.dev/blog/astra-read-write-misleading)
@@ -433,6 +523,16 @@ arXiv · 2026-11-21
 Can an agent diagnose a deployed vision model without being told what went wrong? The authors test four models with hidden faults and fault-free controls. Across five fault types the scripts did not cover, the agent repaired all 15 cases. The retrospective script repaired four. The agent left all 21 fault-free controls alone.
 
 [Paper](https://arxiv.org/abs/2611.28781) · [Full text](https://arxiv.org/html/2611.28781v1) · [Research profile](https://weightspaceprogramming.tech/research/blind-weight-editing/)
+
+### [Accepting Weight-Space Repairs: Off-Target Regressions in Weight-Space Programming](https://zenodo.org/records/24763214)
+
+Ayush Shekhar.
+
+Zenodo · 2026-12-02
+
+Shekhar tests what each repair fixes and what else it changes. Across nine repair goals and three models, 45 of the 75 candidates that improved their target made another behavior worse. Of 15 repairs that passed the initial tests for when to refuse a request, three failed a later check on new requests, longer replies, or fluency.
+
+[Paper](https://zenodo.org/records/24763214) · [Full text](https://zenodo.org/api/records/24763214/files/Shekhar_2026_Accepting_Weight-Space_Repairs.pdf/content) · [Code](https://github.com/ayushh0110/Weight-Space-Repair) · [Research profile](https://weightspaceprogramming.tech/research/accepting-weight-space-repairs/)
 
 ### [Compile, Learn, or Both? When Weight-Space Programming Helps, What It Breaks, and Why Combining It with LoRA Matters](https://doi.org/10.5281/zenodo.24530420)
 

@@ -13,11 +13,13 @@ GUIDE = "https://weightspaceprogramming.tech"
 GROUPS = [
     ("Foundations and formal compilation", [
         "fast-weight-memories", "a-neural-compiler", "thinking-like-transformers", "tracr", "spec2weights",
+        "compiling-bounded-specialist-chains",
     ]),
     ("Trained compilers and weight generators", [
         "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
         "code-to-lora", "program-as-weights", "compile-by-training", "paw-github-functions",
-        "frames2lora", "video-as-weights", "latent-merger",
+        "compiling-agentic-workflows", "frames2lora", "video-as-weights", "latent-merger",
+        "proposal2adapter", "semantic-to-parameter-action-recognition", "dense-prompt-hypadapter",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -25,12 +27,13 @@ GROUPS = [
         "interpretable-weight-space-programming", "weightbench", "zero-shot-structured-data",
         "weight-space-tractor-control", "weight-space-diffusion-editing",
         "weight-space-without-transformers", "weightcode", "language-models-rewrite-own-weights", "keel",
-        "auto-weight-space-programming",
+        "auto-weight-space-programming", "cross-scale-weight-editing", "policypolish",
+        "cell-type-weight-editing", "stratedit",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
         "weight-reading-audit", "sparks-response-to-comments", "replicating-weight-space-programming",
-        "blind-weight-editing", "compile-learn-or-both", "sparks-math-replication",
+        "blind-weight-editing", "accepting-weight-space-repairs", "compile-learn-or-both", "sparks-math-replication",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
@@ -52,6 +55,16 @@ ENTRY_DETAILS = {
     "latent-merger": ("execution",),
     "blind-weight-editing": ("execution",),
     "compile-learn-or-both": ("execution",),
+    "compiling-bounded-specialist-chains": ("execution",),
+    "compiling-agentic-workflows": ("training",),
+    "proposal2adapter": ("construction",),
+    "semantic-to-parameter-action-recognition": ("execution",),
+    "dense-prompt-hypadapter": ("execution",),
+    "cross-scale-weight-editing": ("execution",),
+    "policypolish": ("execution",),
+    "cell-type-weight-editing": ("execution",),
+    "stratedit": ("execution",),
+    "accepting-weight-space-repairs": ("execution",),
 }
 
 

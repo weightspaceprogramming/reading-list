@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "entries": [
     {
       "id": "hypernetworks",
@@ -2184,6 +2184,414 @@
       ],
       "featured": false,
       "bibtex": "@misc{auto-weight-space-programming,\n  title = {{Auto Weight-Space Programming}},\n  author = {Naik, Atharva and Liu, Emmy and Gangal, Varun},\n  year = {2026},\n  howpublished = {Blog series},\n  note = {Part 1: Defining the Problem and Initial Experiments},\n  url = {https://atharva-naik.github.io/blog/awsp/}\n}\n"
+    },
+    {
+      "id": "compiling-bounded-specialist-chains",
+      "title": "The Singularity is 4 Bits: Compiling Bounded Specialist Chains for Local Neuromorphic Execution",
+      "authors": [
+        "Jacob Westerbeck"
+      ],
+      "date": "2026-11-11",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "formal",
+        "optimization"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Westerbeck fits a classifier to examples from a written rule and packs its weights into four-bit synapses. Program-as-Weights uses a trained neural compiler to turn a natural-language function description into a LoRA adapter for a frozen interpreter. Both build the function once for repeated local use.",
+        "execution": "The specialists pass typed state from one decision to the next. In the Akida simulator, they completed all 15 test trajectories across three tasks."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24142767",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://zenodo.org/api/records/24142767/files/singularity-4bits-v4.pdf/content",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{compiling-bounded-specialist-chains,\n  title = {{The Singularity is 4 Bits: Compiling Bounded Specialist Chains for Local Neuromorphic Execution}},\n  author = {Westerbeck, Jacob},\n  year = {2026},\n  date = {2026-11-11},\n  publisher = {Zenodo},\n  version = {v2},\n  doi = {10.5281/zenodo.24142767},\n  url = {https://zenodo.org/records/24142767}\n}\n"
+    },
+    {
+      "id": "accepting-weight-space-repairs",
+      "title": "Accepting Weight-Space Repairs: Off-Target Regressions in Weight-Space Programming",
+      "authors": [
+        "Ayush Shekhar"
+      ],
+      "date": "2026-12-02",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Shekhar tests what each repair fixes and what else it changes. Across nine repair goals and three models, 45 of the 75 candidates that improved their target made another behavior worse.",
+        "execution": "Of 15 repairs that passed the initial tests for when to refuse a request, three failed a later check on new requests, longer replies, or fluency."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24763214",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://zenodo.org/api/records/24763214/files/Shekhar_2026_Accepting_Weight-Space_Repairs.pdf/content",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/ayushh0110/Weight-Space-Repair",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{accepting-weight-space-repairs,\n  title = {{Accepting Weight-Space Repairs: Off-Target Regressions in Weight-Space Programming}},\n  author = {Shekhar, Ayush},\n  year = {2026},\n  date = {2026-12-03},\n  publisher = {Zenodo},\n  version = {v1},\n  doi = {10.5281/zenodo.24763214},\n  url = {https://zenodo.org/records/24763214}\n}\n"
+    },
+    {
+      "id": "cross-scale-weight-editing",
+      "title": "Does Small-Model Editing Experience Help an Agent Edit a Larger Language Model?",
+      "authors": [
+        "Zhenyu Wang"
+      ],
+      "date": "2026-11-25",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "An agent edits Qwen3.5-0.8B to stop it repeating itself during math problems. A short description of the edit helps the agent find a different attention head to change in Qwen3.5-2B.",
+        "execution": "With six queries to the larger model, the agent following the recipe produced a model that solved 118 of 128 held-out problems. Starting from scratch yielded 109 correct answers. The unedited model solved 98."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24540643",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://zenodo.org/api/records/24540643/files/cross-scale-editing-v1.pdf/content",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{cross-scale-weight-editing,\n  title = {{Does Small-Model Editing Experience Help an Agent Edit a Larger Language Model?}},\n  author = {Wang, Zhenyu},\n  year = {2026},\n  date = {2026-11-25},\n  publisher = {Zenodo},\n  version = {v1},\n  doi = {10.5281/zenodo.24540643},\n  url = {https://zenodo.org/records/24540643}\n}\n"
+    },
+    {
+      "id": "compiling-agentic-workflows",
+      "title": "Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at Two Orders of Magnitude Less Cost",
+      "authors": [
+        "Simon Dennis",
+        "Rivaan Patil",
+        "Kevin Shabahang",
+        "Hao Guo"
+      ],
+      "date": "2026-05-22",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A teacher model follows a workflow diagram to generate training dialogues. Each workflow gets its own fine-tuned language model.",
+        "training": "For travel booking, the authors fine-tuned all weights of Qwen2.5-3B on 1,912 dialogues. The trained model follows the procedure without seeing the diagram."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2605.22502",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2605.22502v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{compiling-agentic-workflows,\n  title = {{Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at Two Orders of Magnitude Less Cost}},\n  author = {Dennis, Simon and Patil, Rivaan and Shabahang, Kevin and Guo, Hao},\n  year = {2026},\n  date = {2026-05-22},\n  eprint = {2605.22502},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2605.22502}\n}\n"
+    },
+    {
+      "id": "proposal2adapter",
+      "title": "Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation",
+      "authors": [
+        "Adhitya Kamakshidasan",
+        "Xiaoya Tang",
+        "Tolga Tasdizen"
+      ],
+      "date": "2026-12-01",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Proposal2Adapter uses a trained hypernetwork to turn a few unlabeled examples from a new domain into one adapter.",
+        "construction": "It either averages the low-rank weight updates proposed for individual examples or averages their encodings before generating the weights."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.38292",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.38292v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{proposal2adapter,\n  title = {{Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation}},\n  author = {Kamakshidasan, Adhitya and Tang, Xiaoya and Tasdizen, Tolga},\n  year = {2026},\n  date = {2026-12-01},\n  eprint = {2611.38292},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.38292}\n}\n"
+    },
+    {
+      "id": "semantic-to-parameter-action-recognition",
+      "title": "Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition",
+      "authors": [
+        "Jianan Li",
+        "Shaoxin Wu",
+        "Yangtao Zhou",
+        "Zhifu Zhao",
+        "Hua Chu",
+        "Zhongkai Xie",
+        "Gairui Bai",
+        "Yang Li",
+        "Boxun Fu",
+        "Fu Li"
+      ],
+      "date": "2026-12-02",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "A diffusion model converts an action description into weights for a text adapter. A learned mapping turns those weights into a second adapter for sequences of body joint positions.",
+        "execution": "The classifier uses both adapters to recognize actions for which it has seen no training sequences."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01155",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.01155v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{semantic-to-parameter-action-recognition,\n  title = {{Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition}},\n  author = {Li, Jianan and Wu, Shaoxin and Zhou, Yangtao and Zhao, Zhifu and Chu, Hua and Xie, Zhongkai and Bai, Gairui and Li, Yang and Fu, Boxun and Li, Fu},\n  year = {2026},\n  date = {2026-12-02},\n  eprint = {2612.01155},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.01155}\n}\n"
+    },
+    {
+      "id": "dense-prompt-hypadapter",
+      "title": "Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation",
+      "authors": [
+        "Shideh Maleki",
+        "Mohammad Reza Mohammadi",
+        "Mohsen Soryani"
+      ],
+      "date": "2026-12-02",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "HyPAdapter generates projection weights from query tokens in the mask decoder of the Segment Anything Model.",
+        "execution": "On MSSEG 2016 MRI slices containing lesions, adding HyPAdapter to the model with dense guidance and standard adapters raised the mean Dice score from 61.62% to 71.49%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01435",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.01435v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{dense-prompt-hypadapter,\n  title = {{Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation}},\n  author = {Maleki, Shideh and Mohammadi, Mohammad Reza and Soryani, Mohsen},\n  year = {2026},\n  date = {2026-12-02},\n  eprint = {2612.01435},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.01435}\n}\n"
+    },
+    {
+      "id": "cell-type-weight-editing",
+      "title": "Initial Controlled Studies of Weight Space Programming in Biological Foundation Models",
+      "authors": [
+        "Daanish Qureshi",
+        "Aakash Patel",
+        "Syed Asad Rizvi",
+        "David van Dijk"
+      ],
+      "date": "2026-12-03",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit",
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A language model edited a cell classifier’s weights to recognize three cell types withheld from training.",
+        "execution": "At the same false-positive rates, lists of marker genes written by the same language model identified more cells of all three types."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02470",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.02470v1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/daanishaqureshi/weight-space-biology",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{cell-type-weight-editing,\n  title = {{Initial Controlled Studies of Weight Space Programming in Biological Foundation Models}},\n  author = {Qureshi, Daanish and Patel, Aakash and Rizvi, Syed Asad and van Dijk, David},\n  year = {2026},\n  date = {2026-12-03},\n  eprint = {2612.02470},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.02470}\n}\n"
+    },
+    {
+      "id": "policypolish",
+      "title": "PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks",
+      "authors": [
+        "Masayuki Shimoda"
+      ],
+      "date": "2026-12-03",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "PolicyPolish uses network simulations to test edits that a language model makes to a routing policy’s weights.",
+        "execution": "Across six policies, the edits reduced the share of blocked requests by 27–43% on NSFNET and 20–43% on JPN48, averaged over three runs per policy."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02938",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.02938v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{policypolish,\n  title = {{PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks}},\n  author = {Shimoda, Masayuki},\n  year = {2026},\n  date = {2026-12-03},\n  eprint = {2612.02938},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.02938}\n}\n"
+    },
+    {
+      "id": "stratedit",
+      "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+      "authors": [
+        "Qihong Lin",
+        "Xinyu Xie",
+        "Huabing Yan"
+      ],
+      "date": "2026-12-03",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "StratEdit uses reasoning traces from easy and hard problems to identify weights that control how long a model reasons.",
+        "execution": "Editing 0.24% of Qwen3.5-35B-A3B’s weights cut the mean reasoning length on MATH-512 from 7,745 tokens to 3,337. Accuracy rose from 83.3% to 93.3%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04220",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.04220v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{stratedit,\n  title = {{StratEdit: Curing Overthinking via 0.3\\% Weight Edits Without RL}},\n  author = {Lin, Qihong and Xie, Xinyu and Yan, Huabing},\n  year = {2026},\n  date = {2026-12-03},\n  eprint = {2612.04220},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.04220}\n}\n"
     }
   ]
 }
