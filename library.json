@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
     {
       "id": "hypernetworks",
@@ -1060,6 +1060,8 @@
         "Yang Zhang",
         "Pheng Ann Heng",
         "Wanli Ouyang",
+        "Pengfei Li",
+        "Luxia Zhang",
         "Zhenfei Yin",
         "Yingcheng Wu",
         "Ling Yang"
@@ -1092,7 +1094,7 @@
         },
         {
           "label": "Full text",
-          "url": "https://arxiv.org/html/2611.25476v1",
+          "url": "https://arxiv.org/html/2611.25476v2",
           "kind": "source"
         },
         {
@@ -1107,7 +1109,7 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{weightcode,\n  title = {{WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming}},\n  author = {Li, Bo and Cui, Taoyong and Zhang, Bob and Li, Mengran and Zhang, Chengyang and Zhang, Yang and Heng, Pheng Ann and Ouyang, Wanli and Yin, Zhenfei and Wu, Yingcheng and Yang, Ling},\n  year = {2026},\n  date = {2026-11-19},\n  eprint = {2611.25476},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.25476}\n}\n"
+      "bibtex": "@misc{weightcode,\n  title = {{WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming}},\n  author = {Bo Li and Taoyong Cui and Bob Zhang and Mengran Li and Chengyang Zhang and Yang Zhang and Pheng Ann Heng and Wanli Ouyang and Pengfei Li and Luxia Zhang and Zhenfei Yin and Yingcheng Wu and Ling Yang},\n  year = {2026},\n  date = {2026-11-19},\n  eprint = {2611.25476},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.25476}\n}\n"
     },
     {
       "id": "honnibal-sparks-critique",
@@ -2592,6 +2594,587 @@
       ],
       "featured": false,
       "bibtex": "@misc{stratedit,\n  title = {{StratEdit: Curing Overthinking via 0.3\\% Weight Edits Without RL}},\n  author = {Lin, Qihong and Xie, Xinyu and Yan, Huabing},\n  year = {2026},\n  date = {2026-12-03},\n  eprint = {2612.04220},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.04220}\n}\n"
+    },
+    {
+      "id": "writing-lora-adapters",
+      "title": "Weight-Space Programming of LoRA Adapters",
+      "authors": [
+        "Vuk Rosić"
+      ],
+      "date": "2026-12-03",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit",
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "An agent uses task examples and model activations to calculate the two matrices of a LoRA adapter.",
+        "execution": "On Banking77, editing the last layer ten steps into fine-tuning let Qwen3-0.6B reach the baseline’s final test accuracy in a third of the training steps."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24816051",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://zenodo.org/api/records/24816051/files/PAPER.pdf/content",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{writing-lora-adapters,\n  title = {{Weight-Space Programming of LoRA Adapters}},\n  author = {Rosić, Vuk},\n  year = {2026},\n  date = {2026-12-03},\n  doi = {10.5281/zenodo.24816051},\n  url = {https://zenodo.org/records/24816051}\n}\n"
+    },
+    {
+      "id": "loraception",
+      "title": "LoRAception: Predicting and Composing LoRAs for Content-Preserving Style Transfer",
+      "authors": [
+        "Oğuz Kağan Hitit",
+        "Hakan Çapuk",
+        "İdil Görgülü",
+        "Damla Görgülü",
+        "Erkut Erdem",
+        "Aykut Erdem"
+      ],
+      "date": "2026-12-04",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "LoRAception predicts separate adapters for the content of one image and the style of another.",
+        "execution": "The two adapters can be saved and recombined to render new image pairs without retraining."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04654",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.04654v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{loraception,\n  title = {{LoRAception: Predicting and Composing LoRAs for Content-Preserving Style Transfer}},\n  author = {Hitit, Oğuz Kağan and Çapuk, Hakan and Görgülü, İdil and Görgülü, Damla and Erdem, Erkut and Erdem, Aykut},\n  year = {2026},\n  date = {2026-12-04},\n  eprint = {2612.04654},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.04654}\n}\n"
+    },
+    {
+      "id": "fastlvu",
+      "title": "FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval",
+      "authors": [
+        "Chuiyun Wu",
+        "Pengfei Chen",
+        "Lingxi Xie",
+        "Xinyue Huo",
+        "Jiannan Ge",
+        "Kaiwen Duan",
+        "Jincheng Yang",
+        "Jiemin Fang",
+        "Xinggang Wang",
+        "Wenyu Liu",
+        "Qi Tian"
+      ],
+      "date": "2026-12-04",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "FastLVU encodes a long video once. For each question, it generates a LoRA adapter per segment and ranks the segments by the probability the model assigns to the question with each adapter.",
+        "execution": "The original vision-language model answers using 64 frames from the selected segments."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06169",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.06169v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{fastlvu,\n  title = {{FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval}},\n  author = {Wu, Chuiyun and Chen, Pengfei and Xie, Lingxi and Huo, Xinyue and Ge, Jiannan and Duan, Kaiwen and Yang, Jincheng and Fang, Jiemin and Wang, Xinggang and Liu, Wenyu and Tian, Qi},\n  year = {2026},\n  date = {2026-12-04},\n  eprint = {2612.06169},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.06169}\n}\n"
+    },
+    {
+      "id": "few-shot-author-style-adapters",
+      "title": "Predicting Steering Vectors and Adapter Weights for Few-Shot Author-Style Transfer",
+      "authors": [
+        "Leonard Popp",
+        "Danni Liu",
+        "Supriti Sinhamahapatra",
+        "Jan Niehues"
+      ],
+      "date": "2026-10-05",
+      "kind": "paper",
+      "venue": "W-NUT workshop at EMNLP 2026",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "A hypernetwork reads a few scientific abstracts by one author and predicts a LoRA adapter for writing new abstracts in that author’s style.",
+        "execution": "The authors compare the adapter with steering vectors and fine-tuning, measuring both style imitation and fluency on previously unseen authors."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://aclanthology.org/2026.wnut-1.17/",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2610.03163v2",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/MadnessOverflow/scientific-style-gen",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{popp-etal-2026-predicting,\n    title = \"Predicting Steering Vectors and Adapter Weights for Few-Shot Author-Style Transfer\",\n    author = \"Popp, Leonard  and\n      Liu, Danni  and\n      Sinhamahapatra, Supriti  and\n      Niehues, Jan\",\n    editor = \"Bak, JinYeong  and\n      van der Goot, Rob  and\n      Jang, Hyeju  and\n      Buaphet, Weerayut  and\n      Ramponi, Alan  and\n      Xu, Wei  and\n      Ritter, Alan\",\n    booktitle = \"Proceedings of the 11th Workshop on Natural User-generated Text\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.wnut-1.17/\",\n    doi = \"10.18653/2026.wnut-1.17\",\n    pages = \"227--243\",\n    ISBN = \"979-8-89176-470-5\"\n}\n"
+    },
+    {
+      "id": "steer2edit",
+      "title": "Steer2Edit: From Activation Steering to Component-Level Editing",
+      "authors": [
+        "Chung-En Sun",
+        "Ge Yan",
+        "Zimo Wang",
+        "Tsui-Wei Weng"
+      ],
+      "date": "2026-02-11",
+      "kind": "paper",
+      "venue": "NeurIPS 2026",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Steer2Edit uses a steering vector to identify the attention heads and MLP neurons that influence a behavior, then writes rank-one edits to their weights.",
+        "execution": "The edited model runs its usual forward pass without adding the steering vector during generation."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2602.09870",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2602.09870v4",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Trustworthy-ML-Lab/Steer2Edit",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{steer2edit,\n  title = {{Steer2Edit: From Activation Steering to Component-Level Editing}},\n  author = {Sun, Chung-En and Yan, Ge and Wang, Zimo and Weng, Tsui-Wei},\n  year = {2026},\n  date = {2026-02-11},\n  eprint = {2602.09870},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2602.09870}\n}\n"
+    },
+    {
+      "id": "poly-prag",
+      "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters",
+      "authors": [
+        "Zhan Su",
+        "Fengran Mo",
+        "Jinghan Zhang",
+        "Yuchen Hui",
+        "Jiaao Sun",
+        "Jian-Yun Nie"
+      ],
+      "date": "2025-11-24",
+      "kind": "paper",
+      "venue": "IEEE BigData 2026",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Poly-PRAG trains a shared bank of LoRA adapters and learns which mixture represents each document.",
+        "execution": "When a question retrieves several documents, the model combines their adapter mixtures to answer it."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2511.17044",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2511.17044v3",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/shuishen112/poly-prag-encoding",
+          "kind": "code"
+        },
+        {
+          "label": "IEEE BigData 2026",
+          "url": "https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf?v=20261125-latest#page=26",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{poly-prag,\n  title = {{Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters}},\n  author = {Su, Zhan and Mo, Fengran and Zhang, Jinghan and Hui, Yuchen and Sun, Jiaao and Nie, Jian-Yun},\n  booktitle = {2026 IEEE International Conference on Big Data (BigData)},\n  year = {2026},\n  eprint = {2511.17044},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2511.17044}\n}\n"
+    },
+    {
+      "id": "swage-browser",
+      "title": "SWAGE: Program-as-Weights in the browser",
+      "authors": [
+        "naklitechie"
+      ],
+      "date": "2026-09-18",
+      "kind": "implementation",
+      "venue": "Hugging Face",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "SWAGE runs the Program-as-Weights compiler in a browser. It turns a function description into a LoRA adapter for Qwen3-0.6B.",
+        "execution": "Three downloadable adapters classify customer replies, detect irreversible actions, and decide whether an agent action should proceed, wait for approval or be blocked."
+      },
+      "links": [
+        {
+          "label": "Model weights",
+          "url": "https://huggingface.co/naklitechie/swage-models",
+          "kind": "model"
+        },
+        {
+          "label": "Browser demo",
+          "url": "https://swage.naklitechie.com/",
+          "kind": "demo"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{swage-browser,\n  title = {{SWAGE: Program-as-Weights in the browser}},\n  author = {{naklitechie}},\n  year = {2026},\n  date = {2026-09-18},\n  url = {https://huggingface.co/naklitechie/swage-models}\n}\n"
+    },
+    {
+      "id": "weight-edit-inference-configuration",
+      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
+      "authors": [
+        "Theodore O. Cochran"
+      ],
+      "date": "2026-12-04",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Cochran tested the Sparks edit on MATH-500 with Qwen3.5-0.8B’s thinking mode on and off.",
+        "execution": "With thinking off, the unedited model scored 43.4%. The edited model with thinking on scored 7.85 points higher and generated 5.9 times as many tokens per answer."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05890",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.05890v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-edit-inference-configuration,\n  title = {{How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B}},\n  author = {Cochran, Theodore O.},\n  year = {2026},\n  date = {2026-12-04},\n  eprint = {2612.05890},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.05890}\n}\n"
+    },
+    {
+      "id": "self-edit-token-budget",
+      "title": "Can a Model Edit Its Own Weights? No.",
+      "authors": [
+        "Nishaanth Reddy"
+      ],
+      "date": "2026-11-29",
+      "kind": "critique",
+      "venue": "More Than a Machine",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Reddy replayed a published Qwen3.5-27B self-edit at two output budgets on the same 200 math problems.",
+        "execution": "At a limit of 16,384 tokens per answer, the edit raised accuracy by 4.5 percentage points. When the limit rose to 32,768, the edited and unedited models both scored 74.2%."
+      },
+      "links": [
+        {
+          "label": "Replication report",
+          "url": "https://morethanamachine.com/posts/can-a-model-edit-its-own-weights/",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{self-edit-token-budget,\n  title = {{Can a Model Edit Its Own Weights? No.}},\n  author = {Reddy, Nishaanth},\n  year = {2026},\n  date = {2026-11-29},\n  url = {https://morethanamachine.com/posts/can-a-model-edit-its-own-weights/}\n}\n"
+    },
+    {
+      "id": "wasp-streaming-personalization",
+      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      "authors": [
+        "Linxi Xie",
+        "Chonghua Liao",
+        "Mengxuan Wu",
+        "Jiaxin Lin",
+        "Guandao Yang",
+        "Zhangyang Wang",
+        "Kai Wang"
+      ],
+      "date": "2026-11-24",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "WASP learns to generate personal LoRA adapters from a user’s interaction history.",
+        "execution": "After each new interaction, it updates a fixed-size user representation and generates new adapter weights without rereading earlier interactions."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.30134",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/pdf/2611.30134v2",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wasp-streaming-personalization,\n  title = {{WASP: Continual Weight Adaptation for Streaming LLM Personalization}},\n  author = {Xie, Linxi and Liao, Chonghua and Wu, Mengxuan and Lin, Jiaxin and Yang, Guandao and Wang, Zhangyang and Wang, Kai},\n  year = {2026},\n  date = {2026-11-24},\n  eprint = {2611.30134},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.30134}\n}\n"
+    },
+    {
+      "id": "webbrain-lingloop-weight-edit",
+      "title": "WebBrain-LingLoop-8B-A1.3B Weight-Space Programming",
+      "authors": [
+        "JStarks"
+      ],
+      "date": "2026-12-04",
+      "kind": "implementation",
+      "venue": "Hugging Face",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "JStarks edited the gates and output weights of WebBrain-LingLoop and released the resulting checkpoint.",
+        "execution": "On the author’s 160 agent and reasoning tests, the original model passed 121 and the edited model passed 137."
+      },
+      "links": [
+        {
+          "label": "Model weights",
+          "url": "https://huggingface.co/jstarks/WebBrain-LingLoop-8B-A1.3B-Weight-Space-Programming",
+          "kind": "model"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{webbrain-lingloop-weight-edit,\n  title = {{WebBrain-LingLoop-8B-A1.3B Weight-Space Programming}},\n  author = {{JStarks}},\n  year = {2026},\n  date = {2026-12-04},\n  url = {https://huggingface.co/jstarks/WebBrain-LingLoop-8B-A1.3B-Weight-Space-Programming}\n}\n"
+    },
+    {
+      "id": "safety-restoration-weight-edits",
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+      "authors": [
+        "Junchi Chen",
+        "Changtao Miao",
+        "Zhenchao Jin",
+        "Yuxiao Xiang",
+        "Kaichao Jiang",
+        "Haojie Yuan",
+        "Qi Chu",
+        "Tao Gong",
+        "Nenghai Yu"
+      ],
+      "date": "2026-12-04",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Chen and colleagues tested whether an agent could restore safeguards to an edited language model without the original weights or a record of the changes.",
+        "execution": "On one edited Qwen3.5-2B checkpoint, restoration reduced the share of HarmBench responses classified as harmful from 76.10% to 8.18%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05484",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.05484v1#S4.T5",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{safety-restoration-weight-edits,\n  title = {{Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space}},\n  author = {Chen, Junchi and Miao, Changtao and Jin, Zhenchao and Xiang, Yuxiao and Jiang, Kaichao and Yuan, Haojie and Chu, Qi and Gong, Tao and Yu, Nenghai},\n  year = {2026},\n  date = {2026-12-04},\n  eprint = {2612.05484},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.05484}\n}\n"
+    },
+    {
+      "id": "coretab",
+      "title": "Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs",
+      "authors": [
+        "Janis Zenkner",
+        "Christian Bartelt",
+        "Markus Herre",
+        "Mihail Birsan"
+      ],
+      "date": "2026-12-02",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "CoreTab gives a language-model agent labeled training rows and asks it to write the weights of a sparse ReLU network for tabular classification.",
+        "execution": "Across 30 binary classification tasks, the networks had a median of 238 nonzero weights. At prediction time they need neither the agent nor the training data."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01168",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.01168v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{coretab,\n  title = {{Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs}},\n  author = {Janis Zenkner and Christian Bartelt and Markus Herre and Mihail Birsan},\n  year = {2026},\n  date = {2026-12-02},\n  eprint = {2612.01168},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.01168}\n}\n"
+    },
+    {
+      "id": "openwsp-benchmark",
+      "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+      "authors": [
+        "Pedro Moreira",
+        "Leonida Lumburovska"
+      ],
+      "date": "2026-11-30",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "OpenWSP gives agents the weights of small language models and 152 tasks: infer how a model was changed, edit a behavior, or improve a skill.",
+        "execution": "On the benchmark’s 0–100 improvement index, GPT-6.1 Sol scored 51.0 and Qwen3.8-27B scored 7.5. A hidden evaluator scores the edited models."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.36676",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.36676v1",
+          "kind": "source"
+        },
+        {
+          "label": "Project",
+          "url": "https://moreirap12.github.io/OpenWSP/",
+          "kind": "project"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{openwsp-benchmark,\n  title = {{How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models}},\n  author = {Pedro Moreira and Leonida Lumburovska},\n  year = {2026},\n  date = {2026-11-30},\n  eprint = {2611.36676},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.36676}\n}\n"
     }
   ]
 }

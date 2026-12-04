@@ -20,6 +20,8 @@ GROUPS = [
         "code-to-lora", "program-as-weights", "compile-by-training", "paw-github-functions",
         "compiling-agentic-workflows", "frames2lora", "video-as-weights", "latent-merger",
         "proposal2adapter", "semantic-to-parameter-action-recognition", "dense-prompt-hypadapter",
+        "swage-browser", "loraception", "fastlvu",
+        "few-shot-author-style-adapters", "poly-prag", "wasp-streaming-personalization",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -29,21 +31,39 @@ GROUPS = [
         "weight-space-without-transformers", "weightcode", "language-models-rewrite-own-weights", "keel",
         "auto-weight-space-programming", "cross-scale-weight-editing", "policypolish",
         "cell-type-weight-editing", "stratedit",
+        "writing-lora-adapters", "steer2edit", "coretab",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
         "weight-reading-audit", "sparks-response-to-comments", "replicating-weight-space-programming",
         "blind-weight-editing", "accepting-weight-space-repairs", "compile-learn-or-both", "sparks-math-replication",
+        "openwsp-benchmark", "weight-edit-inference-configuration", "self-edit-token-budget",
+        "safety-restoration-weight-edits",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
         "awesome-wsp-boom5426", "awesome-wsp-brighterr",
+        "webbrain-lingloop-weight-edit",
     ]),
 ]
 
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    "coretab": ("execution",),
+    "fastlvu": ("execution",),
+    "few-shot-author-style-adapters": ("execution",),
+    "loraception": ("execution",),
+    "openwsp-benchmark": ("execution",),
+    "poly-prag": ("execution",),
+    "safety-restoration-weight-edits": ("execution",),
+    "self-edit-token-budget": ("execution",),
+    "steer2edit": ("execution",),
+    "swage-browser": ("execution",),
+    "wasp-streaming-personalization": ("execution",),
+    "webbrain-lingloop-weight-edit": ("execution",),
+    "weight-edit-inference-configuration": ("execution",),
+    "writing-lora-adapters": ("execution",),
     "paw-github-functions": ("execution",),
     "generative-adapter": ("execution",),
     "frames2lora": ("construction",),

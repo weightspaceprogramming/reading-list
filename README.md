@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-57 resources. Updated 2026-12-03.
+71 resources. Updated 2026-12-04.
 
 ## Start here
 
@@ -260,6 +260,66 @@ HyPAdapter generates projection weights from query tokens in the mask decoder of
 
 [Paper](https://arxiv.org/abs/2612.01435) · [Full text](https://arxiv.org/html/2612.01435v1) · [Research profile](https://weightspaceprogramming.tech/research/dense-prompt-hypadapter/)
 
+### [SWAGE: Program-as-Weights in the browser](https://huggingface.co/naklitechie/swage-models)
+
+naklitechie.
+
+Hugging Face · 2026-09-18
+
+SWAGE runs the Program-as-Weights compiler in a browser. It turns a function description into a LoRA adapter for Qwen3-0.6B. Three downloadable adapters classify customer replies, detect irreversible actions, and decide whether an agent action should proceed, wait for approval or be blocked.
+
+[Model weights](https://huggingface.co/naklitechie/swage-models) · [Browser demo](https://swage.naklitechie.com/) · [Research profile](https://weightspaceprogramming.tech/research/swage-browser/)
+
+### [LoRAception: Predicting and Composing LoRAs for Content-Preserving Style Transfer](https://arxiv.org/abs/2612.04654)
+
+Oğuz Kağan Hitit, Hakan Çapuk, İdil Görgülü, Damla Görgülü, Erkut Erdem, Aykut Erdem.
+
+arXiv · 2026-12-04
+
+LoRAception predicts separate adapters for the content of one image and the style of another. The two adapters can be saved and recombined to render new image pairs without retraining.
+
+[Paper](https://arxiv.org/abs/2612.04654) · [Full text](https://arxiv.org/html/2612.04654v1) · [Research profile](https://weightspaceprogramming.tech/research/loraception/)
+
+### [FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval](https://arxiv.org/abs/2612.06169)
+
+Chuiyun Wu, Pengfei Chen, Lingxi Xie, Xinyue Huo, Jiannan Ge, Kaiwen Duan, Jincheng Yang, Jiemin Fang, Xinggang Wang, Wenyu Liu, Qi Tian.
+
+arXiv · 2026-12-04
+
+FastLVU encodes a long video once. For each question, it generates a LoRA adapter per segment and ranks the segments by the probability the model assigns to the question with each adapter. The original vision-language model answers using 64 frames from the selected segments.
+
+[Paper](https://arxiv.org/abs/2612.06169) · [Full text](https://arxiv.org/html/2612.06169v1) · [Research profile](https://weightspaceprogramming.tech/research/fastlvu/)
+
+### [Predicting Steering Vectors and Adapter Weights for Few-Shot Author-Style Transfer](https://aclanthology.org/2026.wnut-1.17/)
+
+Leonard Popp, Danni Liu, Supriti Sinhamahapatra, Jan Niehues.
+
+W-NUT workshop at EMNLP 2026 · 2026-10-05
+
+A hypernetwork reads a few scientific abstracts by one author and predicts a LoRA adapter for writing new abstracts in that author’s style. The authors compare the adapter with steering vectors and fine-tuning, measuring both style imitation and fluency on previously unseen authors.
+
+[Paper](https://aclanthology.org/2026.wnut-1.17/) · [Full text](https://arxiv.org/html/2610.03163v2) · [Code](https://github.com/MadnessOverflow/scientific-style-gen) · [Research profile](https://weightspaceprogramming.tech/research/few-shot-author-style-adapters/)
+
+### [Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters](https://arxiv.org/abs/2511.17044)
+
+Zhan Su, Fengran Mo, Jinghan Zhang, Yuchen Hui, Jiaao Sun, Jian-Yun Nie.
+
+IEEE BigData 2026 · 2025-11-24
+
+Poly-PRAG trains a shared bank of LoRA adapters and learns which mixture represents each document. When a question retrieves several documents, the model combines their adapter mixtures to answer it.
+
+[Paper](https://arxiv.org/abs/2511.17044) · [Full text](https://arxiv.org/html/2511.17044v3) · [Code](https://github.com/shuishen112/poly-prag-encoding) · [IEEE BigData 2026](https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf?v=20261125-latest#page=26) · [Research profile](https://weightspaceprogramming.tech/research/poly-prag/)
+
+### [WASP: Continual Weight Adaptation for Streaming LLM Personalization](https://arxiv.org/abs/2611.30134)
+
+Linxi Xie, Chonghua Liao, Mengxuan Wu, Jiaxin Lin, Guandao Yang, Zhangyang Wang, Kai Wang.
+
+arXiv · 2026-11-24
+
+WASP learns to generate personal LoRA adapters from a user’s interaction history. After each new interaction, it updates a fixed-size user representation and generates new adapter weights without rereading earlier interactions.
+
+[Paper](https://arxiv.org/abs/2611.30134) · [Full text](https://arxiv.org/pdf/2611.30134v2) · [Research profile](https://weightspaceprogramming.tech/research/wasp-streaming-personalization/)
+
 ## LLM reasoning over weights and experimental feedback
 
 ### [Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](https://rikiyat.github.io/blog/weight-space-programming/)
@@ -374,13 +434,13 @@ Compares fixed transformers with architectures designed by LLM weight writers, i
 
 ### [WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming](https://arxiv.org/abs/2611.25476)
 
-Bo Li, Taoyong Cui, Bob Zhang, Mengran Li, Chengyang Zhang, Yang Zhang, Pheng Ann Heng, Wanli Ouyang, Zhenfei Yin, Yingcheng Wu, Ling Yang.
+Bo Li, Taoyong Cui, Bob Zhang, Mengran Li, Chengyang Zhang, Yang Zhang, Pheng Ann Heng, Wanli Ouyang, Pengfei Li, Luxia Zhang, Zhenfei Yin, Yingcheng Wu, Ling Yang.
 
 arXiv · 2026-11-19
 
 A frozen language model writes reusable programs that construct weight updates for trained networks.
 
-[Paper](https://arxiv.org/abs/2611.25476) · [Full text](https://arxiv.org/html/2611.25476v1) · [Code](https://github.com/Gen-Verse/WeightCode) · [Data and experiment artifacts](https://huggingface.co/datasets/Boom5426/WeightCode) · [Research profile](https://weightspaceprogramming.tech/research/weightcode/)
+[Paper](https://arxiv.org/abs/2611.25476) · [Full text](https://arxiv.org/html/2611.25476v2) · [Code](https://github.com/Gen-Verse/WeightCode) · [Data and experiment artifacts](https://huggingface.co/datasets/Boom5426/WeightCode) · [Research profile](https://weightspaceprogramming.tech/research/weightcode/)
 
 ### [Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885)
 
@@ -451,6 +511,36 @@ arXiv · 2026-12-03
 StratEdit uses reasoning traces from easy and hard problems to identify weights that control how long a model reasons. Editing 0.24% of Qwen3.5-35B-A3B’s weights cut the mean reasoning length on MATH-512 from 7,745 tokens to 3,337. Accuracy rose from 83.3% to 93.3%.
 
 [Paper](https://arxiv.org/abs/2612.04220) · [Full text](https://arxiv.org/html/2612.04220v1) · [Research profile](https://weightspaceprogramming.tech/research/stratedit/)
+
+### [Weight-Space Programming of LoRA Adapters](https://zenodo.org/records/24816051)
+
+Vuk Rosić.
+
+Zenodo · 2026-12-03
+
+An agent uses task examples and model activations to calculate the two matrices of a LoRA adapter. On Banking77, editing the last layer ten steps into fine-tuning let Qwen3-0.6B reach the baseline’s final test accuracy in a third of the training steps.
+
+[Paper](https://zenodo.org/records/24816051) · [Full text](https://zenodo.org/api/records/24816051/files/PAPER.pdf/content) · [Research profile](https://weightspaceprogramming.tech/research/writing-lora-adapters/)
+
+### [Steer2Edit: From Activation Steering to Component-Level Editing](https://arxiv.org/abs/2602.09870)
+
+Chung-En Sun, Ge Yan, Zimo Wang, Tsui-Wei Weng.
+
+NeurIPS 2026 · 2026-02-11
+
+Steer2Edit uses a steering vector to identify the attention heads and MLP neurons that influence a behavior, then writes rank-one edits to their weights. The edited model runs its usual forward pass without adding the steering vector during generation.
+
+[Paper](https://arxiv.org/abs/2602.09870) · [Full text](https://arxiv.org/html/2602.09870v4) · [Code](https://github.com/Trustworthy-ML-Lab/Steer2Edit) · [Research profile](https://weightspaceprogramming.tech/research/steer2edit/)
+
+### [Neural Engineering with Weight-Space Programming: Efficient Tabular Predictors Built by LLMs](https://arxiv.org/abs/2612.01168)
+
+Janis Zenkner, Christian Bartelt, Markus Herre, Mihail Birsan.
+
+arXiv · 2026-12-02
+
+CoreTab gives a language-model agent labeled training rows and asks it to write the weights of a sparse ReLU network for tabular classification. Across 30 binary classification tasks, the networks had a median of 238 nonzero weights. At prediction time they need neither the agent nor the training data.
+
+[Paper](https://arxiv.org/abs/2612.01168) · [Full text](https://arxiv.org/html/2612.01168v1) · [Research profile](https://weightspaceprogramming.tech/research/coretab/)
 
 ## Replications, criticism and responses
 
@@ -554,6 +644,46 @@ Caleb DeLeeuw tested the original Sparks weight edit and a new Fable 5.2 edit on
 
 [Code](https://github.com/SolshineCode/weight-space-programming-replication) · [Data and experiment artifacts](https://github.com/SolshineCode/weight-space-programming-replication/blob/cd345e2615f9d7f4e5ec27227a1259f0de9c8c33/docs/headline_numbers.json) · [Research profile](https://weightspaceprogramming.tech/research/sparks-math-replication/)
 
+### [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676)
+
+Pedro Moreira, Leonida Lumburovska.
+
+arXiv · 2026-11-30
+
+OpenWSP gives agents the weights of small language models and 152 tasks: infer how a model was changed, edit a behavior, or improve a skill. On the benchmark’s 0–100 improvement index, GPT-6.1 Sol scored 51.0 and Qwen3.8-27B scored 7.5. A hidden evaluator scores the edited models.
+
+[Paper](https://arxiv.org/abs/2611.36676) · [Full text](https://arxiv.org/html/2611.36676v1) · [Project](https://moreirap12.github.io/OpenWSP/) · [Research profile](https://weightspaceprogramming.tech/research/openwsp-benchmark/)
+
+### [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890)
+
+Theodore O. Cochran.
+
+arXiv · 2026-12-04
+
+Cochran tested the Sparks edit on MATH-500 with Qwen3.5-0.8B’s thinking mode on and off. With thinking off, the unedited model scored 43.4%. The edited model with thinking on scored 7.85 points higher and generated 5.9 times as many tokens per answer.
+
+[Paper](https://arxiv.org/abs/2612.05890) · [Full text](https://arxiv.org/html/2612.05890v1) · [Research profile](https://weightspaceprogramming.tech/research/weight-edit-inference-configuration/)
+
+### [Can a Model Edit Its Own Weights? No.](https://morethanamachine.com/posts/can-a-model-edit-its-own-weights/)
+
+Nishaanth Reddy.
+
+More Than a Machine · 2026-11-29
+
+Reddy replayed a published Qwen3.5-27B self-edit at two output budgets on the same 200 math problems. At a limit of 16,384 tokens per answer, the edit raised accuracy by 4.5 percentage points. When the limit rose to 32,768, the edited and unedited models both scored 74.2%.
+
+[Replication report](https://morethanamachine.com/posts/can-a-model-edit-its-own-weights/) · [Research profile](https://weightspaceprogramming.tech/research/self-edit-token-budget/)
+
+### [Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space](https://arxiv.org/abs/2612.05484)
+
+Junchi Chen, Changtao Miao, Zhenchao Jin, Yuxiao Xiang, Kaichao Jiang, Haojie Yuan, Qi Chu, Tao Gong, Nenghai Yu.
+
+arXiv · 2026-12-04
+
+Chen and colleagues tested whether an agent could restore safeguards to an edited language model without the original weights or a record of the changes. On one edited Qwen3.5-2B checkpoint, restoration reduced the share of HarmBench responses classified as harmful from 76.10% to 8.18%.
+
+[Paper](https://arxiv.org/abs/2612.05484) · [Full text](https://arxiv.org/html/2612.05484v1#S4.T5) · [Research profile](https://weightspaceprogramming.tech/research/safety-restoration-weight-edits/)
+
 ## Tutorials, tools and collections
 
 ### [Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing](https://zenodo.org/records/24578746)
@@ -605,6 +735,16 @@ GitHub collection
 A reading collection connecting direct weight programming, community experiments, compilers, weight generation and model editing.
 
 [Curated collection](https://github.com/brighterr/awesome-wsp) · [Research profile](https://weightspaceprogramming.tech/research/awesome-wsp-brighterr/)
+
+### [WebBrain-LingLoop-8B-A1.3B Weight-Space Programming](https://huggingface.co/jstarks/WebBrain-LingLoop-8B-A1.3B-Weight-Space-Programming)
+
+JStarks.
+
+Hugging Face · 2026-12-04
+
+JStarks edited the gates and output weights of WebBrain-LingLoop and released the resulting checkpoint. On the author’s 160 agent and reasoning tests, the original model passed 121 and the edited model passed 137.
+
+[Model weights](https://huggingface.co/jstarks/WebBrain-LingLoop-8B-A1.3B-Weight-Space-Programming) · [Research profile](https://weightspaceprogramming.tech/research/webbrain-lingloop-weight-edit/)
 
 ## Use the collection
 
