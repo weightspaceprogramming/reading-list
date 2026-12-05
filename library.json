@@ -3276,7 +3276,8 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{handwired,\n  title = {{Handwired}},\n  author = {Lou, Cheng},\n  year = {2026},\n  howpublished = {GitHub},\n  url = {https://github.com/chenglou/handwired}\n}\n"
+      "bibtex": "@misc{handwired,\n  title = {{Handwired}},\n  author = {Lou, Cheng},\n  year = {2026},\n  howpublished = {GitHub},\n  url = {https://github.com/chenglou/handwired}\n}\n",
+      "date": ""
     },
     {
       "id": "weights2fix",
@@ -3360,7 +3361,8 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{weightwright,\n  title = {{Weightwright: a weight-space programming toolkit with a pre-registered evidence trail}},\n  author = {Çalkap, Kadir Gökhan},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/GokhanCalkap/weightwright},\n  urldate = {2026-12-05}\n}\n"
+      "bibtex": "@misc{weightwright,\n  title = {{Weightwright: a weight-space programming toolkit with a pre-registered evidence trail}},\n  author = {Çalkap, Kadir Gökhan},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/GokhanCalkap/weightwright},\n  urldate = {2026-12-05}\n}\n",
+      "date": ""
     },
     {
       "id": "puppeteer",
@@ -3395,7 +3397,8 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{puppeteer,\n  title = {{Puppeteer}},\n  author = {{llinauer}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/llinauer/puppeteer},\n  urldate = {2026-12-05}\n}\n"
+      "bibtex": "@misc{puppeteer,\n  title = {{Puppeteer}},\n  author = {{llinauer}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/llinauer/puppeteer},\n  urldate = {2026-12-05}\n}\n",
+      "date": ""
     },
     {
       "id": "local-wsp-experiments",
@@ -3430,7 +3433,8 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{local-wsp-experiments,\n  title = {{Agentic Weight-Space Programming with Local LLMs}},\n  author = {{yt-repos}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/yt-repos/local-wsp-experiments},\n  urldate = {2026-12-05}\n}\n"
+      "bibtex": "@misc{local-wsp-experiments,\n  title = {{Agentic Weight-Space Programming with Local LLMs}},\n  author = {{yt-repos}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/yt-repos/local-wsp-experiments},\n  urldate = {2026-12-05}\n}\n",
+      "date": ""
     }
   ]
 }
