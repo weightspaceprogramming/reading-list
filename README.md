@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-71 resources. Updated 2026-12-04.
+78 resources. Updated 2026-12-05.
 
 ## Start here
 
@@ -87,6 +87,16 @@ Zenodo · 2026-11-11
 Westerbeck fits a classifier to examples from a written rule and packs its weights into four-bit synapses. Program-as-Weights uses a trained neural compiler to turn a natural-language function description into a LoRA adapter for a frozen interpreter. Both build the function once for repeated local use. The specialists pass typed state from one decision to the next. In the Akida simulator, they completed all 15 test trajectories across three tasks.
 
 [Paper](https://zenodo.org/records/24142767) · [Full text](https://zenodo.org/api/records/24142767/files/singularity-4bits-v4.pdf/content) · [Research profile](https://weightspaceprogramming.tech/research/compiling-bounded-specialist-chains/)
+
+### [Handwired](https://github.com/chenglou/handwired)
+
+Cheng Lou.
+
+GitHub
+
+Compiles JavaScript builder programs into numeric networks of weighted sums, products and ReLU operations. The demos run stateful browser interfaces, train compiled weights and search JSON documents with WebGPU.
+
+[Code](https://github.com/chenglou/handwired) · [Tutorial](https://github.com/chenglou/handwired/blob/main/docs/tutorial.md) · [Research profile](https://weightspaceprogramming.tech/research/handwired/)
 
 ## Trained compilers and weight generators
 
@@ -542,6 +552,46 @@ CoreTab gives a language-model agent labeled training rows and asks it to write 
 
 [Paper](https://arxiv.org/abs/2612.01168) · [Full text](https://arxiv.org/html/2612.01168v1) · [Research profile](https://weightspaceprogramming.tech/research/coretab/)
 
+### [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434)
+
+Aisha Ajmal, Elyas Asadi Shamsabadi, Luming Shen, Daniel Dias-da-Costa.
+
+arXiv:2612.05434 · 2026-12-03
+
+An LLM agent repairs and adapts segmentation networks by editing their weights. Tests span five maintenance tasks and eleven datasets. The agent inspects weights and validation images, then records edits in a replayable log. The submitted network is rebuilt from the edit log and evaluated on unseen test images.
+
+[Paper](https://arxiv.org/abs/2612.05434) · [Full text](https://arxiv.org/html/2612.05434v1) · [Code](https://github.com/aishaajmal-sydney/weights2fix) · [Research profile](https://weightspaceprogramming.tech/research/weights2fix/)
+
+### [Weightwright](https://github.com/GokhanCalkap/weightwright)
+
+Kadir Gökhan Çalkap.
+
+GitHub
+
+An LLM editor selects which tensors to retain from a math fine-tune and which to restore from its base model. The published Llama-3.2-3B recipe keeps the fine-tuned MLPs in blocks 12–23 and uses base weights elsewhere. The merged model runs as a standard language model; the repository includes the editing tools and evaluation records.
+
+[Code](https://github.com/GokhanCalkap/weightwright) · [Research profile](https://weightspaceprogramming.tech/research/weightwright/)
+
+### [Puppeteer](https://github.com/llinauer/puppeteer)
+
+llinauer.
+
+GitHub
+
+An LLM writes numerical weights for small policies in CartPole, MountainCar and LunarLander. After each rollout, the editor receives the trajectory and current weights, then returns a JSON tensor patch. An eight-unit tanh policy runs on CPU, with frozen and random-edit baselines and held-out evaluation seeds.
+
+[Code](https://github.com/llinauer/puppeteer) · [Research profile](https://weightspaceprogramming.tech/research/puppeteer/)
+
+### [Agentic Weight-Space Programming with Local LLMs](https://github.com/yt-repos/local-wsp-experiments)
+
+yt-repos.
+
+GitHub
+
+A local agent edits Granite 4.0 350M to reduce unnecessary tool calls. The repository includes the saved embedding-row edit and evaluation code. The agent uses first-token log probabilities to construct an edit to the tool-call token embedding. The edited GGUF model runs in llama.cpp; the report compares BF16 and requantized Q8 results.
+
+[Code](https://github.com/yt-repos/local-wsp-experiments) · [Research profile](https://weightspaceprogramming.tech/research/local-wsp-experiments/)
+
 ## Replications, criticism and responses
 
 ### [The 'Astra can read and write weights to improve Qwen' post is misleading](https://honnibal.dev/blog/astra-read-write-misleading)
@@ -745,6 +795,26 @@ Hugging Face · 2026-12-04
 JStarks edited the gates and output weights of WebBrain-LingLoop and released the resulting checkpoint. On the author’s 160 agent and reasoning tests, the original model passed 121 and the edited model passed 137.
 
 [Model weights](https://huggingface.co/jstarks/WebBrain-LingLoop-8B-A1.3B-Weight-Space-Programming) · [Research profile](https://weightspaceprogramming.tech/research/webbrain-lingloop-weight-edit/)
+
+### [Program-as-Weights: compiling a natural-language spec into a tiny local model](https://ai.satyajit.si/articles/program-as-weights)
+
+Satyajit Ghana.
+
+Technical post · 2026-07-04
+
+Explains how PAW turns a natural-language function description into a reusable LoRA adapter. Diagrams connect the trained compiler and learned LoRA bases to the frozen interpreter that runs the function locally.
+
+[Article](https://ai.satyajit.si/articles/program-as-weights) · [Research profile](https://weightspaceprogramming.tech/research/ghana-paw-explainer/)
+
+### [Weight-space programming: what the agent's 131,072-weight edit to Qwen3.5-0.8B actually is](https://ai.satyajit.si/articles/weight-space-programming)
+
+Satyajit Ghana.
+
+Technical post · 2026-11-09
+
+Dissects the two-layer rank-one edit in Sparks using checkpoint differences, agent logs and control interventions. Reconstructs the edit’s directions, neuron masks and strength, then tests how they change repetitive and productive text.
+
+[Article](https://ai.satyajit.si/articles/weight-space-programming) · [Research profile](https://weightspaceprogramming.tech/research/ghana-sparks-weight-edit/)
 
 ## Use the collection
 

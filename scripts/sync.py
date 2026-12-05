@@ -14,6 +14,7 @@ GROUPS = [
     ("Foundations and formal compilation", [
         "fast-weight-memories", "a-neural-compiler", "thinking-like-transformers", "tracr", "spec2weights",
         "compiling-bounded-specialist-chains",
+        "handwired",
     ]),
     ("Trained compilers and weight generators", [
         "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
@@ -32,6 +33,7 @@ GROUPS = [
         "auto-weight-space-programming", "cross-scale-weight-editing", "policypolish",
         "cell-type-weight-editing", "stratedit",
         "writing-lora-adapters", "steer2edit", "coretab",
+        "weights2fix", "weightwright", "puppeteer", "local-wsp-experiments",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
@@ -44,12 +46,20 @@ GROUPS = [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
         "awesome-wsp-boom5426", "awesome-wsp-brighterr",
         "webbrain-lingloop-weight-edit",
+        "ghana-paw-explainer", "ghana-sparks-weight-edit",
     ]),
 ]
 
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    "ghana-paw-explainer": ('execution',),
+    "ghana-sparks-weight-edit": ('execution',),
+    "handwired": ('execution',),
+    "weights2fix": ('construction', 'execution'),
+    "weightwright": ('construction', 'execution'),
+    "puppeteer": ('construction', 'execution'),
+    "local-wsp-experiments": ('construction', 'execution'),
     "coretab": ("execution",),
     "fastlvu": ("execution",),
     "few-shot-author-style-adapters": ("execution",),

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "entries": [
     {
       "id": "hypernetworks",
@@ -3175,6 +3175,262 @@
       ],
       "featured": false,
       "bibtex": "@misc{openwsp-benchmark,\n  title = {{How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models}},\n  author = {Pedro Moreira and Leonida Lumburovska},\n  year = {2026},\n  date = {2026-11-30},\n  eprint = {2611.36676},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.36676}\n}\n"
+    },
+    {
+      "id": "ghana-paw-explainer",
+      "title": "Program-as-Weights: compiling a natural-language spec into a tiny local model",
+      "authors": [
+        "Satyajit Ghana"
+      ],
+      "date": "2026-07-04",
+      "kind": "article",
+      "venue": "Technical post",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Explains how PAW turns a natural-language function description into a reusable LoRA adapter.",
+        "execution": "Diagrams connect the trained compiler and learned LoRA bases to the frozen interpreter that runs the function locally."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://ai.satyajit.si/articles/program-as-weights",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{ghana-paw-explainer,\n  title = {{Program-as-Weights: compiling a natural-language spec into a tiny local model}},\n  author = {Ghana, Satyajit},\n  year = {2026},\n  date = {2026-07-04},\n  howpublished = {Technical post},\n  url = {https://ai.satyajit.si/articles/program-as-weights}\n}\n"
+    },
+    {
+      "id": "ghana-sparks-weight-edit",
+      "title": "Weight-space programming: what the agent's 131,072-weight edit to Qwen3.5-0.8B actually is",
+      "authors": [
+        "Satyajit Ghana"
+      ],
+      "date": "2026-11-09",
+      "kind": "article",
+      "venue": "Technical post",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Dissects the two-layer rank-one edit in Sparks using checkpoint differences, agent logs and control interventions.",
+        "execution": "Reconstructs the edit’s directions, neuron masks and strength, then tests how they change repetitive and productive text."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://ai.satyajit.si/articles/weight-space-programming",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{ghana-sparks-weight-edit,\n  title = {{Weight-space programming: what the agent's 131,072-weight edit to Qwen3.5-0.8B actually is}},\n  author = {Ghana, Satyajit},\n  year = {2026},\n  date = {2026-11-09},\n  howpublished = {Technical post},\n  url = {https://ai.satyajit.si/articles/weight-space-programming}\n}\n"
+    },
+    {
+      "id": "handwired",
+      "title": "Handwired",
+      "authors": [
+        "Cheng Lou"
+      ],
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "code",
+        "network"
+      ],
+      "en": {
+        "summary": "Compiles JavaScript builder programs into numeric networks of weighted sums, products and ReLU operations.",
+        "execution": "The demos run stateful browser interfaces, train compiled weights and search JSON documents with WebGPU."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/chenglou/handwired",
+          "kind": "code"
+        },
+        {
+          "label": "Tutorial",
+          "url": "https://github.com/chenglou/handwired/blob/main/docs/tutorial.md",
+          "kind": "guide"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{handwired,\n  title = {{Handwired}},\n  author = {Lou, Cheng},\n  year = {2026},\n  howpublished = {GitHub},\n  url = {https://github.com/chenglou/handwired}\n}\n"
+    },
+    {
+      "id": "weights2fix",
+      "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "authors": [
+        "Aisha Ajmal",
+        "Elyas Asadi Shamsabadi",
+        "Luming Shen",
+        "Daniel Dias-da-Costa"
+      ],
+      "date": "2026-12-03",
+      "kind": "paper",
+      "venue": "arXiv:2612.05434",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "An LLM agent repairs and adapts segmentation networks by editing their weights. Tests span five maintenance tasks and eleven datasets.",
+        "construction": "The agent inspects weights and validation images, then records edits in a replayable log.",
+        "training": "Weight edits use tensor operations without gradients or optimizers.",
+        "execution": "The submitted network is rebuilt from the edit log and evaluated on unseen test images."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05434",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.05434v1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/aishaajmal-sydney/weights2fix",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weights2fix,\n  title = {{Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights}},\n  author = {Ajmal, Aisha and Asadi Shamsabadi, Elyas and Shen, Luming and Dias-da-Costa, Daniel},\n  year = {2026},\n  date = {2026-12-03},\n  eprint = {2612.05434},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.AI},\n  url = {https://arxiv.org/abs/2612.05434}\n}\n"
+    },
+    {
+      "id": "weightwright",
+      "title": "Weightwright",
+      "authors": [
+        "Kadir Gökhan Çalkap"
+      ],
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "An LLM editor selects which tensors to retain from a math fine-tune and which to restore from its base model.",
+        "construction": "The published Llama-3.2-3B recipe keeps the fine-tuned MLPs in blocks 12–23 and uses base weights elsewhere.",
+        "training": "Checkpoint merging requires no additional model training.",
+        "execution": "The merged model runs as a standard language model; the repository includes the editing tools and evaluation records."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/GokhanCalkap/weightwright",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weightwright,\n  title = {{Weightwright: a weight-space programming toolkit with a pre-registered evidence trail}},\n  author = {Çalkap, Kadir Gökhan},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/GokhanCalkap/weightwright},\n  urldate = {2026-12-05}\n}\n"
+    },
+    {
+      "id": "puppeteer",
+      "title": "Puppeteer",
+      "authors": [
+        "llinauer"
+      ],
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "An LLM writes numerical weights for small policies in CartPole, MountainCar and LunarLander.",
+        "construction": "After each rollout, the editor receives the trajectory and current weights, then returns a JSON tensor patch.",
+        "training": "Edits replace parameter values directly, without gradients or an optimizer.",
+        "execution": "An eight-unit tanh policy runs on CPU, with frozen and random-edit baselines and held-out evaluation seeds."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/llinauer/puppeteer",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{puppeteer,\n  title = {{Puppeteer}},\n  author = {{llinauer}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/llinauer/puppeteer},\n  urldate = {2026-12-05}\n}\n"
+    },
+    {
+      "id": "local-wsp-experiments",
+      "title": "Agentic Weight-Space Programming with Local LLMs",
+      "authors": [
+        "yt-repos"
+      ],
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A local agent edits Granite 4.0 350M to reduce unnecessary tool calls. The repository includes the saved embedding-row edit and evaluation code.",
+        "construction": "The agent uses first-token log probabilities to construct an edit to the tool-call token embedding.",
+        "training": "The edit changes 1,021 stored components without gradient-based training.",
+        "execution": "The edited GGUF model runs in llama.cpp; the report compares BF16 and requantized Q8 results."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/yt-repos/local-wsp-experiments",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{local-wsp-experiments,\n  title = {{Agentic Weight-Space Programming with Local LLMs}},\n  author = {{yt-repos}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/yt-repos/local-wsp-experiments},\n  urldate = {2026-12-05}\n}\n"
     }
   ]
 }
