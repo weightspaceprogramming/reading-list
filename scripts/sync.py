@@ -24,6 +24,9 @@ GROUPS = [
         "swage-browser", "loraception", "fastlvu",
         "few-shot-author-style-adapters", "poly-prag", "wasp-streaming-personalization",
     ]),
+    ("Numerical weight editing and task adaptation", [
+        "rv-wsp", "deletion-tuning", "mathematics-weight-space-programming",
+    ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
         "weightloop", "exploring-weight-space-programming", "weight-space-policy-verification",
@@ -41,18 +44,33 @@ GROUPS = [
         "blind-weight-editing", "accepting-weight-space-repairs", "compile-learn-or-both", "sparks-math-replication",
         "openwsp-benchmark", "weight-edit-inference-configuration", "self-edit-token-budget",
         "safety-restoration-weight-edits",
+        "extinguishing-weight-space-sparks", "snowflake-weight-space-replication", "strauss-weight-space-experiments", "genomics-shortcut-repair", "weights-only-replication", "knowing-is-not-committing", "llm-weight-editing-study", "minatar-weight-space-bench",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
         "awesome-wsp-boom5426", "awesome-wsp-brighterr",
         "webbrain-lingloop-weight-edit",
         "ghana-paw-explainer", "ghana-sparks-weight-edit",
+        "weight-space-programming-skill", "oumi-weights-lab",
     ]),
 ]
 
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    'rv-wsp': ('construction', 'training', 'execution'),
+    'extinguishing-weight-space-sparks': ('construction', 'training', 'execution'),
+    'snowflake-weight-space-replication': ('construction', 'training', 'execution'),
+    'strauss-weight-space-experiments': ('construction', 'training', 'execution'),
+    'genomics-shortcut-repair': ('construction', 'training', 'execution'),
+    'deletion-tuning': ('construction', 'training', 'execution'),
+    'weights-only-replication': ('construction', 'training', 'execution'),
+    'weight-space-programming-skill': ('construction', 'training', 'execution'),
+    'mathematics-weight-space-programming': ('construction', 'training', 'execution'),
+    'knowing-is-not-committing': ('construction', 'training', 'execution'),
+    'llm-weight-editing-study': ('construction', 'training', 'execution'),
+    'minatar-weight-space-bench': ('construction', 'training', 'execution'),
+    'oumi-weights-lab': ('construction', 'training', 'execution'),
     "ghana-paw-explainer": ('execution',),
     "ghana-sparks-weight-edit": ('execution',),
     "handwired": ('execution',),

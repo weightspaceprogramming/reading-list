@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "entries": [
     {
       "id": "hypernetworks",
@@ -3435,6 +3435,528 @@
       "featured": false,
       "bibtex": "@misc{local-wsp-experiments,\n  title = {{Agentic Weight-Space Programming with Local LLMs}},\n  author = {{yt-repos}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/yt-repos/local-wsp-experiments},\n  urldate = {2026-12-05}\n}\n",
       "date": ""
+    },
+    {
+      "title": "RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition",
+      "authors": [
+        "Haonan Tong",
+        "Zheng Pan"
+      ],
+      "id": "rv-wsp",
+      "date": "2026-12-04",
+      "kind": "paper",
+      "venue": "arXiv:2612.07010",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "RV-WSP fits ten class-answer vocabulary rows to adapt a vision-language model for visual recognition.",
+        "construction": "Each fit uses cached activations from 640 labeled images and 200 separate development images.",
+        "training": "Ridge regression or a multinomial residual determines the row updates without backpropagating through the base model.",
+        "execution": "The edited model generates complete answers from one image. Tests compare Qwen3.5-0.8B and SmolVLM-256M with their base models and rank-8 LoRA on four datasets."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.07010",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.07010v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{rv-wsp,\n  title = {{RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition}},\n  author = {Tong, Haonan and Pan, Zheng},\n  year = {2026},\n  date = {2026-12-04},\n  eprint = {2612.07010},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.07010}\n}\n"
+    },
+    {
+      "title": "Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights",
+      "authors": [
+        "Laven Srivastava",
+        "Harsh Nandwani"
+      ],
+      "id": "extinguishing-weight-space-sparks",
+      "date": "",
+      "kind": "paper",
+      "venue": "arXiv:2612.07194",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Counterfactual tests change a network’s behavior while retaining recognizable weight patterns, then ask language models to identify its function.",
+        "construction": "The study modifies Pong policies and image generators and tests construction and repair on small networks and ResNets.",
+        "training": "Three frontier models inspect and directly edit weights with different access to rules, examples and evaluations.",
+        "execution": "The editors misidentify the modified Pong and image networks. GPT-6 Astra repairs 3 of 12 planted faults from weights alone and 9 of 12 with 64 labeled examples."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.07194",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.07194v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{extinguishing-weight-space-sparks,\n  title = {{Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights}},\n  author = {Srivastava, Laven and Nandwani, Harsh},\n  year = {2026},\n  eprint = {2612.07194},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.07194}\n}\n"
+    },
+    {
+      "title": "Weight-Space Programming on Snowflake",
+      "authors": [
+        "Josh Reini"
+      ],
+      "id": "snowflake-weight-space-replication",
+      "date": "",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A runnable reproduction of the Sparks car-policy edit using GPT-6 Astra through Snowflake Cortex.",
+        "construction": "The editor receives the original weights, scene and recorded trajectory. An added instruction asks it to make actions depend on the physical state.",
+        "training": "A single model response supplies numerical tensor edits, with no gradient optimizer.",
+        "execution": "On 1,024 paired Kinetix episodes, the state-dependent edit succeeds in all episodes; the original policy and the edit from the original prompt succeed in none."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/Snowflake-Labs/weight-space-programming",
+          "kind": "code"
+        },
+        {
+          "label": "Article",
+          "url": "https://www.snowflake.com/en/developers/blog/editing-neural-network-weights-with-an-llm/",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{snowflake-weight-space-replication,\n  title = {{Weight-Space Programming on Snowflake}},\n  author = {Reini, Josh},\n  year = {2026},\n  howpublished = {Software and research report},\n  url = {https://github.com/Snowflake-Labs/weight-space-programming}\n}\n"
+    },
+    {
+      "title": "Experiments in Weight-Space Programming",
+      "authors": [
+        "Jacob Strauss"
+      ],
+      "id": "strauss-weight-space-experiments",
+      "date": "2026-11-17",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A NumPy harness lets a language model construct and edit networks for six classic machine-learning tasks.",
+        "construction": "The agent receives the task, architecture and weights, with bounded access to examples and validation scores inside a Docker sandbox.",
+        "training": "The agent writes numerical weights directly; the test set is scored at the start and end of the run.",
+        "execution": "Examples cover MNIST, CartPole, IMDB, Two Spirals, bracket completion and Shakespeare character prediction. The report describes the edits and compares them with gradient training."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/jda5/wsp-experiments",
+          "kind": "code"
+        },
+        {
+          "label": "Article",
+          "url": "https://jacobstrauss.bearblog.dev/experiments-in-weight-space-programming/",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{strauss-weight-space-experiments,\n  title = {{Experiments in Weight-Space Programming}},\n  author = {Strauss, Jacob},\n  year = {2026},\n  date = {2026-11-17},\n  howpublished = {Software and research report},\n  url = {https://github.com/jda5/wsp-experiments}\n}\n"
+    },
+    {
+      "id": "genomics-shortcut-repair",
+      "title": "Can an LLM agent detect and repair a planted shortcut in a genomics CNN without data? A preregistered, blinded test of weight-space programming",
+      "authors": [
+        "Alexandre Bruni-Cardoso"
+      ],
+      "date": "2026-11-07",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A blinded study tests whether an LLM detects and repairs planted shortcuts in DNA-sequence classifiers.",
+        "construction": "The study uses 28 convolutional networks; each repair session allows zero or 50 metered model queries.",
+        "training": "The classifiers are pretrained; the agent inspects and edits their tensors.",
+        "execution": "Two of 36 sessions on shortcut-bearing models meet the study’s repair criterion."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24040592",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/brunicardoso/weight-space-programming-genomics",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{genomics-shortcut-repair,\n  title = {{Can an LLM agent detect and repair a planted shortcut in a genomics CNN without data? A preregistered, blinded test of weight-space programming}},\n  author = {Alexandre Bruni-Cardoso},\n  year = {2026},\n  date = {2026-11-07},\n  url = {https://zenodo.org/records/24040592}\n}\n"
+    },
+    {
+      "id": "deletion-tuning",
+      "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+      "authors": [
+        "Jack Lu",
+        "Zhenbang Yang",
+        "Mike Lasby",
+        "Tejas Pote",
+        "Yani Ioannou",
+        "Mengye Ren"
+      ],
+      "date": "2026-11-07",
+      "kind": "paper",
+      "venue": "NeurIPS 2026",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Deletion Tuning adapts a language model by learning which pretrained weights to set to zero.",
+        "construction": "Task examples or rewards train a binary mask over frozen gate-projection weights.",
+        "training": "Mask logits are optimized by supervised learning, reinforcement learning or self-distillation.",
+        "execution": "A compressed task mask is applied to the base model for standard inference."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.10866",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.10866v1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/agentic-learning-ai-lab/deleting-weights",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{deletion-tuning,\n  title = {{The Surprising Effectiveness of Deleting Weights in LLM Post-Training}},\n  author = {Jack Lu and Zhenbang Yang and Mike Lasby and Tejas Pote and Yani Ioannou and Mengye Ren},\n  year = {2026},\n  date = {2026-11-07},\n  url = {https://arxiv.org/abs/2611.10866},\n  eprint = {2611.10866},\n  archivePrefix = {arXiv}\n}\n"
+    },
+    {
+      "id": "weights-only-replication",
+      "title": "Reading networks from their weights alone",
+      "authors": [
+        "Juho Park"
+      ],
+      "date": "2026-11-04",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A replication removes task descriptions from prompts that ask language models to identify neural networks.",
+        "construction": "Game prompts range from full task descriptions to layer sizes and weights alone.",
+        "training": "The tested networks are pretrained game policies and networks fitted to physical equations.",
+        "execution": "Opus 5.5 identifies all four games from weights alone and recovers one of five full physics equations."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/jhpark94/weights-only-replication",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weights-only-replication,\n  title = {{Reading networks from their weights alone}},\n  author = {Juho Park},\n  year = {2026},\n  date = {2026-11-04},\n  url = {https://github.com/jhpark94/weights-only-replication},\n  howpublished = {GitHub}\n}\n"
+    },
+    {
+      "id": "weight-space-programming-skill",
+      "title": "Weight-Space Programming & Mechanistic Interpretability Skill",
+      "authors": [
+        "Nate Heydt"
+      ],
+      "date": "2026-11-06",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "formal",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit",
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "PyTorch functions implement direct weight edits and classifier construction.",
+        "construction": "The toolkit includes concept erasure, column edits, classifier synthesis and dormant-neuron edits.",
+        "training": "Closed-form methods and gradient-free optimization use calibration data and forward evaluations.",
+        "execution": "Reference notes explain how to combine the primitives for a three-class ModernBERT classifier."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/heydtn/weight-space-programming-skill",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-space-programming-skill,\n  title = {{Weight-Space Programming \\& Mechanistic Interpretability Skill}},\n  author = {Nate Heydt},\n  year = {2026},\n  date = {2026-11-06},\n  url = {https://github.com/heydtn/weight-space-programming-skill},\n  howpublished = {GitHub}\n}\n"
+    },
+    {
+      "id": "mathematics-weight-space-programming",
+      "title": "The Mathematics of Weight-Space Programming",
+      "authors": [
+        "Miquel Noguer Alonso"
+      ],
+      "date": "2026-11-04",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "formal",
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "An analysis derives weight edits that change target outputs while preserving responses to protected inputs and specified output margins.",
+        "construction": "The editor solves constrained optimization problems for a transformer’s final MLP.",
+        "training": "Pretrained weights, target changes and protected activations define the edit.",
+        "execution": "Experiments cover 15 small transformers and two GPT-2 checkpoints on CounterFact."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/23933591",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://zenodo.org/api/records/23933591/files/The_Mathematics_of_Weight_Space_Programming.pdf/content",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{mathematics-weight-space-programming,\n  title = {{The Mathematics of Weight-Space Programming}},\n  author = {Noguer Alonso, Miquel},\n  year = {2026},\n  date = {2026-11-04},\n  url = {https://zenodo.org/records/23933591},\n  doi = {10.5281/zenodo.23933591}\n}\n"
+    },
+    {
+      "id": "knowing-is-not-committing",
+      "title": "Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model",
+      "authors": [
+        "Dave Uhlemann"
+      ],
+      "date": "2026-11-08",
+      "kind": "paper",
+      "venue": "Zenodo · v0.6",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A Qwen3.5-0.8B study reproduces a loop-reversal edit and adds a truth-gated stopping mechanism.",
+        "construction": "The stopping edit writes calibrated directions into 16 neurons in layer 15.",
+        "training": "Truth probes are fitted on activations; a separate model variant copies pretrained MLP tensors.",
+        "execution": "The repository provides the report, edit builders, per-question results and WT-A model weights."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/24601235",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/NeoCortex0815/knowing-is-not-committing",
+          "kind": "code"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A",
+          "kind": "model"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{knowing-is-not-committing,\n  title = {{Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model}},\n  author = {Dave Uhlemann},\n  year = {2026},\n  date = {2026-11-08},\n  url = {https://zenodo.org/records/24601235},\n  doi = {10.5281/zenodo.24601235}\n}\n"
+    },
+    {
+      "id": "llm-weight-editing-study",
+      "title": "Editing Neural Networks with Language Models",
+      "authors": [
+        "Davut Emre Taşar"
+      ],
+      "date": "2026-11-04",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "LLM agents edit a damaged Adult census-income classifier and SmolLM2-1.7B, with exact prompts, numeric predictions and scoring code.",
+        "construction": "Editors propose bounded tensor patches and select candidates using development examples.",
+        "training": "The Adult classifier is trained before damage; the editing stage changes stored weights directly.",
+        "execution": "The selected Adult edit raises balanced accuracy from 78.59% to 79.02% and lowers accuracy from 82.86% to 82.63%; the SmolLM2 experiments retain the unchanged model."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/detasar/llm-weight-editing-study",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{llm-weight-editing-study,\n  title = {{Editing Neural Networks with Language Models}},\n  author = {Taşar, Davut Emre},\n  year = {2026},\n  date = {2026-11-04},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/detasar/llm-weight-editing-study},\n  urldate = {2026-12-06}\n}\n"
+    },
+    {
+      "id": "minatar-weight-space-bench",
+      "title": "weight-space-bench",
+      "authors": [
+        "eomcaleb"
+      ],
+      "date": "",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A benchmark asks language models to write complete neural policies for Breakout, Seaquest and Asterix.",
+        "construction": "Each model receives game rules, source code and a zero-initialized 600–32–32–6 network.",
+        "training": "Weights are written in one reply, without training or game feedback during construction.",
+        "execution": "Each model produces three networks per game; each network is evaluated over 1,000 episodes against random play and PPO references."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/eomcaleb/weight-space-bench",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{minatar-weight-space-bench,\n  title = {{weight-space-bench}},\n  author = {{eomcaleb}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/eomcaleb/weight-space-bench},\n  urldate = {2026-12-06}\n}\n"
+    },
+    {
+      "id": "oumi-weights-lab",
+      "title": "Oumi Weights Lab",
+      "authors": [
+        "Oumi"
+      ],
+      "date": "",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A Python workspace lets agents inspect, edit, evaluate and export an open-weight language model without reloading it between operations.",
+        "construction": "The agent submits Python snippets to a persistent model worker and records reversible tensor edits.",
+        "training": "The toolkit provides direct weight manipulation, evaluation and undo operations.",
+        "execution": "It exports Hugging Face checkpoints with an edit manifest and includes a replay of the published Sparks Qwen edit."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/oumi-ai/weights-lab",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{oumi-weights-lab,\n  title = {{Oumi Weights Lab}},\n  author = {{Oumi}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/oumi-ai/weights-lab},\n  urldate = {2026-12-06}\n}\n"
     }
   ]
 }

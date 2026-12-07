@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-78 resources. Updated 2026-12-05.
+91 resources. Updated 2026-12-06.
 
 ## Start here
 
@@ -20,6 +20,7 @@ An annotated collection of research on representing and constructing programs in
 
 - [Foundations and formal compilation](#foundations-and-formal-compilation)
 - [Trained compilers and weight generators](#trained-compilers-and-weight-generators)
+- [Numerical weight editing and task adaptation](#numerical-weight-editing-and-task-adaptation)
 - [LLM reasoning over weights and experimental feedback](#llm-reasoning-over-weights-and-experimental-feedback)
 - [Replications, criticism and responses](#replications-criticism-and-responses)
 - [Tutorials, tools and collections](#tutorials-tools-and-collections)
@@ -329,6 +330,38 @@ arXiv · 2026-11-24
 WASP learns to generate personal LoRA adapters from a user’s interaction history. After each new interaction, it updates a fixed-size user representation and generates new adapter weights without rereading earlier interactions.
 
 [Paper](https://arxiv.org/abs/2611.30134) · [Full text](https://arxiv.org/pdf/2611.30134v2) · [Research profile](https://weightspaceprogramming.tech/research/wasp-streaming-personalization/)
+
+## Numerical weight editing and task adaptation
+
+### [RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition](https://arxiv.org/abs/2612.07010)
+
+Haonan Tong, Zheng Pan.
+
+arXiv:2612.07010 · 2026-12-04
+
+RV-WSP fits ten class-answer vocabulary rows to adapt a vision-language model for visual recognition. Each fit uses cached activations from 640 labeled images and 200 separate development images. Ridge regression or a multinomial residual determines the row updates without backpropagating through the base model. The edited model generates complete answers from one image. Tests compare Qwen3.5-0.8B and SmolVLM-256M with their base models and rank-8 LoRA on four datasets.
+
+[Paper](https://arxiv.org/abs/2612.07010) · [Full text](https://arxiv.org/html/2612.07010v1) · [Research profile](https://weightspaceprogramming.tech/research/rv-wsp/)
+
+### [The Surprising Effectiveness of Deleting Weights in LLM Post-Training](https://arxiv.org/abs/2611.10866)
+
+Jack Lu, Zhenbang Yang, Mike Lasby, Tejas Pote, Yani Ioannou, Mengye Ren.
+
+NeurIPS 2026 · 2026-11-07
+
+Deletion Tuning adapts a language model by learning which pretrained weights to set to zero. Task examples or rewards train a binary mask over frozen gate-projection weights. Mask logits are optimized by supervised learning, reinforcement learning or self-distillation. A compressed task mask is applied to the base model for standard inference.
+
+[Paper](https://arxiv.org/abs/2611.10866) · [Full text](https://arxiv.org/html/2611.10866v1) · [Code](https://github.com/agentic-learning-ai-lab/deleting-weights) · [Research profile](https://weightspaceprogramming.tech/research/deletion-tuning/)
+
+### [The Mathematics of Weight-Space Programming](https://zenodo.org/records/23933591)
+
+Miquel Noguer Alonso.
+
+Zenodo · 2026-11-04
+
+An analysis derives weight edits that change target outputs while preserving responses to protected inputs and specified output margins. The editor solves constrained optimization problems for a transformer’s final MLP. Pretrained weights, target changes and protected activations define the edit. Experiments cover 15 small transformers and two GPT-2 checkpoints on CounterFact.
+
+[Paper](https://zenodo.org/records/23933591) · [Full text](https://zenodo.org/api/records/23933591/files/The_Mathematics_of_Weight_Space_Programming.pdf/content) · [Research profile](https://weightspaceprogramming.tech/research/mathematics-weight-space-programming/)
 
 ## LLM reasoning over weights and experimental feedback
 
@@ -734,6 +767,86 @@ Chen and colleagues tested whether an agent could restore safeguards to an edite
 
 [Paper](https://arxiv.org/abs/2612.05484) · [Full text](https://arxiv.org/html/2612.05484v1#S4.T5) · [Research profile](https://weightspaceprogramming.tech/research/safety-restoration-weight-edits/)
 
+### [Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights](https://arxiv.org/abs/2612.07194)
+
+Laven Srivastava, Harsh Nandwani.
+
+arXiv:2612.07194
+
+Counterfactual tests change a network’s behavior while retaining recognizable weight patterns, then ask language models to identify its function. The study modifies Pong policies and image generators and tests construction and repair on small networks and ResNets. Three frontier models inspect and directly edit weights with different access to rules, examples and evaluations. The editors misidentify the modified Pong and image networks. GPT-6 Astra repairs 3 of 12 planted faults from weights alone and 9 of 12 with 64 labeled examples.
+
+[Paper](https://arxiv.org/abs/2612.07194) · [Full text](https://arxiv.org/html/2612.07194v1) · [Research profile](https://weightspaceprogramming.tech/research/extinguishing-weight-space-sparks/)
+
+### [Weight-Space Programming on Snowflake](https://github.com/Snowflake-Labs/weight-space-programming)
+
+Josh Reini.
+
+GitHub
+
+A runnable reproduction of the Sparks car-policy edit using GPT-6 Astra through Snowflake Cortex. The editor receives the original weights, scene and recorded trajectory. An added instruction asks it to make actions depend on the physical state. A single model response supplies numerical tensor edits, with no gradient optimizer. On 1,024 paired Kinetix episodes, the state-dependent edit succeeds in all episodes; the original policy and the edit from the original prompt succeed in none.
+
+[Code](https://github.com/Snowflake-Labs/weight-space-programming) · [Article](https://www.snowflake.com/en/developers/blog/editing-neural-network-weights-with-an-llm/) · [Research profile](https://weightspaceprogramming.tech/research/snowflake-weight-space-replication/)
+
+### [Experiments in Weight-Space Programming](https://github.com/jda5/wsp-experiments)
+
+Jacob Strauss.
+
+GitHub · 2026-11-17
+
+A NumPy harness lets a language model construct and edit networks for six classic machine-learning tasks. The agent receives the task, architecture and weights, with bounded access to examples and validation scores inside a Docker sandbox. The agent writes numerical weights directly; the test set is scored at the start and end of the run. Examples cover MNIST, CartPole, IMDB, Two Spirals, bracket completion and Shakespeare character prediction. The report describes the edits and compares them with gradient training.
+
+[Code](https://github.com/jda5/wsp-experiments) · [Article](https://jacobstrauss.bearblog.dev/experiments-in-weight-space-programming/) · [Research profile](https://weightspaceprogramming.tech/research/strauss-weight-space-experiments/)
+
+### [Can an LLM agent detect and repair a planted shortcut in a genomics CNN without data? A preregistered, blinded test of weight-space programming](https://zenodo.org/records/24040592)
+
+Alexandre Bruni-Cardoso.
+
+Zenodo · 2026-11-07
+
+A blinded study tests whether an LLM detects and repairs planted shortcuts in DNA-sequence classifiers. The study uses 28 convolutional networks; each repair session allows zero or 50 metered model queries. The classifiers are pretrained; the agent inspects and edits their tensors. Two of 36 sessions on shortcut-bearing models meet the study’s repair criterion.
+
+[Paper](https://zenodo.org/records/24040592) · [Code](https://github.com/brunicardoso/weight-space-programming-genomics) · [Research profile](https://weightspaceprogramming.tech/research/genomics-shortcut-repair/)
+
+### [Reading networks from their weights alone](https://github.com/jhpark94/weights-only-replication)
+
+Juho Park.
+
+GitHub · 2026-11-04
+
+A replication removes task descriptions from prompts that ask language models to identify neural networks. Game prompts range from full task descriptions to layer sizes and weights alone. The tested networks are pretrained game policies and networks fitted to physical equations. Opus 5.5 identifies all four games from weights alone and recovers one of five full physics equations.
+
+[Code](https://github.com/jhpark94/weights-only-replication) · [Research profile](https://weightspaceprogramming.tech/research/weights-only-replication/)
+
+### [Knowing Is Not Committing: Replicating MIT's weight-space edit and programming a truth-gated reflex into a 0.8B reasoning model](https://zenodo.org/records/24601235)
+
+Dave Uhlemann.
+
+Zenodo · v0.6 · 2026-11-08
+
+A Qwen3.5-0.8B study reproduces a loop-reversal edit and adds a truth-gated stopping mechanism. The stopping edit writes calibrated directions into 16 neurons in layer 15. Truth probes are fitted on activations; a separate model variant copies pretrained MLP tensors. The repository provides the report, edit builders, per-question results and WT-A model weights.
+
+[Paper](https://zenodo.org/records/24601235) · [Code](https://github.com/NeoCortex0815/knowing-is-not-committing) · [Model](https://huggingface.co/NeoCortex0815/Qwen3.5-0.8B-WT-A) · [Research profile](https://weightspaceprogramming.tech/research/knowing-is-not-committing/)
+
+### [Editing Neural Networks with Language Models](https://github.com/detasar/llm-weight-editing-study)
+
+Davut Emre Taşar.
+
+GitHub · 2026-11-04
+
+LLM agents edit a damaged Adult census-income classifier and SmolLM2-1.7B, with exact prompts, numeric predictions and scoring code. Editors propose bounded tensor patches and select candidates using development examples. The Adult classifier is trained before damage; the editing stage changes stored weights directly. The selected Adult edit raises balanced accuracy from 78.59% to 79.02% and lowers accuracy from 82.86% to 82.63%; the SmolLM2 experiments retain the unchanged model.
+
+[Code](https://github.com/detasar/llm-weight-editing-study) · [Research profile](https://weightspaceprogramming.tech/research/llm-weight-editing-study/)
+
+### [weight-space-bench](https://github.com/eomcaleb/weight-space-bench)
+
+eomcaleb.
+
+GitHub
+
+A benchmark asks language models to write complete neural policies for Breakout, Seaquest and Asterix. Each model receives game rules, source code and a zero-initialized 600–32–32–6 network. Weights are written in one reply, without training or game feedback during construction. Each model produces three networks per game; each network is evaluated over 1,000 episodes against random play and PPO references.
+
+[Code](https://github.com/eomcaleb/weight-space-bench) · [Research profile](https://weightspaceprogramming.tech/research/minatar-weight-space-bench/)
+
 ## Tutorials, tools and collections
 
 ### [Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing](https://zenodo.org/records/24578746)
@@ -815,6 +928,26 @@ Technical post · 2026-11-09
 Dissects the two-layer rank-one edit in Sparks using checkpoint differences, agent logs and control interventions. Reconstructs the edit’s directions, neuron masks and strength, then tests how they change repetitive and productive text.
 
 [Article](https://ai.satyajit.si/articles/weight-space-programming) · [Research profile](https://weightspaceprogramming.tech/research/ghana-sparks-weight-edit/)
+
+### [Weight-Space Programming & Mechanistic Interpretability Skill](https://github.com/heydtn/weight-space-programming-skill)
+
+Nate Heydt.
+
+GitHub · 2026-11-06
+
+PyTorch functions implement direct weight edits and classifier construction. The toolkit includes concept erasure, column edits, classifier synthesis and dormant-neuron edits. Closed-form methods and gradient-free optimization use calibration data and forward evaluations. Reference notes explain how to combine the primitives for a three-class ModernBERT classifier.
+
+[Code](https://github.com/heydtn/weight-space-programming-skill) · [Research profile](https://weightspaceprogramming.tech/research/weight-space-programming-skill/)
+
+### [Oumi Weights Lab](https://github.com/oumi-ai/weights-lab)
+
+Oumi.
+
+GitHub
+
+A Python workspace lets agents inspect, edit, evaluate and export an open-weight language model without reloading it between operations. The agent submits Python snippets to a persistent model worker and records reversible tensor edits. The toolkit provides direct weight manipulation, evaluation and undo operations. It exports Hugging Face checkpoints with an edit manifest and includes a replay of the published Sparks Qwen edit.
+
+[Code](https://github.com/oumi-ai/weights-lab) · [Research profile](https://weightspaceprogramming.tech/research/oumi-weights-lab/)
 
 ## Use the collection
 
