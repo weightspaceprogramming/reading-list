@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-91 resources. Updated 2026-12-06.
+103 resources. Updated 2026-12-07.
 
 ## Start here
 
@@ -98,6 +98,36 @@ GitHub
 Compiles JavaScript builder programs into numeric networks of weighted sums, products and ReLU operations. The demos run stateful browser interfaces, train compiled weights and search JSON documents with WebGPU.
 
 [Code](https://github.com/chenglou/handwired) · [Tutorial](https://github.com/chenglou/handwired/blob/main/docs/tutorial.md) · [Research profile](https://weightspaceprogramming.tech/research/handwired/)
+
+### [A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights](https://arxiv.org/abs/2611.26450)
+
+Tanmay Sah.
+
+arXiv · 2026-11-19
+
+Compiles arithmetic and Boolean circuits into added coordinates of a pretrained language model. An analytical compiler schedules gates, allocates circuit wires and emits sparse weight patches matched to the tokenizer and model layers. Circuit weights are constructed without gradient training; unlabeled forward passes calibrate normalization. Granite and Qwen execute the circuits through widened layers or a factorized sparse runtime, then resume language generation.
+
+[Paper](https://arxiv.org/abs/2611.26450) · [Full text](https://arxiv.org/html/2611.26450v1) · [Research profile](https://weightspaceprogramming.tech/research/cpu-inside-llm/)
+
+### [LeafWSP: Minimal Unified Looped Weight-Space Programmed Transformer](https://huggingface.co/jstarks/LeafWSP)
+
+jstarks.
+
+Hugging Face · 2026-12-07
+
+A recurrent transformer executes eight utility algorithms using analytically assigned weights. The compiler writes sparse attention and ReLU weights; Python encoders prepare numeric features from text, expressions, graphs and tables. The network is constructed directly from algorithm definitions, without gradient training. Repeated passes perform bracket checking, arithmetic and Boolean evaluation, graph scheduling, state updates, table aggregation, parity checks and keyword-based routing.
+
+[Code and model](https://huggingface.co/jstarks/LeafWSP) · [Research profile](https://weightspaceprogramming.tech/research/leafwsp/)
+
+### [qwenLab: Qwen runs its own ML lab](https://github.com/DeepakSingh98/qwenlab)
+
+Deepak Singh.
+
+GitHub
+
+A weight-programmed training engine appended to Qwen3.5-9B runs experiments on six small transformers. Fixed neural layers implement forward and backward passes, AdamW updates, data sampling, cloning and evaluation. The engine updates learner parameters stored in recurrent memory while its constructed weights and Qwen’s pretrained weights stay fixed. Qwen selects learning rates and weight decay from returned measurements. The released modular-addition session reports 49.09% test accuracy against 15.68% for its unchanged-hyperparameter control.
+
+[Code](https://github.com/DeepakSingh98/qwenlab) · [Project](https://deepaksingh98.github.io/projects/qwenlab/) · [Research profile](https://weightspaceprogramming.tech/research/qwenlab/)
 
 ## Trained compilers and weight generators
 
@@ -331,6 +361,46 @@ WASP learns to generate personal LoRA adapters from a user’s interaction histo
 
 [Paper](https://arxiv.org/abs/2611.30134) · [Full text](https://arxiv.org/pdf/2611.30134v2) · [Research profile](https://weightspaceprogramming.tech/research/wasp-streaming-personalization/)
 
+### [Towards Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2611.25538)
+
+Bedionita Soro, Bruno Andreis, Song Chong, Sung Ju Hwang.
+
+Transactions on Machine Learning Research (2026) · 2025-04-02
+
+IGPG generates networks and LoRA adapters as sequences of discrete weight tokens. Task examples or descriptions and architecture information condition an autoregressive generator; a decoder converts its tokens into parameter tensors. A Gumbel VQ-VAE learns to quantize pretrained parameters, then a transformer learns to predict the resulting code sequences. Decoded weights instantiate networks or adapters. Transfer experiments use generated weights as initializations for further adaptation.
+
+[Paper](https://arxiv.org/abs/2611.25538) · [Full text](https://arxiv.org/html/2611.25538v1) · [Original preprint](https://arxiv.org/abs/2504.02012) · [Research profile](https://weightspaceprogramming.tech/research/igpg/)
+
+### [Parametric Skills](https://arxiv.org/abs/2606.30015)
+
+Xuan Zhao, Haonan He, Qingyu Yang, Minglei Li, Zelin Tan, Bo Wan, Jingqi Ye, Chen Zhang, Shuyue Hu, Peng Ye.
+
+arXiv · 2026-06-29
+
+Turns textual skills into reusable LoRA adapters for language-model agents. A frozen text encoder and a trained hypernetwork map a skill description to adapter weights. The hypernetwork starts from SHINE pretraining and learns from skill reconstruction and agent trajectories, including trajectories with a coding harness. Agents execute tasks without the skill document in their prompt. Feedback revises the skill text, which generates a new adapter.
+
+[Paper](https://arxiv.org/abs/2606.30015) · [Full text](https://arxiv.org/html/2606.30015v2) · [Research profile](https://weightspaceprogramming.tech/research/parametric-skills/)
+
+### [Encode Once, Answer Many: Internalizing Context via Parametric Flow](https://arxiv.org/abs/2610.38356)
+
+Xinhao Zhong, Mengxuan Wu, Chonghua Liao, Linxi Xie, Ruicheng Feng, Kangqiao Xu, Yanpei Guo, Hao Tan, Jiaxin Hong, Jason Li, Panpan Zhang, Ziheng Qin, Qinglin Lu, Yuzhang Shang, Tongliang Liu, Damian Borth, Haggai Maron, Yongxiang Hua, Zhixiang Wei, Jian Hu, Yunfei Wu, Xing Sun, Xin Li, Haoyu Cao, Zhangyang Wang, Kai Wang.
+
+arXiv · 2026-10-28
+
+CLIK encodes a document into a LoRA adapter so a frozen language model answers later questions without rereading the document. A learned mixture of encoder layers feeds a transformer that generates LoRA matrices for the interpreter’s MLP layers. The generator learns from document–question pairs by matching the output distribution of the frozen model given the document. One adapter serves repeated questions about the same document. Experiments use a Qwen3-4B interpreter and rank-16 adapters.
+
+[Paper](https://arxiv.org/abs/2610.38356) · [Full text](https://arxiv.org/html/2610.38356v2) · [Code](https://github.com/Cypher-Bruce/CLIK) · [Research profile](https://weightspaceprogramming.tech/research/clik/)
+
+### [vSFT: Learning to Verbally Tune Agents at Test Time](https://arxiv.org/abs/2611.34440)
+
+Qishuai Wen, Rui Chen, Haiwen Li, Zhiyuan Huang, Qiwen Gu, Bingjie Gao, Geng Li, Jing Tang, Xiangxiang Chu, Chun-Guang Li.
+
+arXiv · 2026-11-25
+
+vSFT turns natural-language feedback on failed agent trials into replacement LoRA adapters. A hypernetwork takes instructions, demonstrations and accumulated verbal feedback to generate the next trial’s adapter. A pretrained Doc-to-LoRA hypernetwork is fine-tuned on successful agent trajectories while the Qwen3-4B agent remains frozen. Each trial replaces the adapter without test-time gradients. Experiments allow up to ten trials; successful task adapters are merged for cross-task reuse.
+
+[Paper](https://arxiv.org/abs/2611.34440) · [Full text](https://arxiv.org/html/2611.34440v1) · [Research profile](https://weightspaceprogramming.tech/research/vsft/)
+
 ## Numerical weight editing and task adaptation
 
 ### [RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition](https://arxiv.org/abs/2612.07010)
@@ -362,6 +432,26 @@ Zenodo · 2026-11-04
 An analysis derives weight edits that change target outputs while preserving responses to protected inputs and specified output margins. The editor solves constrained optimization problems for a transformer’s final MLP. Pretrained weights, target changes and protected activations define the edit. Experiments cover 15 small transformers and two GPT-2 checkpoints on CounterFact.
 
 [Paper](https://zenodo.org/records/23933591) · [Full text](https://zenodo.org/api/records/23933591/files/The_Mathematics_of_Weight_Space_Programming.pdf/content) · [Research profile](https://weightspaceprogramming.tech/research/mathematics-weight-space-programming/)
+
+### [SGNE-CC v2: Editing 205 Weight Columns in DeepSeek-R1-Distill-Qwen-1.5B Improves Greedy Accuracy and Reduces Unfinished Responses](https://zenodo.org/records/24398165)
+
+Igor M. Zhuk.
+
+Zenodo · v2.0.0 · 2026-11-20
+
+SGNE-CC v2 rotates 205 MLP output columns in DeepSeek-R1-Distill-Qwen-1.5B to reduce unfinished reasoning. Column directions move toward the model’s reasoning-end token; each column’s original norm is restored before BF16 conversion. Twenty-six math problems calibrate the edit, alongside 64 traces used to inspect model activations. With greedy decoding and a 32,768-token generation limit, accuracy rises from 276/421 to 321/421 on MATH-500 problems excluded from edit development. The release includes a 0.58 MiB patch and model weights.
+
+[Report](https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2/blob/c52abf92aa13b3a9e5c374cb5c5e87d131268cfd/article/ARTICLE_EN.md) · [Code](https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2) · [Model](https://huggingface.co/Nondual-Observer/DeepSeek-R1-Distill-Qwen-1.5B-SGNE-CC-v2) · [Archive](https://zenodo.org/records/24398165) · [Research profile](https://weightspaceprogramming.tech/research/sgne-cc-deepseek-205-columns/)
+
+### [Booby-trapping an LLM with weight-space tripwires](https://deepaksingh98.github.io/projects/safety-wire/)
+
+Deepak Singh.
+
+Research blog
+
+A research post constructs neural tripwires that stop Qwen from answering when a weight edit removes its refusal direction. Directly assigned detector neurons monitor refusal activations and trigger an end-of-answer output below a threshold. Tripwire weights are written without training; separate experiments test subsequent fine-tuning. After refusal-direction removal in Qwen3.8-27B, the author reports blank outputs on all 250 safe prompts and answers to 0 of 653 harmful requests. Muting the inserted neurons restores answering.
+
+[Article](https://deepaksingh98.github.io/projects/safety-wire/) · [Research profile](https://weightspaceprogramming.tech/research/weight-space-tripwires/)
 
 ## LLM reasoning over weights and experimental feedback
 
@@ -625,6 +715,16 @@ A local agent edits Granite 4.0 350M to reduce unnecessary tool calls. The repos
 
 [Code](https://github.com/yt-repos/local-wsp-experiments) · [Research profile](https://weightspaceprogramming.tech/research/local-wsp-experiments/)
 
+### [Four-digit multiplication in a few hundred nonzero weights](https://github.com/DeepakSingh98/mult-min-net)
+
+Deepak Singh.
+
+GitHub · 2026-11-05
+
+LLM-written construction programs build transformers that multiply four-digit integers. Closed-form builders assign every tensor in one-layer, two-layer and recurrent architectures. The multiplier weights are written directly; a follow-up studies their behavior under gradient training. The author reports correct outputs for all 81 million four-digit pairs, including a recurrent network with 364 nonzero weights.
+
+[Code](https://github.com/DeepakSingh98/mult-min-net) · [Article](https://deepaksingh98.github.io/projects/mult-min-net/) · [Research profile](https://weightspaceprogramming.tech/research/mult-min-net/)
+
 ## Replications, criticism and responses
 
 ### [The 'Astra can read and write weights to improve Qwen' post is misleading](https://honnibal.dev/blog/astra-read-write-misleading)
@@ -846,6 +946,26 @@ GitHub
 A benchmark asks language models to write complete neural policies for Breakout, Seaquest and Asterix. Each model receives game rules, source code and a zero-initialized 600–32–32–6 network. Weights are written in one reply, without training or game feedback during construction. Each model produces three networks per game; each network is evaluated over 1,000 episodes against random play and PPO references.
 
 [Code](https://github.com/eomcaleb/weight-space-bench) · [Research profile](https://weightspaceprogramming.tech/research/minatar-weight-space-bench/)
+
+### [Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) on Qwen3.5-0.8B at a 32,768-Token Generation Limit](https://zenodo.org/records/24235218)
+
+Igor M. Zhuk.
+
+Zenodo · v1.0.0 · 2026-11-15
+
+SGNE-CC edits Qwen3.5-0.8B’s weight columns and compares the resulting model with the Sparks patch under greedy and sampled decoding. The patch rotates 1,984 MLP and recurrent output columns and changes one recurrent gate row. Math traces guide edit selection; the released script applies stored BF16 replacements. On 300 MATH-500 problems excluded from edit development, SGNE-CC and Sparks solve 154 and 20 with greedy decoding, then 165 and 180 with temperature 0.6 and presence penalty 1.5. Both use a 32,768-token generation limit.
+
+[Report](https://github.com/Nondual-Observer/dna-weight-editing/blob/a499be101c0cb60223b2bb96c40f72fe104a7c90/README.md) · [Code](https://github.com/Nondual-Observer/dna-weight-editing) · [Model](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC) · [Archive](https://zenodo.org/records/24235218) · [Research profile](https://weightspaceprogramming.tech/research/sgne-cc-qwen-audit/)
+
+### [Weight-Space Notes](https://github.com/Human-AI-Evolution/weight-space-notes)
+
+Jesse Jenkins.
+
+GitHub · 2026-11-04
+
+Jesse Jenkins compares direct tensor edits with restoring pretrained MLP blocks and transplanting weight differences into Qwen models. Restoration copies pretrained MLP tensors; transplantation adds the Sparks weight difference to those restored tensors. The arithmetic follow-up trains rank-16 attention LoRA on 1,024 multiplication examples for 256 AdamW steps. On 50 MATH-500 problems with a 16,384-token limit, the original post-trained Qwen3.5-0.8B solves 4, the Sparks patch 17, full MLP restoration 15 and the pretrained base 20.
+
+[Notes](https://github.com/Human-AI-Evolution/weight-space-notes) · [Research profile](https://weightspaceprogramming.tech/research/weight-space-notes/)
 
 ## Tutorials, tools and collections
 

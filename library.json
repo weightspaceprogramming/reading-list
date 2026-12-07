@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "entries": [
     {
       "id": "hypernetworks",
@@ -3957,6 +3957,551 @@
       ],
       "featured": false,
       "bibtex": "@misc{oumi-weights-lab,\n  title = {{Oumi Weights Lab}},\n  author = {{Oumi}},\n  howpublished = {GitHub implementation},\n  url = {https://github.com/oumi-ai/weights-lab},\n  urldate = {2026-12-06}\n}\n"
+    },
+    {
+      "id": "sgne-cc-qwen-audit",
+      "title": "Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) on Qwen3.5-0.8B at a 32,768-Token Generation Limit",
+      "authors": [
+        "Igor M. Zhuk"
+      ],
+      "date": "2026-11-15",
+      "kind": "paper",
+      "venue": "Zenodo · v1.0.0",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "SGNE-CC edits Qwen3.5-0.8B’s weight columns and compares the resulting model with the Sparks patch under greedy and sampled decoding.",
+        "construction": "The patch rotates 1,984 MLP and recurrent output columns and changes one recurrent gate row.",
+        "training": "Math traces guide edit selection; the released script applies stored BF16 replacements.",
+        "execution": "On 300 MATH-500 problems excluded from edit development, SGNE-CC and Sparks solve 154 and 20 with greedy decoding, then 165 and 180 with temperature 0.6 and presence penalty 1.5. Both use a 32,768-token generation limit."
+      },
+      "links": [
+        {
+          "label": "Report",
+          "url": "https://github.com/Nondual-Observer/dna-weight-editing/blob/a499be101c0cb60223b2bb96c40f72fe104a7c90/README.md",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Nondual-Observer/dna-weight-editing",
+          "kind": "code"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC",
+          "kind": "model"
+        },
+        {
+          "label": "Archive",
+          "url": "https://zenodo.org/records/24235218",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{sgne-cc-qwen-audit,\n  title = {{Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) on Qwen3.5-0.8B at a 32,768-Token Generation Limit}},\n  author = {Igor M. Zhuk},\n  year = {2026},\n  date = {2026-11-15},\n  url = {https://github.com/Nondual-Observer/dna-weight-editing/blob/a499be101c0cb60223b2bb96c40f72fe104a7c90/README.md},\n  doi = {10.5281/zenodo.24235218}\n}\n"
+    },
+    {
+      "id": "sgne-cc-deepseek-205-columns",
+      "title": "SGNE-CC v2: Editing 205 Weight Columns in DeepSeek-R1-Distill-Qwen-1.5B Improves Greedy Accuracy and Reduces Unfinished Responses",
+      "authors": [
+        "Igor M. Zhuk"
+      ],
+      "date": "2026-11-20",
+      "kind": "implementation",
+      "venue": "Zenodo · v2.0.0",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "SGNE-CC v2 rotates 205 MLP output columns in DeepSeek-R1-Distill-Qwen-1.5B to reduce unfinished reasoning.",
+        "construction": "Column directions move toward the model’s reasoning-end token; each column’s original norm is restored before BF16 conversion.",
+        "training": "Twenty-six math problems calibrate the edit, alongside 64 traces used to inspect model activations.",
+        "execution": "With greedy decoding and a 32,768-token generation limit, accuracy rises from 276/421 to 321/421 on MATH-500 problems excluded from edit development. The release includes a 0.58 MiB patch and model weights."
+      },
+      "links": [
+        {
+          "label": "Report",
+          "url": "https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2/blob/c52abf92aa13b3a9e5c374cb5c5e87d131268cfd/article/ARTICLE_EN.md",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2",
+          "kind": "code"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/Nondual-Observer/DeepSeek-R1-Distill-Qwen-1.5B-SGNE-CC-v2",
+          "kind": "model"
+        },
+        {
+          "label": "Archive",
+          "url": "https://zenodo.org/records/24398165",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{sgne-cc-deepseek-205-columns,\n  title = {{SGNE-CC v2: Editing 205 Weight Columns in DeepSeek-R1-Distill-Qwen-1.5B Improves Greedy Accuracy and Reduces Unfinished Responses}},\n  author = {Igor M. Zhuk},\n  year = {2026},\n  date = {2026-11-20},\n  url = {https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2/blob/c52abf92aa13b3a9e5c374cb5c5e87d131268cfd/article/ARTICLE_EN.md},\n  doi = {10.5281/zenodo.24398165}\n}\n"
+    },
+    {
+      "id": "weight-space-notes",
+      "title": "Weight-Space Notes",
+      "authors": [
+        "Jesse Jenkins"
+      ],
+      "date": "2026-11-04",
+      "kind": "collection",
+      "venue": "GitHub",
+      "mechanisms": [
+        "optimization",
+        "trained"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "adapter"
+      ],
+      "en": {
+        "summary": "Jesse Jenkins compares direct tensor edits with restoring pretrained MLP blocks and transplanting weight differences into Qwen models.",
+        "construction": "Restoration copies pretrained MLP tensors; transplantation adds the Sparks weight difference to those restored tensors.",
+        "training": "The arithmetic follow-up trains rank-16 attention LoRA on 1,024 multiplication examples for 256 AdamW steps.",
+        "execution": "On 50 MATH-500 problems with a 16,384-token limit, the original post-trained Qwen3.5-0.8B solves 4, the Sparks patch 17, full MLP restoration 15 and the pretrained base 20."
+      },
+      "links": [
+        {
+          "label": "Notes",
+          "url": "https://github.com/Human-AI-Evolution/weight-space-notes",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-space-notes,\n  title = {{Weight-Space Notes}},\n  author = {Jesse Jenkins},\n  year = {2026},\n  date = {2026-11-04},\n  url = {https://github.com/Human-AI-Evolution/weight-space-notes}\n}\n"
+    },
+    {
+      "id": "cpu-inside-llm",
+      "title": "A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights",
+      "authors": [
+        "Tanmay Sah"
+      ],
+      "date": "2026-11-19",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "program"
+      ],
+      "en": {
+        "summary": "Compiles arithmetic and Boolean circuits into added coordinates of a pretrained language model.",
+        "construction": "An analytical compiler schedules gates, allocates circuit wires and emits sparse weight patches matched to the tokenizer and model layers.",
+        "training": "Circuit weights are constructed without gradient training; unlabeled forward passes calibrate normalization.",
+        "execution": "Granite and Qwen execute the circuits through widened layers or a factorized sparse runtime, then resume language generation."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.26450",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.26450v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{cpu-inside-llm,\n  title = {{A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights}},\n  author = {Tanmay Sah},\n  year = {2026},\n  eprint = {2611.26450},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.26450}\n}\n"
+    },
+    {
+      "id": "igpg",
+      "title": "Towards Autoregressive Neural Network Parameter Generation",
+      "authors": [
+        "Bedionita Soro",
+        "Bruno Andreis",
+        "Song Chong",
+        "Sung Ju Hwang"
+      ],
+      "date": "2025-04-02",
+      "kind": "paper",
+      "venue": "Transactions on Machine Learning Research (2026)",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "adapter"
+      ],
+      "en": {
+        "summary": "IGPG generates networks and LoRA adapters as sequences of discrete weight tokens.",
+        "construction": "Task examples or descriptions and architecture information condition an autoregressive generator; a decoder converts its tokens into parameter tensors.",
+        "training": "A Gumbel VQ-VAE learns to quantize pretrained parameters, then a transformer learns to predict the resulting code sequences.",
+        "execution": "Decoded weights instantiate networks or adapters. Transfer experiments use generated weights as initializations for further adaptation."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.25538",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.25538v1",
+          "kind": "source"
+        },
+        {
+          "label": "Original preprint",
+          "url": "https://arxiv.org/abs/2504.02012",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@article{igpg,\n  title = {{Towards Autoregressive Neural Network Parameter Generation}},\n  author = {Bedionita Soro and Bruno Andreis and Song Chong and Sung Ju Hwang},\n  year = {2026},\n  journal = {Transactions on Machine Learning Research},\n  eprint = {2611.25538},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.25538}\n}\n"
+    },
+    {
+      "id": "parametric-skills",
+      "title": "Parametric Skills",
+      "authors": [
+        "Xuan Zhao",
+        "Haonan He",
+        "Qingyu Yang",
+        "Minglei Li",
+        "Zelin Tan",
+        "Bo Wan",
+        "Jingqi Ye",
+        "Chen Zhang",
+        "Shuyue Hu",
+        "Peng Ye"
+      ],
+      "date": "2026-06-29",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Turns textual skills into reusable LoRA adapters for language-model agents.",
+        "construction": "A frozen text encoder and a trained hypernetwork map a skill description to adapter weights.",
+        "training": "The hypernetwork starts from SHINE pretraining and learns from skill reconstruction and agent trajectories, including trajectories with a coding harness.",
+        "execution": "Agents execute tasks without the skill document in their prompt. Feedback revises the skill text, which generates a new adapter."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.30015",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2606.30015v2",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{parametric-skills,\n  title = {{Parametric Skills}},\n  author = {Xuan Zhao and Haonan He and Qingyu Yang and Minglei Li and Zelin Tan and Bo Wan and Jingqi Ye and Chen Zhang and Shuyue Hu and Peng Ye},\n  year = {2026},\n  eprint = {2606.30015},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2606.30015}\n}\n"
+    },
+    {
+      "id": "clik",
+      "title": "Encode Once, Answer Many: Internalizing Context via Parametric Flow",
+      "authors": [
+        "Xinhao Zhong",
+        "Mengxuan Wu",
+        "Chonghua Liao",
+        "Linxi Xie",
+        "Ruicheng Feng",
+        "Kangqiao Xu",
+        "Yanpei Guo",
+        "Hao Tan",
+        "Jiaxin Hong",
+        "Jason Li",
+        "Panpan Zhang",
+        "Ziheng Qin",
+        "Qinglin Lu",
+        "Yuzhang Shang",
+        "Tongliang Liu",
+        "Damian Borth",
+        "Haggai Maron",
+        "Yongxiang Hua",
+        "Zhixiang Wei",
+        "Jian Hu",
+        "Yunfei Wu",
+        "Xing Sun",
+        "Xin Li",
+        "Haoyu Cao",
+        "Zhangyang Wang",
+        "Kai Wang"
+      ],
+      "date": "2026-10-28",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter",
+        "code"
+      ],
+      "en": {
+        "summary": "CLIK encodes a document into a LoRA adapter so a frozen language model answers later questions without rereading the document.",
+        "construction": "A learned mixture of encoder layers feeds a transformer that generates LoRA matrices for the interpreter’s MLP layers.",
+        "training": "The generator learns from document–question pairs by matching the output distribution of the frozen model given the document.",
+        "execution": "One adapter serves repeated questions about the same document. Experiments use a Qwen3-4B interpreter and rank-16 adapters."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.38356",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2610.38356v2",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Cypher-Bruce/CLIK",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{clik,\n  title = {{Encode Once, Answer Many: Internalizing Context via Parametric Flow}},\n  author = {Xinhao Zhong and Mengxuan Wu and Chonghua Liao and Linxi Xie and Ruicheng Feng and Kangqiao Xu and Yanpei Guo and Hao Tan and Jiaxin Hong and Jason Li and Panpan Zhang and Ziheng Qin and Qinglin Lu and Yuzhang Shang and Tongliang Liu and Damian Borth and Haggai Maron and Yongxiang Hua and Zhixiang Wei and Jian Hu and Yunfei Wu and Xing Sun and Xin Li and Haoyu Cao and Zhangyang Wang and Kai Wang},\n  year = {2026},\n  eprint = {2610.38356},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.38356}\n}\n"
+    },
+    {
+      "id": "vsft",
+      "title": "vSFT: Learning to Verbally Tune Agents at Test Time",
+      "authors": [
+        "Qishuai Wen",
+        "Rui Chen",
+        "Haiwen Li",
+        "Zhiyuan Huang",
+        "Qiwen Gu",
+        "Bingjie Gao",
+        "Geng Li",
+        "Jing Tang",
+        "Xiangxiang Chu",
+        "Chun-Guang Li"
+      ],
+      "date": "2026-11-25",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "vSFT turns natural-language feedback on failed agent trials into replacement LoRA adapters.",
+        "construction": "A hypernetwork takes instructions, demonstrations and accumulated verbal feedback to generate the next trial’s adapter.",
+        "training": "A pretrained Doc-to-LoRA hypernetwork is fine-tuned on successful agent trajectories while the Qwen3-4B agent remains frozen.",
+        "execution": "Each trial replaces the adapter without test-time gradients. Experiments allow up to ten trials; successful task adapters are merged for cross-task reuse."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34440",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.34440v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{vsft,\n  title = {{vSFT: Learning to Verbally Tune Agents at Test Time}},\n  author = {Qishuai Wen and Rui Chen and Haiwen Li and Zhiyuan Huang and Qiwen Gu and Bingjie Gao and Geng Li and Jing Tang and Xiangxiang Chu and Chun-Guang Li},\n  year = {2026},\n  eprint = {2611.34440},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.34440}\n}\n"
+    },
+    {
+      "id": "leafwsp",
+      "title": "LeafWSP: Minimal Unified Looped Weight-Space Programmed Transformer",
+      "authors": [
+        "jstarks"
+      ],
+      "date": "2026-12-07",
+      "kind": "implementation",
+      "venue": "Hugging Face",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A recurrent transformer executes eight utility algorithms using analytically assigned weights.",
+        "construction": "The compiler writes sparse attention and ReLU weights; Python encoders prepare numeric features from text, expressions, graphs and tables.",
+        "training": "The network is constructed directly from algorithm definitions, without gradient training.",
+        "execution": "Repeated passes perform bracket checking, arithmetic and Boolean evaluation, graph scheduling, state updates, table aggregation, parity checks and keyword-based routing."
+      },
+      "links": [
+        {
+          "label": "Code and model",
+          "url": "https://huggingface.co/jstarks/LeafWSP",
+          "kind": "model"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{leafwsp,\n  title = {{LeafWSP: Minimal Unified Looped Weight-Space Programmed Transformer}},\n  author = {jstarks},\n  year = {2026},\n  date = {2026-12-07},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/jstarks/LeafWSP},\n  urldate = {2026-12-07}\n}\n"
+    },
+    {
+      "id": "mult-min-net",
+      "title": "Four-digit multiplication in a few hundred nonzero weights",
+      "authors": [
+        "Deepak Singh"
+      ],
+      "date": "2026-11-05",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning",
+        "formal"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "LLM-written construction programs build transformers that multiply four-digit integers.",
+        "construction": "Closed-form builders assign every tensor in one-layer, two-layer and recurrent architectures.",
+        "training": "The multiplier weights are written directly; a follow-up studies their behavior under gradient training.",
+        "execution": "The author reports correct outputs for all 81 million four-digit pairs, including a recurrent network with 364 nonzero weights."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/DeepakSingh98/mult-min-net",
+          "kind": "code"
+        },
+        {
+          "label": "Article",
+          "url": "https://deepaksingh98.github.io/projects/mult-min-net/",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{mult-min-net,\n  title = {{Four-digit multiplication in a few hundred nonzero weights}},\n  author = {Singh, Deepak},\n  year = {2026},\n  date = {2026-11-05},\n  howpublished = {GitHub},\n  url = {https://github.com/DeepakSingh98/mult-min-net},\n  urldate = {2026-12-07}\n}\n"
+    },
+    {
+      "id": "qwenlab",
+      "title": "qwenLab: Qwen runs its own ML lab",
+      "authors": [
+        "Deepak Singh"
+      ],
+      "date": "",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A weight-programmed training engine appended to Qwen3.5-9B runs experiments on six small transformers.",
+        "construction": "Fixed neural layers implement forward and backward passes, AdamW updates, data sampling, cloning and evaluation.",
+        "training": "The engine updates learner parameters stored in recurrent memory while its constructed weights and Qwen’s pretrained weights stay fixed.",
+        "execution": "Qwen selects learning rates and weight decay from returned measurements. The released modular-addition session reports 49.09% test accuracy against 15.68% for its unchanged-hyperparameter control."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/DeepakSingh98/qwenlab",
+          "kind": "code"
+        },
+        {
+          "label": "Project",
+          "url": "https://deepaksingh98.github.io/projects/qwenlab/",
+          "kind": "project"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{qwenlab,\n  title = {{qwenLab: Qwen runs its own ML lab}},\n  author = {Singh, Deepak},\n  year = {2026},\n  howpublished = {GitHub},\n  url = {https://github.com/DeepakSingh98/qwenlab},\n  urldate = {2026-12-07}\n}\n"
+    },
+    {
+      "id": "weight-space-tripwires",
+      "title": "Booby-trapping an LLM with weight-space tripwires",
+      "authors": [
+        "Deepak Singh"
+      ],
+      "date": "",
+      "kind": "article",
+      "venue": "Research blog",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A research post constructs neural tripwires that stop Qwen from answering when a weight edit removes its refusal direction.",
+        "construction": "Directly assigned detector neurons monitor refusal activations and trigger an end-of-answer output below a threshold.",
+        "training": "Tripwire weights are written without training; separate experiments test subsequent fine-tuning.",
+        "execution": "After refusal-direction removal in Qwen3.8-27B, the author reports blank outputs on all 250 safe prompts and answers to 0 of 653 harmful requests. Muting the inserted neurons restores answering."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://deepaksingh98.github.io/projects/safety-wire/",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-space-tripwires,\n  title = {{Booby-trapping an LLM with weight-space tripwires}},\n  author = {Singh, Deepak},\n  year = {2026},\n  howpublished = {Research blog},\n  url = {https://deepaksingh98.github.io/projects/safety-wire/},\n  urldate = {2026-12-07}\n}\n"
     }
   ]
 }

@@ -15,6 +15,7 @@ GROUPS = [
         "fast-weight-memories", "a-neural-compiler", "thinking-like-transformers", "tracr", "spec2weights",
         "compiling-bounded-specialist-chains",
         "handwired",
+        "cpu-inside-llm", "leafwsp", "qwenlab",
     ]),
     ("Trained compilers and weight generators", [
         "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
@@ -23,9 +24,11 @@ GROUPS = [
         "proposal2adapter", "semantic-to-parameter-action-recognition", "dense-prompt-hypadapter",
         "swage-browser", "loraception", "fastlvu",
         "few-shot-author-style-adapters", "poly-prag", "wasp-streaming-personalization",
+        "igpg", "parametric-skills", "clik", "vsft",
     ]),
     ("Numerical weight editing and task adaptation", [
         "rv-wsp", "deletion-tuning", "mathematics-weight-space-programming",
+        "sgne-cc-deepseek-205-columns", "weight-space-tripwires",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -37,6 +40,7 @@ GROUPS = [
         "cell-type-weight-editing", "stratedit",
         "writing-lora-adapters", "steer2edit", "coretab",
         "weights2fix", "weightwright", "puppeteer", "local-wsp-experiments",
+        "mult-min-net",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
@@ -45,6 +49,7 @@ GROUPS = [
         "openwsp-benchmark", "weight-edit-inference-configuration", "self-edit-token-budget",
         "safety-restoration-weight-edits",
         "extinguishing-weight-space-sparks", "snowflake-weight-space-replication", "strauss-weight-space-experiments", "genomics-shortcut-repair", "weights-only-replication", "knowing-is-not-committing", "llm-weight-editing-study", "minatar-weight-space-bench",
+        "sgne-cc-qwen-audit", "weight-space-notes",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
@@ -58,6 +63,18 @@ GROUPS = [
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    'sgne-cc-qwen-audit': ('construction', 'training', 'execution'),
+    'sgne-cc-deepseek-205-columns': ('construction', 'training', 'execution'),
+    'weight-space-notes': ('construction', 'training', 'execution'),
+    'cpu-inside-llm': ('construction', 'training', 'execution'),
+    'igpg': ('construction', 'training', 'execution'),
+    'parametric-skills': ('construction', 'training', 'execution'),
+    'clik': ('construction', 'training', 'execution'),
+    'vsft': ('construction', 'training', 'execution'),
+    'leafwsp': ('construction', 'training', 'execution'),
+    'mult-min-net': ('construction', 'training', 'execution'),
+    'qwenlab': ('construction', 'training', 'execution'),
+    'weight-space-tripwires': ('construction', 'training', 'execution'),
     'rv-wsp': ('construction', 'training', 'execution'),
     'extinguishing-weight-space-sparks': ('construction', 'training', 'execution'),
     'snowflake-weight-space-replication': ('construction', 'training', 'execution'),
