@@ -16,6 +16,7 @@ GROUPS = [
         "compiling-bounded-specialist-chains",
         "handwired",
         "cpu-inside-llm", "leafwsp", "qwenlab",
+        "certified-mechanistic-edits",
     ]),
     ("Trained compilers and weight generators", [
         "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
@@ -25,10 +26,12 @@ GROUPS = [
         "swage-browser", "loraception", "fastlvu",
         "few-shot-author-style-adapters", "poly-prag", "wasp-streaming-personalization",
         "igpg", "parametric-skills", "clik", "vsft",
+        "theta", "weightclip", "geosane", "sane", "jepawg",
     ]),
     ("Numerical weight editing and task adaptation", [
         "rv-wsp", "deletion-tuning", "mathematics-weight-space-programming",
         "sgne-cc-deepseek-205-columns", "weight-space-tripwires",
+        "nino", "fwsp", "awe-bench", "training-free-on-policy-distillation", "physics-guided-weather-weight-editing", "scientific-surrogate-weight-editing", "sparbliteration", "crane", "lora-backdoor-subspace-repair", "dynedit", "sto-sparse-target-optimization",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -41,6 +44,7 @@ GROUPS = [
         "writing-lora-adapters", "steer2edit", "coretab",
         "weights2fix", "weightwright", "puppeteer", "local-wsp-experiments",
         "mult-min-net",
+        "representationbench",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
@@ -50,6 +54,7 @@ GROUPS = [
         "safety-restoration-weight-edits",
         "extinguishing-weight-space-sparks", "snowflake-weight-space-replication", "strauss-weight-space-experiments", "genomics-shortcut-repair", "weights-only-replication", "knowing-is-not-committing", "llm-weight-editing-study", "minatar-weight-space-bench",
         "sgne-cc-qwen-audit", "weight-space-notes",
+        "abliteration-generation-comparison",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
@@ -57,12 +62,33 @@ GROUPS = [
         "webbrain-lingloop-weight-edit",
         "ghana-paw-explainer", "ghana-sparks-weight-edit",
         "weight-space-programming-skill", "oumi-weights-lab",
+        "weight-space-editing-survey",
     ]),
 ]
 
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    'theta': ('construction', 'training', 'execution'),
+    'weightclip': ('construction', 'training', 'execution'),
+    'geosane': ('construction', 'training', 'execution'),
+    'sane': ('construction', 'training', 'execution'),
+    'nino': ('construction', 'training', 'execution'),
+    'jepawg': ('construction', 'training', 'execution'),
+    'fwsp': ('construction', 'training', 'execution'),
+    'awe-bench': ('construction', 'training', 'execution'),
+    'training-free-on-policy-distillation': ('construction', 'training', 'execution'),
+    'physics-guided-weather-weight-editing': ('construction', 'training', 'execution'),
+    'representationbench': ('construction', 'training', 'execution'),
+    'scientific-surrogate-weight-editing': ('construction', 'training', 'execution'),
+    'sparbliteration': ('construction', 'training', 'execution'),
+    'crane': ('construction', 'training', 'execution'),
+    'certified-mechanistic-edits': ('construction', 'training', 'execution'),
+    'abliteration-generation-comparison': ('construction', 'training', 'execution'),
+    'lora-backdoor-subspace-repair': ('construction', 'training', 'execution'),
+    'dynedit': ('construction', 'training', 'execution'),
+    'sto-sparse-target-optimization': ('construction', 'training', 'execution'),
+    'weight-space-editing-survey': ('construction', 'training', 'execution'),
     'sgne-cc-qwen-audit': ('construction', 'training', 'execution'),
     'sgne-cc-deepseek-205-columns': ('construction', 'training', 'execution'),
     'weight-space-notes': ('construction', 'training', 'execution'),
