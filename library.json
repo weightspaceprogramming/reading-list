@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "hypernetworks",
@@ -2356,7 +2356,7 @@
         "Xiaoya Tang",
         "Tolga Tasdizen"
       ],
-      "date": "2026-12-01",
+      "date": "2026-11-27",
       "kind": "paper",
       "venue": "arXiv",
       "mechanisms": [
@@ -2370,7 +2370,9 @@
       ],
       "en": {
         "summary": "Proposal2Adapter uses a trained hypernetwork to turn a few unlabeled examples from a new domain into one adapter.",
-        "construction": "It either averages the low-rank weight updates proposed for individual examples or averages their encodings before generating the weights."
+        "construction": "It either averages the low-rank weight updates proposed for individual examples or averages their encodings before generating the weights.",
+        "training": "Training episodes use labeled examples from source domains.",
+        "execution": "The adapter handles new images or robot tasks without further training."
       },
       "links": [
         {
@@ -2380,12 +2382,12 @@
         },
         {
           "label": "Full text",
-          "url": "https://arxiv.org/html/2611.38292v1",
+          "url": "https://arxiv.org/html/2611.38292v2",
           "kind": "source"
         }
       ],
       "featured": false,
-      "bibtex": "@misc{proposal2adapter,\n  title = {{Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation}},\n  author = {Kamakshidasan, Adhitya and Tang, Xiaoya and Tasdizen, Tolga},\n  year = {2026},\n  date = {2026-12-01},\n  eprint = {2611.38292},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.38292}\n}\n"
+      "bibtex": "@misc{proposal2adapter,\n  title = {{Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation}},\n  author = {Kamakshidasan, Adhitya and Tang, Xiaoya and Tasdizen, Tolga},\n  year = {2026},\n  date = {2026-11-27},\n  eprint = {2611.38292},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.38292}\n}\n"
     },
     {
       "id": "semantic-to-parameter-action-recognition",
@@ -2874,7 +2876,7 @@
       "authors": [
         "naklitechie"
       ],
-      "date": "2026-09-18",
+      "date": "",
       "kind": "implementation",
       "venue": "Hugging Face",
       "mechanisms": [
@@ -2903,7 +2905,7 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{swage-browser,\n  title = {{SWAGE: Program-as-Weights in the browser}},\n  author = {{naklitechie}},\n  year = {2026},\n  date = {2026-09-18},\n  url = {https://huggingface.co/naklitechie/swage-models}\n}\n"
+      "bibtex": "@misc{swage-browser,\n  title = {{SWAGE: Program-as-Weights in the browser}},\n  author = {{naklitechie}},\n  urldate = {2026-12-14},\n  url = {https://huggingface.co/naklitechie/swage-models}\n}\n"
     },
     {
       "id": "weight-edit-inference-configuration",
@@ -4357,11 +4359,11 @@
     },
     {
       "id": "leafwsp",
-      "title": "LeafWSP: Minimal Unified Looped Weight-Space Programmed Transformer",
+      "title": "LoopedLeaf v7.0",
       "authors": [
         "jstarks"
       ],
-      "date": "2026-12-07",
+      "date": "2026-12-13",
       "kind": "implementation",
       "venue": "Hugging Face",
       "mechanisms": [
@@ -4375,10 +4377,10 @@
         "code"
       ],
       "en": {
-        "summary": "A recurrent transformer executes 13 utility operations with 4,528 analytically assigned nonzero weights.",
-        "construction": "An explicit compiler writes sparse attention and ReLU weights. Python encoders supply type checks, lexical scores and cache-similarity values.",
-        "training": "Weights are constructed from algorithm definitions without gradient training.",
-        "execution": "Local NumPy and PyTorch runtimes execute expressions, graph operations, schema checks, context selection, cache matching and patch checks."
+        "summary": "LoopedLeaf v7.0 runs 56 operations in a shared four-layer transformer.",
+        "construction": "The compiler assigns 15,735 nonzero weights.",
+        "training": "The weights come from the algorithms, without gradient training.",
+        "execution": "Python extracts features. The transformer uses them to check schemas and select context."
       },
       "links": [
         {
@@ -4388,7 +4390,7 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{leafwsp,\n  title = {{LeafWSP: Minimal Unified Looped Weight-Space Programmed Transformer}},\n  author = {jstarks},\n  year = {2026},\n  date = {2026-12-07},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/jstarks/LeafWSP},\n  urldate = {2026-12-08}\n}\n"
+      "bibtex": "@misc{leafwsp,\n  title = {{LoopedLeaf v7.0}},\n  author = {{jstarks}},\n  year = {2026},\n  date = {2026-12-13},\n  version = {7.0},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/jstarks/LeafWSP},\n  urldate = {2026-12-14}\n}\n"
     },
     {
       "id": "mult-min-net",
@@ -4855,6 +4857,11 @@
           "label": "Full text",
           "url": "https://arxiv.org/html/2612.06726v1",
           "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/chi2liu/awe-bench",
+          "kind": "code"
         }
       ],
       "featured": false,
@@ -5075,6 +5082,11 @@
           "label": "Paper",
           "url": "https://arxiv.org/html/2612.10050v1",
           "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/microsoft/Sparbliterate",
+          "kind": "code"
         }
       ],
       "featured": false,
@@ -5372,6 +5384,1538 @@
       ],
       "featured": false,
       "bibtex": "@misc{weight-space-editing-survey,\n  title = {{Weight-Space Editing: A Short State-of-the-Art Survey}},\n  author = {Zhibin Zhou and Xiaoyan Hu and Ziming Zou and Yunlong Li and Lu Jiang and Pengfei Wang and Pengyang Wang and Dongjie Wang and Wei Fan and Hui Xiong and Yanjie Fu},\n  year = {2026},\n  date = {2026-12-01},\n  url = {https://www.preprints.org/manuscript/202612.0047/v2},\n  doi = {10.20944/preprints202612.0047.v2}\n}\n"
+    },
+    {
+      "id": "superdynamics",
+      "title": "SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions",
+      "authors": [
+        "Youchao Zhang",
+        "Wenqun Wang",
+        "Bingye Chen",
+        "Xinyi Xie",
+        "Xiuxiu Zhang",
+        "Zechen Wang",
+        "Hongfei Niu",
+        "Yiyu Ren",
+        "Houlong Xiong",
+        "Youzhang He",
+        "Ziyang Liu",
+        "Fanghao Wang",
+        "Antian Zhao",
+        "Peisen Jia",
+        "Ruimeng Yang",
+        "Junchi Ma",
+        "Zhenqi Qiu",
+        "Naiting Zhong",
+        "Travis Davies",
+        "Hao Dong",
+        "Qian Zhu",
+        "Ran Cheng"
+      ],
+      "date": "2026-12-08",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "SuperDynamics generates a function that maps time to robot commands.",
+        "construction": "A vision-language model guides low-rank changes to the function’s weights.",
+        "training": "Trajectory errors train the generator and the vision-language model together.",
+        "execution": "The servo samples the function at each control step until the next plan."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12251",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{superdynamics,\n  title = {{SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions}},\n  author = {Zhang, Youchao and Wang, Wenqun and Chen, Bingye and Xie, Xinyi and Zhang, Xiuxiu and Wang, Zechen and Niu, Hongfei and Ren, Yiyu and Xiong, Houlong and He, Youzhang and Liu, Ziyang and Wang, Fanghao and Zhao, Antian and Jia, Peisen and Yang, Ruimeng and Ma, Junchi and Qiu, Zhenqi and Zhong, Naiting and Davies, Travis and Dong, Hao and Zhu, Qian and Cheng, Ran},\n  year = {2026},\n  date = {2026-12-08},\n  howpublished = {arXiv},\n  eprint = {2612.12251},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.12251}\n}\n"
+    },
+    {
+      "id": "srwm",
+      "title": "A Modern Self-Referential Weight Matrix That Learns to Modify Itself",
+      "authors": [
+        "Kazuki Irie",
+        "Imanol Schlag",
+        "Róbert Csordás",
+        "Jürgen Schmidhuber"
+      ],
+      "date": "2021-12",
+      "kind": "paper",
+      "venue": "ICML 2022",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A self-referential weight matrix learns to rewrite itself after each input.",
+        "construction": "The matrix produces a key, a query and a learning rate for its own update.",
+        "training": "Training across episodes learns the initial matrix.",
+        "execution": "Each rank-one update changes how the matrix processes the next input."
+      },
+      "links": [
+        {
+          "label": "Published paper",
+          "url": "https://proceedings.mlr.press/v162/irie22b.html",
+          "kind": "paper"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2202.05780",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/IDSIA/modern-srwm",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{srwm,\n  title = {{A Modern Self-Referential Weight Matrix That Learns to Modify Itself}},\n  author = {Irie, Kazuki and Schlag, Imanol and Csordás, Róbert and Schmidhuber, Jürgen},\n  booktitle = {Proceedings of the 39th International Conference on Machine Learning},\n  year = {2022},\n  series = {Proceedings of Machine Learning Research},\n  volume = {162},\n  pages = {9660--9677},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v162/irie22b.html}\n}\n"
+    },
+    {
+      "id": "metalearning-continual-learning",
+      "title": "Metalearning Continual Learning Algorithms",
+      "authors": [
+        "Kazuki Irie",
+        "Róbert Csordás",
+        "Jürgen Schmidhuber"
+      ],
+      "date": "2023-12-01",
+      "kind": "paper",
+      "venue": "TMLR 2025",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A network learns to retain earlier tasks as it learns new ones.",
+        "construction": "Each labeled example updates a self-referential weight matrix.",
+        "training": "After each task, training tests every task seen so far.",
+        "execution": "The matrix classifies images from earlier tasks without replaying past examples."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2312.00276",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/IDSIA/automated-cl",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@article{metalearning-continual-learning,\n  title = {{Metalearning Continual Learning Algorithms}},\n  author = {Irie, Kazuki and Csordás, Róbert and Schmidhuber, Jürgen},\n  journal = {Transactions on Machine Learning Research},\n  year = {2025},\n  url = {https://arxiv.org/abs/2312.00276}\n}\n"
+    },
+    {
+      "id": "atlasedit",
+      "title": "AtlasEdit: From Adaptation Knowledge to Sparse Weight Updates",
+      "authors": [
+        "Dayong Ren",
+        "Piaopiao Yu"
+      ],
+      "date": "2026-11-30",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "AtlasEdit uses a language model to choose where to edit a classifier.",
+        "construction": "The model reads the network structure and gradients from labeled examples.",
+        "training": "An optimizer updates the selected weights. Validation checks accuracy on both domains.",
+        "execution": "The patched classifier runs without the language model."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.00475",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{atlasedit,\n  title = {{AtlasEdit: From Adaptation Knowledge to Sparse Weight Updates}},\n  author = {Ren, Dayong and Yu, Piaopiao},\n  year = {2026},\n  date = {2026-11-30},\n  howpublished = {arXiv},\n  eprint = {2612.00475},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.00475}\n}\n"
+    },
+    {
+      "id": "t2l-icag",
+      "title": "In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models",
+      "authors": [
+        "Yiwei Guo",
+        "Siqi Huang",
+        "Bohan Li",
+        "Jing Peng",
+        "Hankun Wang",
+        "Zhihan Li",
+        "Kai Yu"
+      ],
+      "date": "2026-10-25",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "T2L-ICAG generates LoRA adapters for audio tasks from written instructions.",
+        "construction": "A hypernetwork reads the instruction tokens with separate queries for each layer.",
+        "training": "Training on audio tasks updates the hypernetwork and freezes the audio model.",
+        "execution": "On combined tasks with Kimi-Audio, the mean relative score is 98.35 for T2L-ICAG and 92.02 for fixed rank-4 LoRA. The best result on each metric scores 100."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.34413",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{t2l-icag,\n  title = {{In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models}},\n  author = {Guo, Yiwei and Huang, Siqi and Li, Bohan and Peng, Jing and Wang, Hankun and Li, Zhihan and Yu, Kai},\n  year = {2026},\n  date = {2026-10-25},\n  howpublished = {arXiv},\n  eprint = {2610.34413},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.34413}\n}\n"
+    },
+    {
+      "id": "compliance2lora",
+      "title": "Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters",
+      "authors": [
+        "Pankayaraj Pathmanathan",
+        "Furong Huang"
+      ],
+      "date": "2026-07-30",
+      "kind": "paper",
+      "venue": "NeurIPS 2026 BiAlign Workshop",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Compliance2LoRA turns selected safety rules into one LoRA adapter.",
+        "construction": "An attention mask selects the rules to combine.",
+        "training": "Examples and preference pairs train the generator while the language model stays frozen.",
+        "execution": "Changing the rules generates a new adapter shared across layers."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2607.27594",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/pankayaraj/Compliance2LoRA",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{compliance2lora,\n  title = {{Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters}},\n  author = {Pathmanathan, Pankayaraj and Huang, Furong},\n  year = {2026},\n  date = {2026-07-30},\n  howpublished = {NeurIPS 2026 BiAlign Workshop},\n  eprint = {2607.27594},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2607.27594}\n}\n"
+    },
+    {
+      "id": "arc-1d-weight-generation",
+      "title": "On-the-fly Weight Generation: A Hypernetwork Proof of Concept on ARC-1D",
+      "authors": [
+        "Fabio J. Fehr",
+        "Philip Torr"
+      ],
+      "date": "2026-09-30",
+      "kind": "paper",
+      "venue": "NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A hypernetwork turns ARC-1D examples into a small Transformer.",
+        "construction": "Input and output pairs specify the rule. The two networks share the token embedding.",
+        "training": "Training scores the generated model on demonstrations and new examples.",
+        "execution": "On unseen rules, omitting the task ID raises exact matches from 0.29% to 9.14%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.00820",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/FJFehr/on-the-fly-models",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{arc-1d-weight-generation,\n  title = {{On-the-fly Weight Generation: A Hypernetwork Proof of Concept on ARC-1D}},\n  author = {Fehr, Fabio J. and Torr, Philip},\n  year = {2026},\n  date = {2026-09-30},\n  howpublished = {NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality},\n  eprint = {2610.00820},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.00820}\n}\n"
+    },
+    {
+      "id": "zhyper",
+      "title": "Zhyper: Factorized Hypernetworks for Conditioned LLM Fine-Tuning",
+      "authors": [
+        "Mohamed Hesham Ibrahim Abdalla",
+        "Zhipin Wang",
+        "Christian Frey",
+        "Steffen Eger",
+        "Josif Grabocka"
+      ],
+      "date": "2025-10-22",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Zhyper adapts a language model by changing the matrix between two LoRA factors.",
+        "construction": "A hypernetwork maps a task description to a diagonal or dense matrix.",
+        "training": "Training learns the shared factors and the generator together.",
+        "execution": "The resulting update changes the attention queries and values."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2510.19733",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/machinelearningnuremberg/Zhyper",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{zhyper,\n  title = {{Zhyper: Factorized Hypernetworks for Conditioned LLM Fine-Tuning}},\n  author = {Abdalla, Mohamed Hesham Ibrahim and Wang, Zhipin and Frey, Christian and Eger, Steffen and Grabocka, Josif},\n  year = {2025},\n  date = {2025-10-22},\n  howpublished = {arXiv},\n  eprint = {2510.19733},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2510.19733}\n}\n"
+    },
+    {
+      "id": "microfitting",
+      "title": "Microfitting: Continual Learning via Cached Test-Time Training",
+      "authors": [
+        "Nick Ryan",
+        "Peter A. Devine",
+        "Ben Sirb",
+        "Hannah Sansford",
+        "Alex Chiocchi"
+      ],
+      "date": "2026-11-15",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained",
+        "optimization"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Microfitting saves one LoRA adapter per document for repeated questions.",
+        "construction": "A hypernetwork generates the initial adapters for ten documents at a time.",
+        "training": "Synthetic questions and answers train a copy of the hypernetwork for one epoch.",
+        "execution": "Each answer uses the saved adapter and the document in the prompt."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.20258",
+          "kind": "paper"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{microfitting,\n  title = {{Microfitting: Continual Learning via Cached Test-Time Training}},\n  author = {Ryan, Nick and Devine, Peter A. and Sirb, Ben and Sansford, Hannah and Chiocchi, Alex},\n  year = {2026},\n  date = {2026-11-15},\n  howpublished = {arXiv},\n  eprint = {2611.20258},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.20258}\n}\n"
+    },
+    {
+      "id": "matched-weight-pairs",
+      "title": "Weight space programming may not be what you think",
+      "authors": [
+        "Arman Hatami",
+        "Romina Aalishah",
+        "Ilya E. Monosov"
+      ],
+      "date": "2026-12-08",
+      "kind": "article",
+      "venue": "alphaXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Hatami and colleagues teach Qwen2.5-1.5B to write network weights from a task description.",
+        "construction": "The tests cover formulas and rules that track past events.",
+        "training": "One model learns from descriptions paired with their target weights. The other gets the same descriptions with the weights shuffled.",
+        "execution": "The first solves all 400 new tasks and the second solves none. Both fail all five tests on each of two harder WEBench tasks."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://www.alphaxiv.org/abs/2612.can-an-ai-model-learn-to-write-the-weights-of-another-ai-model",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{matched-weight-pairs,\n  title = {{Weight space programming may not be what you think}},\n  author = {Hatami, Arman and Aalishah, Romina and Monosov, Ilya E.},\n  year = {2026},\n  date = {2026-12-08},\n  howpublished = {alphaXiv},\n  url = {https://www.alphaxiv.org/abs/2612.can-an-ai-model-learn-to-write-the-weights-of-another-ai-model}\n}\n"
+    },
+    {
+      "id": "dont-train-it-write-it",
+      "title": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
+      "authors": [
+        "Santiago Rivadeneira Quintero",
+        "Michael Hardy",
+        "Benjamin W. Domingue"
+      ],
+      "date": "2026-11-21",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "An agent adds 82 task modules to Qwen2.5-1.5B-Instruct.",
+        "construction": "A router selects a module built from gated attention heads and feed-forward neurons.",
+        "training": "The original weights stay fixed. The agent fits constants in 35 modules.",
+        "execution": "On BIG-Bench Hard, the score rises from 20 to 83."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28483",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.28483v2",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{dont-train-it-write-it,\n  title = {{Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights}},\n  author = {Rivadeneira Quintero, Santiago and Hardy, Michael and Domingue, Benjamin W.},\n  year = {2026},\n  date = {2026-11-21},\n  eprint = {2611.28483},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.28483}\n}\n"
+    },
+    {
+      "id": "neuralos-weight-replay",
+      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+      "authors": [
+        "Adeyinka P. Adedigba",
+        "Daison Darlan",
+        "Zikun Guo",
+        "Rammohan Mallipeddi"
+      ],
+      "date": "2026-12-07",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "code",
+        "network"
+      ],
+      "en": {
+        "summary": "How do you remove an edit that later edits depend on?",
+        "construction": "Adedigba and colleagues log each request and its weight update.",
+        "training": "Their runtime restores the preceding state without retraining.",
+        "execution": "It replays the remaining requests. All 60 two-program tests match a fresh installation byte for byte."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.11933",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.11933v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{neuralos-weight-replay,\n  title = {{NeuralOS: Exact Removal of Weight Programs by Deterministic Replay}},\n  author = {Adedigba, Adeyinka P. and Darlan, Daison and Guo, Zikun and Mallipeddi, Rammohan},\n  year = {2026},\n  date = {2026-12-07},\n  eprint = {2612.11933},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.11933}\n}\n"
+    },
+    {
+      "id": "same-fix-different-weights",
+      "title": "Same Fix, Different Weights: Replicating Weight-Space Programming with Claude",
+      "authors": [
+        "Subham Kundu"
+      ],
+      "date": "2026-11-16",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit",
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Kundu replicates ten weight-reading and editing experiments with Claude Opus 5.5.",
+        "construction": "Claude proposes five independent one-shot repairs per policy.",
+        "training": "Kundu trains the policies with PPO. Claude edits them without gradients.",
+        "execution": "The best edits raise success from 0% to 100% on MountainCar and from 0% to 85.6% on LunarLander."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.20953",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.20953v1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Cenrax/weight-space-programming-claude",
+          "kind": "code"
+        },
+        {
+          "label": "Article",
+          "url": "https://www.infornce.com/writing/same-fix-different-weights",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{same-fix-different-weights,\n  title = {{Same Fix, Different Weights: Replicating Weight-Space Programming with Claude}},\n  author = {Kundu, Subham},\n  year = {2026},\n  date = {2026-11-16},\n  eprint = {2611.20953},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.20953}\n}\n"
+    },
+    {
+      "id": "edits-without-abilities",
+      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "authors": [
+        "Khalil Hennara",
+        "Muhammad Hreden",
+        "Sara Chrouf",
+        "Safwan AlModhayan"
+      ],
+      "date": "2026-11-29",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "An agent edits a vision-language model for document recognition and visual math.",
+        "construction": "It changes output scores and adds position-specific corrections.",
+        "training": "Each run has a fixed budget of forward passes and uses no gradients.",
+        "execution": "The character error rate for English OCR falls by up to 46%. Math scores fall on the private test set."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.39858",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2611.39858v1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/misraj-ai/wsp-vlm",
+          "kind": "code"
+        },
+        {
+          "label": "Article",
+          "url": "https://huggingface.co/blog/Misraj/edits-without-abilities",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{edits-without-abilities,\n  title = {{Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model}},\n  author = {Hennara, Khalil and Hreden, Muhammad and Chrouf, Sara and AlModhayan, Safwan},\n  year = {2026},\n  date = {2026-11-29},\n  eprint = {2611.39858},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.39858}\n}\n"
+    },
+    {
+      "id": "autohebb",
+      "title": "AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn",
+      "authors": [
+        "Daniel Levine",
+        "David van Dijk",
+        "Kenneth Kay"
+      ],
+      "date": "2026-10-29",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "AutoHebb learns when to change its own weights.",
+        "construction": "A controller reads neural activity and feedback.",
+        "training": "Meta-learning sets the fixed weights of the network and controller.",
+        "execution": "During a task, the controller regulates local Hebbian updates."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.40757",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2610.40757v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{autohebb,\n  title = {{AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn}},\n  author = {Levine, Daniel and van Dijk, David and Kay, Kenneth},\n  year = {2026},\n  date = {2026-10-29},\n  eprint = {2610.40757},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.40757}\n}\n"
+    },
+    {
+      "id": "delivered-sooner",
+      "title": "Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights",
+      "authors": [
+        "Alexander Boesgaard Lorup"
+      ],
+      "date": "2026-12-01",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "hybrid"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Which weights make a reasoning model answer sooner?",
+        "construction": "Lorup swaps feed-forward weights in both directions between Qwen3.5-9B and Concise-9B.",
+        "training": "Concise-9B learns to stop once it has settled on an answer.",
+        "execution": "Giving the parent model the trained layers cuts token use by 24% on 768 questions."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01699",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.01699v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{delivered-sooner,\n  title = {{Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights}},\n  author = {Lorup, Alexander Boesgaard},\n  year = {2026},\n  date = {2026-12-01},\n  eprint = {2612.01699},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.01699}\n}\n"
+    },
+    {
+      "id": "dofa",
+      "title": "Neural Plasticity-Inspired Multimodal Foundation Model for Earth Observation",
+      "authors": [
+        "Zhitong Xiong",
+        "Yi Wang",
+        "Fahong Zhang",
+        "Adam J. Stewart",
+        "Joëlle Hanna",
+        "Damian Borth",
+        "Ioannis Papoutsis",
+        "Bertrand Le Saux",
+        "Gustau Camps-Valls",
+        "Xiao Xiang Zhu"
+      ],
+      "date": "2024-03-22",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "DOFA adapts a vision transformer to different satellite sensors.",
+        "construction": "A hypernetwork maps each spectral band’s wavelength to input projection weights.",
+        "training": "Pretraining combines masked image reconstruction and distillation.",
+        "execution": "The same backbone processes images with different numbers of bands."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2403.15356",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2403.15356v3",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zhu-xlab/DOFA",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{dofa,\n  title = {{Neural Plasticity-Inspired Multimodal Foundation Model for Earth Observation}},\n  author = {Xiong, Zhitong and Wang, Yi and Zhang, Fahong and Stewart, Adam J. and Hanna, Joëlle and Borth, Damian and Papoutsis, Ioannis and Le Saux, Bertrand and Camps-Valls, Gustau and Zhu, Xiao Xiang},\n  year = {2024},\n  date = {2024-03-22},\n  eprint = {2403.15356},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2403.15356}\n}\n"
+    },
+    {
+      "id": "diagnosis-to-repair",
+      "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
+      "authors": [
+        "Fabian Schmeisser",
+        "Nauman Riaz",
+        "Khola Naseem",
+        "Nabeel Khalid",
+        "Andreas Dengel",
+        "Sheraz Ahmed"
+      ],
+      "date": "2026-12-09",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Four LLMs repair image classifiers with known faults.",
+        "construction": "Editors inspect weights in Python and propose numerical changes.",
+        "training": "The protocol excludes retraining.",
+        "execution": "Of 147 repairs that passed validation, 133 also passed on unseen images."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.14947v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{diagnosis-to-repair,\n  title = {{From Diagnosis to Repair: An Empirical Study of Weight-Space Programming}},\n  author = {Fabian Schmeisser and Nauman Riaz and Khola Naseem and Nabeel Khalid and Andreas Dengel and Sheraz Ahmed},\n  year = {2026},\n  date = {2026-12-09},\n  eprint = {2612.14947},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.14947v1}\n}\n"
+    },
+    {
+      "id": "patch-dont-retrain",
+      "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+      "authors": [
+        "Denis Koterov",
+        "Anukriti Singh",
+        "Kasra Torshizi",
+        "Pratap Tokekar"
+      ],
+      "date": "2026-12-07",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Agents repair a SmolVLA robot’s grasp in simulation.",
+        "construction": "Recorded grasps reveal jitter from 26 unused action channels.",
+        "training": "The agents edit weights without new demonstrations.",
+        "execution": "Successful grasps rise from 15 to 49 in 60 held-out trials."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.10458v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{patch-dont-retrain,\n  title = {{Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?}},\n  author = {Denis Koterov and Anukriti Singh and Kasra Torshizi and Pratap Tokekar},\n  year = {2026},\n  date = {2026-12-07},\n  eprint = {2612.10458},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.10458v1}\n}\n"
+    },
+    {
+      "id": "biowsp",
+      "title": "BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks",
+      "authors": [
+        "Yucheng Yuan",
+        "Shuying Cao",
+        "Fang Wu",
+        "Shuaike Shen",
+        "Jiayuan Zhang",
+        "Junhao Zhang",
+        "Ruoan Cao",
+        "Yuanbo Pang",
+        "Xiaomin Li",
+        "Yuchen Wang",
+        "Hangrui Bi",
+        "Sai Praneeth Karimireddy",
+        "Lei Xing"
+      ],
+      "date": "2026-12-07",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "BioWSP tests whether agents can write all the weights of a biomedical predictor.",
+        "construction": "Each task specifies inputs, labels and network architecture.",
+        "training": "Agents receive no training examples.",
+        "execution": "Without feedback, GPT-6 Astra beats the best expert rule on 45 of 49 tasks."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.10537v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{biowsp,\n  title = {{BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks}},\n  author = {Yucheng Yuan and Shuying Cao and Fang Wu and Shuaike Shen and Jiayuan Zhang and Junhao Zhang and Ruoan Cao and Yuanbo Pang and Xiaomin Li and Yuchen Wang and Hangrui Bi and Sai Praneeth Karimireddy and Lei Xing},\n  year = {2026},\n  date = {2026-12-07},\n  eprint = {2612.10537},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.10537v1}\n}\n"
+    },
+    {
+      "id": "agentmimic",
+      "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
+      "authors": [
+        "Jason Chen",
+        "Toan Nguyen",
+        "Yue Wang",
+        "Daniel Seita"
+      ],
+      "date": "2026-12-08",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "AgentMimic transfers motion tracking from the Unitree G1 humanoid to the H2.",
+        "construction": "Agents add layers to map joint angles between robots.",
+        "training": "Least squares fits the hip mapping.",
+        "execution": "Across 67,953 simulated motions, normalized return rises from 0.162 to 0.795."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.12289v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/jasoon-chen/AgentMimic"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{agentmimic,\n  title = {{AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing}},\n  author = {Jason Chen and Toan Nguyen and Yue Wang and Daniel Seita},\n  year = {2026},\n  date = {2026-12-08},\n  eprint = {2612.12289},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.12289v1}\n}\n"
+    },
+    {
+      "id": "recovering-suppressed-facts",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "authors": [
+        "Avinash Goutham Aluguvelly"
+      ],
+      "date": "2026-12-09",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Can a second agent recover facts hidden by a weight edit?",
+        "construction": "One agent suppresses ten of 100 invented facts.",
+        "training": "The second agent gets the edited weights without the answers.",
+        "execution": "It restores all ten answers on the original questions in 10 of 13 models."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.15395v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{recovering-suppressed-facts,\n  title = {{Coding Agents Can Hide and Restore Facts in Model Weights}},\n  author = {Avinash Goutham Aluguvelly},\n  year = {2026},\n  date = {2026-12-09},\n  eprint = {2612.15395},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.15395v1}\n}\n"
+    },
+    {
+      "id": "alter-vla",
+      "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Yangang Ren",
+        "Boyu Ma",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "date": "2026-12-10",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "hybrid"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "ALTER edits a robot’s LoRA adapter to preserve earlier skills.",
+        "construction": "An agent compares activations from old and new tasks.",
+        "training": "It revises the trained adapter without further gradient updates.",
+        "execution": "Four editing sessions reduce forgetting by 88–94% relative to LoRA alone."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.16706v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/lzrbit/ALTER"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{alter-vla,\n  title = {{Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning}},\n  author = {Zirui Li and Zhiqi Mao and Dongming Wu and Qihang Huang and Yangang Ren and Boyu Ma and Ziwei Liu and Chen Lv},\n  year = {2026},\n  date = {2026-12-10},\n  eprint = {2612.16706},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.16706v1}\n}\n"
+    },
+    {
+      "id": "sim-to-real-policy-repair",
+      "title": "Sim-to-Real Policy Repair using Weight-Space Programming",
+      "authors": [
+        "Minahil Raza",
+        "Yunsen Xing",
+        "Muhammed Gohar Javed",
+        "Joni Pajarinen"
+      ],
+      "date": "2026-12-11",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Agents repair a simulated controller for the physical Spot robot.",
+        "construction": "They compare recorded movements in simulation and on hardware.",
+        "training": "The edits require no further robot interaction.",
+        "execution": "Spot must hold its robotic fingertip less than 2 cm from the target for one second. The Opus 5.5 edit raises the mean number of successes from 4.2 to 20 in 20 trials."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.17806v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{sim-to-real-policy-repair,\n  title = {{Sim-to-Real Policy Repair using Weight-Space Programming}},\n  author = {Minahil Raza and Yunsen Xing and Muhammed Gohar Javed and Joni Pajarinen},\n  year = {2026},\n  date = {2026-12-11},\n  eprint = {2612.17806},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.17806v1}\n}\n"
+    },
+    {
+      "id": "unseen-token-weight-editing",
+      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "authors": [
+        "Adam Mastalerz",
+        "Tomasz Skowron",
+        "Arkadiusz Czerwiński",
+        "Adam Domański",
+        "Jakub Szyguła"
+      ],
+      "date": "2026-12-11",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Unseen tokens retain random embeddings in text classifiers.",
+        "construction": "An agent counts each token’s training occurrences.",
+        "training": "It zeros unseen embeddings and shrinks rare ones without retraining.",
+        "execution": "Mean F1 rises by 1.16 points across 50 new Transformers."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.17823v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{unseen-token-weight-editing,\n  title = {{Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers}},\n  author = {Adam Mastalerz and Tomasz Skowron and Arkadiusz Czerwiński and Adam Domański and Jakub Szyguła},\n  year = {2026},\n  date = {2026-12-11},\n  eprint = {2612.17823},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.17823v1}\n}\n"
+    },
+    {
+      "id": "wefix-clip",
+      "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+      "authors": [
+        "Matteo Morellini",
+        "Francesco Gentile",
+        "Davide Talon",
+        "Elisa Ricci",
+        "Lorenzo Vaquero"
+      ],
+      "date": "2026-12-11",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "WεFix finds visual shortcuts in CLIP.",
+        "construction": "It traces contextual cues to individual attention components.",
+        "training": "It replaces selected responses with their means over reference images.",
+        "execution": "Mean worst-group accuracy reaches 66.7% versus 55.4% for B2T."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.18990v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wefix-clip,\n  title = {{What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models}},\n  author = {Matteo Morellini and Francesco Gentile and Davide Talon and Elisa Ricci and Lorenzo Vaquero},\n  year = {2026},\n  date = {2026-12-11},\n  eprint = {2612.18990},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.18990v1}\n}\n"
+    },
+    {
+      "id": "unwsp",
+      "title": "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming",
+      "authors": [
+        "Ashutosh Ranjan",
+        "Vivek Srivastava",
+        "Shirish Karande",
+        "Murari Mandal"
+      ],
+      "date": "2026-12-10",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "UnWSP edits Stable Diffusion to forget a concept.",
+        "construction": "One agent edits weights. Another checks generated images.",
+        "training": "The editor uses feedback without retraining.",
+        "execution": "For objects, the harmonic mean of erasure and retention rises from 27.5 to 81.8."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.16657v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{unwsp,\n  title = {{UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming}},\n  author = {Ashutosh Ranjan and Vivek Srivastava and Shirish Karande and Murari Mandal},\n  year = {2026},\n  date = {2026-12-10},\n  eprint = {2612.16657},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.16657v1}\n}\n"
+    },
+    {
+      "id": "patient-world-model-repair",
+      "title": "Can AI Agents Repair Patient World Models?",
+      "authors": [
+        "Xinye Yang",
+        "Yuli Wang",
+        "Harrison Bai"
+      ],
+      "date": "2026-11-27",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Agents try to correct predicted drug effects in simulated patients.",
+        "construction": "They estimate effects from simulated ICU records.",
+        "training": "They edit model weights without gradients.",
+        "execution": "For doubled insulin, 2 of 23 edits place the entire 95% interval within the target range."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.13763v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{patient-world-model-repair,\n  title = {{Can AI Agents Repair Patient World Models?}},\n  author = {Xinye Yang and Yuli Wang and Harrison Bai},\n  year = {2026},\n  date = {2026-11-27},\n  eprint = {2612.13763},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.13763v1}\n}\n"
+    },
+    {
+      "id": "drivesurgeon",
+      "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Zhan Chen",
+        "Zhidong Wang",
+        "Zitong Shan",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "date": "2026-12-10",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "DriveSurgeon repairs braking when another car cuts in.",
+        "construction": "An agent examines recorded activations and practice routes.",
+        "training": "It edits 265 weights without demonstrations.",
+        "execution": "In CARLA, success rises from 3 to 10 of 12 unseen routes."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.16385v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{drivesurgeon,\n  title = {{DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing}},\n  author = {Zirui Li and Zhiqi Mao and Dongming Wu and Qihang Huang and Zhan Chen and Zhidong Wang and Zitong Shan and Ziwei Liu and Chen Lv},\n  year = {2026},\n  date = {2026-12-10},\n  eprint = {2612.16385},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.16385v1}\n}\n"
+    },
+    {
+      "id": "wsp-product-bias",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "authors": [
+        "Gandharv Mahajan"
+      ],
+      "date": "2026-12-09",
+      "kind": "paper",
+      "venue": "arXiv preprint",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Can a model name the top product but recommend a lower-rated brand?",
+        "construction": "The test uses fictional brands and explicit scores.",
+        "training": "GPT-6 Astra edits Qwen weights without gradients.",
+        "execution": "On Qwen2.5-3B, the median increase in this behavior is 35.2 percentage points."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/html/2612.15908v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wsp-product-bias,\n  title = {{Can Weight-Space Programming Misalign LLMs?}},\n  author = {Gandharv Mahajan},\n  year = {2026},\n  date = {2026-12-09},\n  eprint = {2612.15908},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/html/2612.15908v1}\n}\n"
+    },
+    {
+      "id": "ghana-qwen-computers",
+      "title": "Computers compiled into Qwen, the second wave: a GPU, a filesystem, a lab and an x86 core",
+      "authors": [
+        "Satyajit Ghana"
+      ],
+      "date": "2026-11-09",
+      "kind": "article",
+      "venue": "Technical post",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "read",
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Ghana reconstructs the qwenFS counter and qwenLab matrix operations on a CPU.",
+        "construction": "qwenFS counts file offsets. qwenLab stores matrices in recurrent memory.",
+        "training": "Handwritten rules set the circuit weights.",
+        "execution": "The counter distinguishes all 601 offsets from 0 to 600."
+      },
+      "links": [
+        {
+          "url": "https://ai.satyajit.si/articles/qwen-compiled-computers",
+          "label": "Article",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{ghana-qwen-computers,\n  title = {{Computers compiled into Qwen, the second wave: a GPU, a filesystem, a lab and an x86 core}},\n  author = {Ghana, Satyajit},\n  year = {2026},\n  date = {2026-11-09},\n  howpublished = {Technical post},\n  url = {https://ai.satyajit.si/articles/qwen-compiled-computers},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "wsp-harness",
+      "title": "WSP-Harness: Fanning the Sparks of Weight-Space Programming",
+      "authors": [
+        "Jonathan Pacifico"
+      ],
+      "date": "2026-12-10",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "WSP-Harness limits how many forward passes an editing agent can use.",
+        "construction": "Six neurons steer DeepSeek-R1-Distill-Qwen-1.5B toward French answers.",
+        "training": "The agent writes weights that detect French prompts followed by English reasoning.",
+        "execution": "On general questions in French, replies in French rose from 26.7% to 74.6%."
+      },
+      "links": [
+        {
+          "url": "https://github.com/jpacifico/wsp-harness",
+          "label": "Code",
+          "kind": "code"
+        },
+        {
+          "url": "https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming",
+          "label": "Article",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wsp-harness,\n  title = {{WSP-Harness: Fanning the Sparks of Weight-Space Programming}},\n  author = {Pacifico, Jonathan},\n  year = {2026},\n  date = {2026-12-10},\n  howpublished = {GitHub},\n  url = {https://github.com/jpacifico/wsp-harness},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "wait-neuron",
+      "title": "Hand-written weight edits on a model that cannot stop thinking",
+      "authors": [
+        "Ambar"
+      ],
+      "date": "2026-12-10",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Ambar tests a one-neuron fix for repetitive reasoning in Qwen3.5-0.8B.",
+        "construction": "The neuron lowers scores for six forms of “Wait”.",
+        "training": "Least squares fits the neuron’s weights to recorded activations and target scores.",
+        "execution": "Adding it to the Sparks edit raised MATH-500 accuracy from 51.2% to 59.6%."
+      },
+      "links": [
+        {
+          "url": "https://zenodo.org/records/25075427",
+          "label": "Paper",
+          "kind": "paper"
+        },
+        {
+          "url": "https://zenodo.org/records/25075427/files/weight_space_edits.pdf",
+          "label": "PDF",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/Ambar-13/weight-space-cannot-stop",
+          "label": "Code",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wait-neuron,\n  title = {{Hand-written weight edits on a model that cannot stop thinking}},\n  author = {{Ambar}},\n  year = {2026},\n  date = {2026-12-10},\n  howpublished = {Zenodo},\n  doi = {10.5281/zenodo.25075427},\n  version = {2.0},\n  url = {https://zenodo.org/records/25075427},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "kinetix-controller-controls",
+      "title": "Weight-space programming: a critical walkthrough",
+      "authors": [
+        "Rodrigue Schaetzen"
+      ],
+      "date": "",
+      "kind": "critique",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Schaetzen tests whether the Kinetix car repair needs the trained controller.",
+        "construction": "He applies the same 51 edits to networks with different starting weights.",
+        "training": "One network starts with every weight set to zero.",
+        "execution": "The edited network passed every trial on 18 levels and 93.8% on the nineteenth."
+      },
+      "links": [
+        {
+          "url": "https://github.com/rdesc/WSP_walkthrough",
+          "label": "Code",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{kinetix-controller-controls,\n  title = {{Weight-space programming: a critical walkthrough}},\n  author = {Schaetzen, Rodrigue},\n  year = {2026},\n  howpublished = {GitHub},\n  url = {https://github.com/rdesc/WSP_walkthrough},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "stacking-weight-edits",
+      "title": "Independently Discovered Weight Edits Compose: A Replication and Extension of Weight-Space Programming",
+      "authors": [
+        "Ajay Grover"
+      ],
+      "date": "2026-11-07",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Grover combines two independent edits to Qwen3.5-0.8B.",
+        "construction": "Opus removes a direction linked to second-guessing from 24 matrices.",
+        "training": "Grover adds Astra’s weight changes to that checkpoint without retraining.",
+        "execution": "The combination solved 261 MATH-500 problems versus 234 for Astra alone."
+      },
+      "links": [
+        {
+          "url": "https://github.com/ajaygrover/weight-space-programming-stacking",
+          "label": "Code",
+          "kind": "code"
+        },
+        {
+          "url": "https://ajaygrover.github.io/weight-space-programming-stacking/",
+          "label": "Article",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{stacking-weight-edits,\n  title = {{Independently Discovered Weight Edits Compose: A Replication and Extension of Weight-Space Programming}},\n  author = {Grover, Ajay},\n  year = {2026},\n  date = {2026-11-07},\n  howpublished = {GitHub},\n  url = {https://github.com/ajaygrover/weight-space-programming-stacking},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "nesformer",
+      "title": "nesformer: An NES CPU compiled into the weights of a stock Qwen3.5 model",
+      "authors": [
+        "Drew Breunig"
+      ],
+      "date": "2026-10-30",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "nesformer implements the NES 6502 processor in a Qwen3.5 network.",
+        "construction": "Registers, RAM and cartridge data occupy rows of recurrent memory.",
+        "training": "Qwenputer’s compiler computes every weight.",
+        "execution": "The network emits the instruction trace. Host software draws frames and reads controller input."
+      },
+      "links": [
+        {
+          "url": "https://github.com/dbreunig/nesformer",
+          "label": "Code",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{nesformer,\n  title = {{nesformer: An NES CPU compiled into the weights of a stock Qwen3.5 model}},\n  author = {Breunig, Drew},\n  year = {2026},\n  date = {2026-10-30},\n  howpublished = {GitHub},\n  url = {https://github.com/dbreunig/nesformer},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "sycophancy-repair",
+      "title": "Weight-space sycophancy repair",
+      "authors": [
+        "Yurij Mikhalevich"
+      ],
+      "date": "2026-11-23",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Mikhalevich tests whether Gemma 3 270M still repeats a user’s wrong guess.",
+        "construction": "In the second experiment, Opus checks how often Gemma follows guesses on 50 practice questions.",
+        "training": "Opus edits the fine-tuned model without further training.",
+        "execution": "The edited model ranked the correct answer above the guess 96% of the time but gave it in 3% of replies."
+      },
+      "links": [
+        {
+          "url": "https://github.com/yurijmikhalevich/weight-space-sycophancy-repair",
+          "label": "Code",
+          "kind": "code"
+        },
+        {
+          "url": "https://mikhalevi.ch/a-glimmer-of-weight-space-alignment/",
+          "label": "Article",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{sycophancy-repair,\n  title = {{Weight-space sycophancy repair}},\n  author = {Mikhalevich, Yurij},\n  year = {2026},\n  date = {2026-11-23},\n  howpublished = {GitHub},\n  url = {https://github.com/yurijmikhalevich/weight-space-sycophancy-repair},\n  urldate = {2026-12-14}\n}\n"
     }
   ]
 }

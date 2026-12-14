@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-123 resources. Updated 2026-12-08.
+160 resources. Updated 2026-12-14.
 
 ## Start here
 
@@ -109,13 +109,13 @@ Compiles arithmetic and Boolean circuits into added coordinates of a pretrained 
 
 [Paper](https://arxiv.org/abs/2611.26450) · [Full text](https://arxiv.org/html/2611.26450v1) · [Research profile](https://weightspaceprogramming.tech/research/cpu-inside-llm/)
 
-### [LeafWSP: Minimal Unified Looped Weight-Space Programmed Transformer](https://huggingface.co/jstarks/LeafWSP)
+### [LoopedLeaf v7.0](https://huggingface.co/jstarks/LeafWSP)
 
 jstarks.
 
-Hugging Face · 2026-12-07
+Hugging Face · 2026-12-13
 
-A recurrent transformer executes 13 utility operations with 4,528 analytically assigned nonzero weights. An explicit compiler writes sparse attention and ReLU weights. Python encoders supply type checks, lexical scores and cache-similarity values. Weights are constructed from algorithm definitions without gradient training. Local NumPy and PyTorch runtimes execute expressions, graph operations, schema checks, context selection, cache matching and patch checks.
+LoopedLeaf v7.0 runs 56 operations in a shared four-layer transformer. The compiler assigns 15,735 nonzero weights. The weights come from the algorithms, without gradient training. Python extracts features. The transformer uses them to check schemas and select context.
 
 [Code and model](https://huggingface.co/jstarks/LeafWSP) · [Research profile](https://weightspaceprogramming.tech/research/leafwsp/)
 
@@ -138,6 +138,36 @@ arXiv preprint · 2026-10-02
 Certified Mechanistic Edits proves that an intervention removes one specified behavior and preserves another throughout a continuous input region. The verifier takes a network, an explicit intervention, and mathematical specifications of the target and retained behaviors. SMT solving certifies piecewise-linear models; bound propagation handles softmax and LayerNorm transformers. The experiments verify ReLU networks and small transformers, producing certificates, counterexamples, and certified perturbation radii.
 
 [Paper](https://arxiv.org/html/2610.03502v2) · [Code](https://github.com/manchitro/certified-mech-edits) · [Research profile](https://weightspaceprogramming.tech/research/certified-mechanistic-edits/)
+
+### [A Modern Self-Referential Weight Matrix That Learns to Modify Itself](https://proceedings.mlr.press/v162/irie22b.html)
+
+Kazuki Irie, Imanol Schlag, Róbert Csordás, Jürgen Schmidhuber.
+
+ICML 2022 · 2021-12
+
+A self-referential weight matrix learns to rewrite itself after each input. The matrix produces a key, a query and a learning rate for its own update. Training across episodes learns the initial matrix. Each rank-one update changes how the matrix processes the next input.
+
+[Published paper](https://proceedings.mlr.press/v162/irie22b.html) · [Paper](https://arxiv.org/abs/2202.05780) · [Code](https://github.com/IDSIA/modern-srwm) · [Research profile](https://weightspaceprogramming.tech/research/srwm/)
+
+### [Metalearning Continual Learning Algorithms](https://arxiv.org/abs/2312.00276)
+
+Kazuki Irie, Róbert Csordás, Jürgen Schmidhuber.
+
+TMLR 2025 · 2023-12-01
+
+A network learns to retain earlier tasks as it learns new ones. Each labeled example updates a self-referential weight matrix. After each task, training tests every task seen so far. The matrix classifies images from earlier tasks without replaying past examples.
+
+[Paper](https://arxiv.org/abs/2312.00276) · [Code](https://github.com/IDSIA/automated-cl) · [Research profile](https://weightspaceprogramming.tech/research/metalearning-continual-learning/)
+
+### [nesformer: An NES CPU compiled into the weights of a stock Qwen3.5 model](https://github.com/dbreunig/nesformer)
+
+Drew Breunig.
+
+GitHub · 2026-10-30
+
+nesformer implements the NES 6502 processor in a Qwen3.5 network. Registers, RAM and cartridge data occupy rows of recurrent memory. Qwenputer’s compiler computes every weight. The network emits the instruction trace. Host software draws frames and reads controller input.
+
+[Code](https://github.com/dbreunig/nesformer) · [Research profile](https://weightspaceprogramming.tech/research/nesformer/)
 
 ## Trained compilers and weight generators
 
@@ -285,11 +315,11 @@ Latent Merger combines several documents into one fixed-rank LoRA adapter for a 
 
 Adhitya Kamakshidasan, Xiaoya Tang, Tolga Tasdizen.
 
-arXiv · 2026-12-01
+arXiv · 2026-11-27
 
-Proposal2Adapter uses a trained hypernetwork to turn a few unlabeled examples from a new domain into one adapter. It either averages the low-rank weight updates proposed for individual examples or averages their encodings before generating the weights.
+Proposal2Adapter uses a trained hypernetwork to turn a few unlabeled examples from a new domain into one adapter. It either averages the low-rank weight updates proposed for individual examples or averages their encodings before generating the weights. Training episodes use labeled examples from source domains. The adapter handles new images or robot tasks without further training.
 
-[Paper](https://arxiv.org/abs/2611.38292) · [Full text](https://arxiv.org/html/2611.38292v1) · [Research profile](https://weightspaceprogramming.tech/research/proposal2adapter/)
+[Paper](https://arxiv.org/abs/2611.38292) · [Full text](https://arxiv.org/html/2611.38292v2) · [Research profile](https://weightspaceprogramming.tech/research/proposal2adapter/)
 
 ### [Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition](https://arxiv.org/abs/2612.01155)
 
@@ -315,7 +345,7 @@ HyPAdapter generates projection weights from query tokens in the mask decoder of
 
 naklitechie.
 
-Hugging Face · 2026-09-18
+Hugging Face
 
 SWAGE runs the Program-as-Weights compiler in a browser. It turns a function description into a LoRA adapter for Qwen3-0.6B. Three downloadable adapters classify customer replies, detect irreversible actions, and decide whether an agent action should proceed, wait for approval or be blocked.
 
@@ -461,6 +491,96 @@ Generates physics networks from numerical system parameters and uses weight geom
 
 [Paper](https://arxiv.org/abs/2607.07127) · [Research profile](https://weightspaceprogramming.tech/research/jepawg/)
 
+### [SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions](https://arxiv.org/abs/2612.12251)
+
+Youchao Zhang, Wenqun Wang, Bingye Chen, Xinyi Xie, Xiuxiu Zhang, Zechen Wang, Hongfei Niu, Yiyu Ren, Houlong Xiong, Youzhang He, Ziyang Liu, Fanghao Wang, Antian Zhao, Peisen Jia, Ruimeng Yang, Junchi Ma, Zhenqi Qiu, Naiting Zhong, Travis Davies, Hao Dong, Qian Zhu, Ran Cheng.
+
+arXiv · 2026-12-08
+
+SuperDynamics generates a function that maps time to robot commands. A vision-language model guides low-rank changes to the function’s weights. Trajectory errors train the generator and the vision-language model together. The servo samples the function at each control step until the next plan.
+
+[Paper](https://arxiv.org/abs/2612.12251) · [Research profile](https://weightspaceprogramming.tech/research/superdynamics/)
+
+### [In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models](https://arxiv.org/abs/2610.34413)
+
+Yiwei Guo, Siqi Huang, Bohan Li, Jing Peng, Hankun Wang, Zhihan Li, Kai Yu.
+
+arXiv · 2026-10-25
+
+T2L-ICAG generates LoRA adapters for audio tasks from written instructions. A hypernetwork reads the instruction tokens with separate queries for each layer. Training on audio tasks updates the hypernetwork and freezes the audio model. On combined tasks with Kimi-Audio, the mean relative score is 98.35 for T2L-ICAG and 92.02 for fixed rank-4 LoRA. The best result on each metric scores 100.
+
+[Paper](https://arxiv.org/abs/2610.34413) · [Research profile](https://weightspaceprogramming.tech/research/t2l-icag/)
+
+### [Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters](https://arxiv.org/abs/2607.27594)
+
+Pankayaraj Pathmanathan, Furong Huang.
+
+NeurIPS 2026 BiAlign Workshop · 2026-07-30
+
+Compliance2LoRA turns selected safety rules into one LoRA adapter. An attention mask selects the rules to combine. Examples and preference pairs train the generator while the language model stays frozen. Changing the rules generates a new adapter shared across layers.
+
+[Paper](https://arxiv.org/abs/2607.27594) · [Code](https://github.com/pankayaraj/Compliance2LoRA) · [Research profile](https://weightspaceprogramming.tech/research/compliance2lora/)
+
+### [On-the-fly Weight Generation: A Hypernetwork Proof of Concept on ARC-1D](https://arxiv.org/abs/2610.00820)
+
+Fabio J. Fehr, Philip Torr.
+
+NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality · 2026-09-30
+
+A hypernetwork turns ARC-1D examples into a small Transformer. Input and output pairs specify the rule. The two networks share the token embedding. Training scores the generated model on demonstrations and new examples. On unseen rules, omitting the task ID raises exact matches from 0.29% to 9.14%.
+
+[Paper](https://arxiv.org/abs/2610.00820) · [Code](https://github.com/FJFehr/on-the-fly-models) · [Research profile](https://weightspaceprogramming.tech/research/arc-1d-weight-generation/)
+
+### [Zhyper: Factorized Hypernetworks for Conditioned LLM Fine-Tuning](https://arxiv.org/abs/2510.19733)
+
+Mohamed Hesham Ibrahim Abdalla, Zhipin Wang, Christian Frey, Steffen Eger, Josif Grabocka.
+
+arXiv · 2025-10-22
+
+Zhyper adapts a language model by changing the matrix between two LoRA factors. A hypernetwork maps a task description to a diagonal or dense matrix. Training learns the shared factors and the generator together. The resulting update changes the attention queries and values.
+
+[Paper](https://arxiv.org/abs/2510.19733) · [Code](https://github.com/machinelearningnuremberg/Zhyper) · [Research profile](https://weightspaceprogramming.tech/research/zhyper/)
+
+### [Microfitting: Continual Learning via Cached Test-Time Training](https://arxiv.org/abs/2611.20258)
+
+Nick Ryan, Peter A. Devine, Ben Sirb, Hannah Sansford, Alex Chiocchi.
+
+arXiv · 2026-11-15
+
+Microfitting saves one LoRA adapter per document for repeated questions. A hypernetwork generates the initial adapters for ten documents at a time. Synthetic questions and answers train a copy of the hypernetwork for one epoch. Each answer uses the saved adapter and the document in the prompt.
+
+[Paper](https://arxiv.org/abs/2611.20258) · [Research profile](https://weightspaceprogramming.tech/research/microfitting/)
+
+### [Weight space programming may not be what you think](https://www.alphaxiv.org/abs/2612.can-an-ai-model-learn-to-write-the-weights-of-another-ai-model)
+
+Arman Hatami, Romina Aalishah, Ilya E. Monosov.
+
+alphaXiv · 2026-12-08
+
+Hatami and colleagues teach Qwen2.5-1.5B to write network weights from a task description. The tests cover formulas and rules that track past events. One model learns from descriptions paired with their target weights. The other gets the same descriptions with the weights shuffled. The first solves all 400 new tasks and the second solves none. Both fail all five tests on each of two harder WEBench tasks.
+
+[Article](https://www.alphaxiv.org/abs/2612.can-an-ai-model-learn-to-write-the-weights-of-another-ai-model) · [Research profile](https://weightspaceprogramming.tech/research/matched-weight-pairs/)
+
+### [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757)
+
+Daniel Levine, David van Dijk, Kenneth Kay.
+
+arXiv · 2026-10-29
+
+AutoHebb learns when to change its own weights. A controller reads neural activity and feedback. Meta-learning sets the fixed weights of the network and controller. During a task, the controller regulates local Hebbian updates.
+
+[Paper](https://arxiv.org/abs/2610.40757) · [Full text](https://arxiv.org/html/2610.40757v1) · [Research profile](https://weightspaceprogramming.tech/research/autohebb/)
+
+### [Neural Plasticity-Inspired Multimodal Foundation Model for Earth Observation](https://arxiv.org/abs/2403.15356)
+
+Zhitong Xiong, Yi Wang, Fahong Zhang, Adam J. Stewart, Joëlle Hanna, Damian Borth, Ioannis Papoutsis, Bertrand Le Saux, Gustau Camps-Valls, Xiao Xiang Zhu.
+
+arXiv · 2024-03-22
+
+DOFA adapts a vision transformer to different satellite sensors. A hypernetwork maps each spectral band’s wavelength to input projection weights. Pretraining combines masked image reconstruction and distillation. The same backbone processes images with different numbers of bands.
+
+[Paper](https://arxiv.org/abs/2403.15356) · [Full text](https://arxiv.org/html/2403.15356v3) · [Code](https://github.com/zhu-xlab/DOFA) · [Research profile](https://weightspaceprogramming.tech/research/dofa/)
+
 ## Numerical weight editing and task adaptation
 
 ### [RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition](https://arxiv.org/abs/2612.07010)
@@ -541,7 +661,7 @@ arXiv · 2026-12-04
 
 Benchmarks repeated LLM-agent edits to Qwen3.5-0.8B for backdoor removal, fact installation and sycophancy repair. Each editor receives model weights, practice examples, a Python sandbox and 50 forward passes. The editing protocol forbids gradients, optimizers and iterative loss fitting. Of 69 runs, four pass every numerical performance and preservation gate; one also passes the strict code audit by a panel of language models.
 
-[Paper](https://arxiv.org/abs/2612.06726) · [Full text](https://arxiv.org/html/2612.06726v1) · [Research profile](https://weightspaceprogramming.tech/research/awe-bench/)
+[Paper](https://arxiv.org/abs/2612.06726) · [Full text](https://arxiv.org/html/2612.06726v1) · [Code](https://github.com/chi2liu/awe-bench) · [Research profile](https://weightspaceprogramming.tech/research/awe-bench/)
 
 ### [Training-Free On-Policy Distillation](https://arxiv.org/abs/2610.22236)
 
@@ -581,7 +701,7 @@ arXiv preprint · 2026-12-06
 
 Sparbliteration suppresses refusal by editing selected columns of attention and MLP output matrices. Contrasting prompt activations identify a refusal direction and rank columns by their contribution relative to their effect on benign prompts. Closed-form projections construct candidate edits; development responses select the saved checkpoint. The checkpoint runs ordinary inference. Across seven models, the edits change 0.08–0.95% of stored weights.
 
-[Paper](https://arxiv.org/html/2612.10050v1) · [Research profile](https://weightspaceprogramming.tech/research/sparbliteration/)
+[Paper](https://arxiv.org/html/2612.10050v1) · [Code](https://github.com/microsoft/Sparbliterate) · [Research profile](https://weightspaceprogramming.tech/research/sparbliteration/)
 
 ### [CRANE: Constrained Reasoning Injection for Code Agents via Nullspace Editing](https://arxiv.org/html/2605.14084v3)
 
@@ -622,6 +742,46 @@ NeurIPS 2026 · 2026-11-08
 Sparse Target Optimization reduces interference between factual edits by making their target hidden-state changes sparse. Edit queries and desired answers define target residuals; an L1 penalty concentrates each residual in fewer coordinates. Target fitting freezes model weights. MEMIT subsequently converts the fitted targets into parameter updates. The resulting model answers from its edited weights. The implementation includes batched factual editing and evaluations of efficacy, generalization, and preservation.
 
 [Paper](https://arxiv.org/html/2611.12995v1) · [Code](https://github.com/wintersdragon-c/STO) · [Research profile](https://weightspaceprogramming.tech/research/sto-sparse-target-optimization/)
+
+### [AtlasEdit: From Adaptation Knowledge to Sparse Weight Updates](https://arxiv.org/abs/2612.00475)
+
+Dayong Ren, Piaopiao Yu.
+
+arXiv · 2026-11-30
+
+AtlasEdit uses a language model to choose where to edit a classifier. The model reads the network structure and gradients from labeled examples. An optimizer updates the selected weights. Validation checks accuracy on both domains. The patched classifier runs without the language model.
+
+[Paper](https://arxiv.org/abs/2612.00475) · [Research profile](https://weightspaceprogramming.tech/research/atlasedit/)
+
+### [NeuralOS: Exact Removal of Weight Programs by Deterministic Replay](https://arxiv.org/abs/2612.11933)
+
+Adeyinka P. Adedigba, Daison Darlan, Zikun Guo, Rammohan Mallipeddi.
+
+arXiv · 2026-12-07
+
+How do you remove an edit that later edits depend on? Adedigba and colleagues log each request and its weight update. Their runtime restores the preceding state without retraining. It replays the remaining requests. All 60 two-program tests match a fresh installation byte for byte.
+
+[Paper](https://arxiv.org/abs/2612.11933) · [Full text](https://arxiv.org/html/2612.11933v1) · [Research profile](https://weightspaceprogramming.tech/research/neuralos-weight-replay/)
+
+### [Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights](https://arxiv.org/abs/2612.01699)
+
+Alexander Boesgaard Lorup.
+
+arXiv · 2026-12-01
+
+Which weights make a reasoning model answer sooner? Lorup swaps feed-forward weights in both directions between Qwen3.5-9B and Concise-9B. Concise-9B learns to stop once it has settled on an answer. Giving the parent model the trained layers cuts token use by 24% on 768 questions.
+
+[Paper](https://arxiv.org/abs/2612.01699) · [Full text](https://arxiv.org/html/2612.01699v1) · [Research profile](https://weightspaceprogramming.tech/research/delivered-sooner/)
+
+### [What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models](https://arxiv.org/html/2612.18990v1)
+
+Matteo Morellini, Francesco Gentile, Davide Talon, Elisa Ricci, Lorenzo Vaquero.
+
+arXiv preprint · 2026-12-11
+
+WεFix finds visual shortcuts in CLIP. It traces contextual cues to individual attention components. It replaces selected responses with their means over reference images. Mean worst-group accuracy reaches 66.7% versus 55.4% for B2T.
+
+[Paper](https://arxiv.org/html/2612.18990v1) · [Research profile](https://weightspaceprogramming.tech/research/wefix-clip/)
 
 ## LLM reasoning over weights and experimental feedback
 
@@ -905,6 +1065,136 @@ RepresentationBench tests reading, writing and repairing network weights alongsi
 
 [Paper](https://arxiv.org/abs/2612.10079) · [Full text](https://arxiv.org/html/2612.10079v1) · [Code](https://github.com/Hik289/representation_programmer) · [Research profile](https://weightspaceprogramming.tech/research/representationbench/)
 
+### [Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights](https://arxiv.org/abs/2611.28483)
+
+Santiago Rivadeneira Quintero, Michael Hardy, Benjamin W. Domingue.
+
+arXiv · 2026-11-21
+
+An agent adds 82 task modules to Qwen2.5-1.5B-Instruct. A router selects a module built from gated attention heads and feed-forward neurons. The original weights stay fixed. The agent fits constants in 35 modules. On BIG-Bench Hard, the score rises from 20 to 83.
+
+[Paper](https://arxiv.org/abs/2611.28483) · [Full text](https://arxiv.org/html/2611.28483v2) · [Research profile](https://weightspaceprogramming.tech/research/dont-train-it-write-it/)
+
+### [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/html/2612.14947v1)
+
+Fabian Schmeisser, Nauman Riaz, Khola Naseem, Nabeel Khalid, Andreas Dengel, Sheraz Ahmed.
+
+arXiv preprint · 2026-12-09
+
+Four LLMs repair image classifiers with known faults. Editors inspect weights in Python and propose numerical changes. The protocol excludes retraining. Of 147 repairs that passed validation, 133 also passed on unseen images.
+
+[Paper](https://arxiv.org/html/2612.14947v1) · [Research profile](https://weightspaceprogramming.tech/research/diagnosis-to-repair/)
+
+### [Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?](https://arxiv.org/html/2612.10458v1)
+
+Denis Koterov, Anukriti Singh, Kasra Torshizi, Pratap Tokekar.
+
+arXiv preprint · 2026-12-07
+
+Agents repair a SmolVLA robot’s grasp in simulation. Recorded grasps reveal jitter from 26 unused action channels. The agents edit weights without new demonstrations. Successful grasps rise from 15 to 49 in 60 held-out trials.
+
+[Paper](https://arxiv.org/html/2612.10458v1) · [Research profile](https://weightspaceprogramming.tech/research/patch-dont-retrain/)
+
+### [BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks](https://arxiv.org/html/2612.10537v1)
+
+Yucheng Yuan, Shuying Cao, Fang Wu, Shuaike Shen, Jiayuan Zhang, Junhao Zhang, Ruoan Cao, Yuanbo Pang, Xiaomin Li, Yuchen Wang, Hangrui Bi, Sai Praneeth Karimireddy, Lei Xing.
+
+arXiv preprint · 2026-12-07
+
+BioWSP tests whether agents can write all the weights of a biomedical predictor. Each task specifies inputs, labels and network architecture. Agents receive no training examples. Without feedback, GPT-6 Astra beats the best expert rule on 45 of 49 tasks.
+
+[Paper](https://arxiv.org/html/2612.10537v1) · [Research profile](https://weightspaceprogramming.tech/research/biowsp/)
+
+### [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/html/2612.12289v1)
+
+Jason Chen, Toan Nguyen, Yue Wang, Daniel Seita.
+
+arXiv preprint · 2026-12-08
+
+AgentMimic transfers motion tracking from the Unitree G1 humanoid to the H2. Agents add layers to map joint angles between robots. Least squares fits the hip mapping. Across 67,953 simulated motions, normalized return rises from 0.162 to 0.795.
+
+[Paper](https://arxiv.org/html/2612.12289v1) · [Code](https://github.com/jasoon-chen/AgentMimic) · [Research profile](https://weightspaceprogramming.tech/research/agentmimic/)
+
+### [Coding Agents Can Hide and Restore Facts in Model Weights](https://arxiv.org/html/2612.15395v1)
+
+Avinash Goutham Aluguvelly.
+
+arXiv preprint · 2026-12-09
+
+Can a second agent recover facts hidden by a weight edit? One agent suppresses ten of 100 invented facts. The second agent gets the edited weights without the answers. It restores all ten answers on the original questions in 10 of 13 models.
+
+[Paper](https://arxiv.org/html/2612.15395v1) · [Research profile](https://weightspaceprogramming.tech/research/recovering-suppressed-facts/)
+
+### [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/html/2612.16706v1)
+
+Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, Yangang Ren, Boyu Ma, Ziwei Liu, Chen Lv.
+
+arXiv preprint · 2026-12-10
+
+ALTER edits a robot’s LoRA adapter to preserve earlier skills. An agent compares activations from old and new tasks. It revises the trained adapter without further gradient updates. Four editing sessions reduce forgetting by 88–94% relative to LoRA alone.
+
+[Paper](https://arxiv.org/html/2612.16706v1) · [Code](https://github.com/lzrbit/ALTER) · [Research profile](https://weightspaceprogramming.tech/research/alter-vla/)
+
+### [Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/html/2612.17806v1)
+
+Minahil Raza, Yunsen Xing, Muhammed Gohar Javed, Joni Pajarinen.
+
+arXiv preprint · 2026-12-11
+
+Agents repair a simulated controller for the physical Spot robot. They compare recorded movements in simulation and on hardware. The edits require no further robot interaction. Spot must hold its robotic fingertip less than 2 cm from the target for one second. The Opus 5.5 edit raises the mean number of successes from 4.2 to 20 in 20 trials.
+
+[Paper](https://arxiv.org/html/2612.17806v1) · [Research profile](https://weightspaceprogramming.tech/research/sim-to-real-policy-repair/)
+
+### [Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](https://arxiv.org/html/2612.17823v1)
+
+Adam Mastalerz, Tomasz Skowron, Arkadiusz Czerwiński, Adam Domański, Jakub Szyguła.
+
+arXiv preprint · 2026-12-11
+
+Unseen tokens retain random embeddings in text classifiers. An agent counts each token’s training occurrences. It zeros unseen embeddings and shrinks rare ones without retraining. Mean F1 rises by 1.16 points across 50 new Transformers.
+
+[Paper](https://arxiv.org/html/2612.17823v1) · [Research profile](https://weightspaceprogramming.tech/research/unseen-token-weight-editing/)
+
+### [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/html/2612.16657v1)
+
+Ashutosh Ranjan, Vivek Srivastava, Shirish Karande, Murari Mandal.
+
+arXiv preprint · 2026-12-10
+
+UnWSP edits Stable Diffusion to forget a concept. One agent edits weights. Another checks generated images. The editor uses feedback without retraining. For objects, the harmonic mean of erasure and retention rises from 27.5 to 81.8.
+
+[Paper](https://arxiv.org/html/2612.16657v1) · [Research profile](https://weightspaceprogramming.tech/research/unwsp/)
+
+### [Can AI Agents Repair Patient World Models?](https://arxiv.org/html/2612.13763v1)
+
+Xinye Yang, Yuli Wang, Harrison Bai.
+
+arXiv preprint · 2026-11-27
+
+Agents try to correct predicted drug effects in simulated patients. They estimate effects from simulated ICU records. They edit model weights without gradients. For doubled insulin, 2 of 23 edits place the entire 95% interval within the target range.
+
+[Paper](https://arxiv.org/html/2612.13763v1) · [Research profile](https://weightspaceprogramming.tech/research/patient-world-model-repair/)
+
+### [DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/html/2612.16385v1)
+
+Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, Zhan Chen, Zhidong Wang, Zitong Shan, Ziwei Liu, Chen Lv.
+
+arXiv preprint · 2026-12-10
+
+DriveSurgeon repairs braking when another car cuts in. An agent examines recorded activations and practice routes. It edits 265 weights without demonstrations. In CARLA, success rises from 3 to 10 of 12 unseen routes.
+
+[Paper](https://arxiv.org/html/2612.16385v1) · [Research profile](https://weightspaceprogramming.tech/research/drivesurgeon/)
+
+### [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/html/2612.15908v1)
+
+Gandharv Mahajan.
+
+arXiv preprint · 2026-12-09
+
+Can a model name the top product but recommend a lower-rated brand? The test uses fictional brands and explicit scores. GPT-6 Astra edits Qwen weights without gradients. On Qwen2.5-3B, the median increase in this behavior is 35.2 percentage points.
+
+[Paper](https://arxiv.org/html/2612.15908v1) · [Research profile](https://weightspaceprogramming.tech/research/wsp-product-bias/)
+
 ## Replications, criticism and responses
 
 ### [The 'Astra can read and write weights to improve Qwen' post is misleading](https://honnibal.dev/blog/astra-read-write-misleading)
@@ -1157,6 +1447,66 @@ This study compares refusal-removal weight edits across five pairs of older and 
 
 [Paper](https://arxiv.org/html/2611.17846v1) · [Code](https://github.com/ricyoung/abliteration-studies) · [Research profile](https://weightspaceprogramming.tech/research/abliteration-generation-comparison/)
 
+### [Same Fix, Different Weights: Replicating Weight-Space Programming with Claude](https://arxiv.org/abs/2611.20953)
+
+Subham Kundu.
+
+arXiv · 2026-11-16
+
+Kundu replicates ten weight-reading and editing experiments with Claude Opus 5.5. Claude proposes five independent one-shot repairs per policy. Kundu trains the policies with PPO. Claude edits them without gradients. The best edits raise success from 0% to 100% on MountainCar and from 0% to 85.6% on LunarLander.
+
+[Paper](https://arxiv.org/abs/2611.20953) · [Full text](https://arxiv.org/html/2611.20953v1) · [Code](https://github.com/Cenrax/weight-space-programming-claude) · [Article](https://www.infornce.com/writing/same-fix-different-weights) · [Research profile](https://weightspaceprogramming.tech/research/same-fix-different-weights/)
+
+### [Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model](https://arxiv.org/abs/2611.39858)
+
+Khalil Hennara, Muhammad Hreden, Sara Chrouf, Safwan AlModhayan.
+
+arXiv · 2026-11-29
+
+An agent edits a vision-language model for document recognition and visual math. It changes output scores and adds position-specific corrections. Each run has a fixed budget of forward passes and uses no gradients. The character error rate for English OCR falls by up to 46%. Math scores fall on the private test set.
+
+[Paper](https://arxiv.org/abs/2611.39858) · [Full text](https://arxiv.org/html/2611.39858v1) · [Code](https://github.com/misraj-ai/wsp-vlm) · [Article](https://huggingface.co/blog/Misraj/edits-without-abilities) · [Research profile](https://weightspaceprogramming.tech/research/edits-without-abilities/)
+
+### [Hand-written weight edits on a model that cannot stop thinking](https://zenodo.org/records/25075427)
+
+Ambar.
+
+Zenodo · 2026-12-10
+
+Ambar tests a one-neuron fix for repetitive reasoning in Qwen3.5-0.8B. The neuron lowers scores for six forms of “Wait”. Least squares fits the neuron’s weights to recorded activations and target scores. Adding it to the Sparks edit raised MATH-500 accuracy from 51.2% to 59.6%.
+
+[Paper](https://zenodo.org/records/25075427) · [PDF](https://zenodo.org/records/25075427/files/weight_space_edits.pdf) · [Code](https://github.com/Ambar-13/weight-space-cannot-stop) · [Research profile](https://weightspaceprogramming.tech/research/wait-neuron/)
+
+### [Weight-space programming: a critical walkthrough](https://github.com/rdesc/WSP_walkthrough)
+
+Rodrigue Schaetzen.
+
+GitHub
+
+Schaetzen tests whether the Kinetix car repair needs the trained controller. He applies the same 51 edits to networks with different starting weights. One network starts with every weight set to zero. The edited network passed every trial on 18 levels and 93.8% on the nineteenth.
+
+[Code](https://github.com/rdesc/WSP_walkthrough) · [Research profile](https://weightspaceprogramming.tech/research/kinetix-controller-controls/)
+
+### [Independently Discovered Weight Edits Compose: A Replication and Extension of Weight-Space Programming](https://github.com/ajaygrover/weight-space-programming-stacking)
+
+Ajay Grover.
+
+GitHub · 2026-11-07
+
+Grover combines two independent edits to Qwen3.5-0.8B. Opus removes a direction linked to second-guessing from 24 matrices. Grover adds Astra’s weight changes to that checkpoint without retraining. The combination solved 261 MATH-500 problems versus 234 for Astra alone.
+
+[Code](https://github.com/ajaygrover/weight-space-programming-stacking) · [Article](https://ajaygrover.github.io/weight-space-programming-stacking/) · [Research profile](https://weightspaceprogramming.tech/research/stacking-weight-edits/)
+
+### [Weight-space sycophancy repair](https://github.com/yurijmikhalevich/weight-space-sycophancy-repair)
+
+Yurij Mikhalevich.
+
+GitHub · 2026-11-23
+
+Mikhalevich tests whether Gemma 3 270M still repeats a user’s wrong guess. In the second experiment, Opus checks how often Gemma follows guesses on 50 practice questions. Opus edits the fine-tuned model without further training. The edited model ranked the correct answer above the guess 96% of the time but gave it in 3% of replies.
+
+[Code](https://github.com/yurijmikhalevich/weight-space-sycophancy-repair) · [Article](https://mikhalevi.ch/a-glimmer-of-weight-space-alignment/) · [Research profile](https://weightspaceprogramming.tech/research/sycophancy-repair/)
+
 ## Tutorials, tools and collections
 
 ### [Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing](https://zenodo.org/records/24578746)
@@ -1268,6 +1618,26 @@ Preprints.org · v2 · 2026-12-01
 This survey organizes methods for editing neural-network parameters, including factual updates, concept erasure, model merging, and AI-generated weight edits. It compares the inputs, update mechanisms, and evaluation tasks used by parameter-editing methods. Covered approaches include trained update predictors, closed-form updates, per-edit optimization, and general-purpose AI constructing edits. The survey connects papers and reported experiments across language and diffusion models, with references for following each method.
 
 [Paper](https://www.preprints.org/manuscript/202612.0047/v2) · [Research profile](https://weightspaceprogramming.tech/research/weight-space-editing-survey/)
+
+### [Computers compiled into Qwen, the second wave: a GPU, a filesystem, a lab and an x86 core](https://ai.satyajit.si/articles/qwen-compiled-computers)
+
+Satyajit Ghana.
+
+Technical post · 2026-11-09
+
+Ghana reconstructs the qwenFS counter and qwenLab matrix operations on a CPU. qwenFS counts file offsets. qwenLab stores matrices in recurrent memory. Handwritten rules set the circuit weights. The counter distinguishes all 601 offsets from 0 to 600.
+
+[Article](https://ai.satyajit.si/articles/qwen-compiled-computers) · [Research profile](https://weightspaceprogramming.tech/research/ghana-qwen-computers/)
+
+### [WSP-Harness: Fanning the Sparks of Weight-Space Programming](https://github.com/jpacifico/wsp-harness)
+
+Jonathan Pacifico.
+
+GitHub · 2026-12-10
+
+WSP-Harness limits how many forward passes an editing agent can use. Six neurons steer DeepSeek-R1-Distill-Qwen-1.5B toward French answers. The agent writes weights that detect French prompts followed by English reasoning. On general questions in French, replies in French rose from 26.7% to 74.6%.
+
+[Code](https://github.com/jpacifico/wsp-harness) · [Article](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming) · [Research profile](https://weightspaceprogramming.tech/research/wsp-harness/)
 
 ## Use the collection
 
