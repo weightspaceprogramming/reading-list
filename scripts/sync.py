@@ -18,6 +18,7 @@ GROUPS = [
         "cpu-inside-llm", "leafwsp", "qwenlab",
         "certified-mechanistic-edits",
         "srwm", "metalearning-continual-learning", "nesformer",
+        "twig",
     ]),
     ("Trained compilers and weight generators", [
         "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
@@ -29,12 +30,14 @@ GROUPS = [
         "igpg", "parametric-skills", "clik", "vsft",
         "theta", "weightclip", "geosane", "sane", "jepawg",
         "superdynamics", "t2l-icag", "compliance2lora", "arc-1d-weight-generation", "zhyper", "microfitting", "matched-weight-pairs", "autohebb", "dofa",
+        "purebyte", "paw-multimodal-probe", "doc-to-lora", "skill-to-lora",
     ]),
     ("Numerical weight editing and task adaptation", [
         "rv-wsp", "deletion-tuning", "mathematics-weight-space-programming",
         "sgne-cc-deepseek-205-columns", "weight-space-tripwires",
         "nino", "fwsp", "awe-bench", "training-free-on-policy-distillation", "physics-guided-weather-weight-editing", "scientific-surrogate-weight-editing", "sparbliteration", "crane", "lora-backdoor-subspace-repair", "dynedit", "sto-sparse-target-optimization",
         "atlasedit", "neuralos-weight-replay", "delivered-sooner", "wefix-clip",
+        "aspire", "model-space-programming", "magenta-wsp",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -49,6 +52,7 @@ GROUPS = [
         "mult-min-net",
         "representationbench",
         "dont-train-it-write-it", "diagnosis-to-repair", "patch-dont-retrain", "biowsp", "agentmimic", "recovering-suppressed-facts", "alter-vla", "sim-to-real-policy-repair", "unseen-token-weight-editing", "unwsp", "patient-world-model-repair", "drivesurgeon", "wsp-product-bias",
+        "wsro", "wsp-standard-library", "wisp",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
@@ -60,6 +64,7 @@ GROUPS = [
         "sgne-cc-qwen-audit", "weight-space-notes",
         "abliteration-generation-comparison",
         "same-fix-different-weights", "edits-without-abilities", "wait-neuron", "kinetix-controller-controls", "stacking-weight-edits", "sycophancy-repair",
+        "paw-local-eval", "paw-product-attributes", "open-weight-tools", "post-cutoff-tables", "grpo-weight-editing",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
@@ -75,6 +80,22 @@ GROUPS = [
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    'wsro': ('construction', 'training', 'execution'),
+    'purebyte': ('construction', 'training', 'execution'),
+    'paw-local-eval': ('construction', 'training', 'execution'),
+    'paw-product-attributes': ('construction', 'training', 'execution'),
+    'wsp-standard-library': ('construction', 'training', 'execution'),
+    'open-weight-tools': ('construction', 'training', 'execution'),
+    'post-cutoff-tables': ('construction', 'training', 'execution'),
+    'wisp': ('construction', 'training', 'execution'),
+    'grpo-weight-editing': ('construction', 'training', 'execution'),
+    'aspire': ('construction', 'training', 'execution'),
+    'model-space-programming': ('construction', 'training', 'execution'),
+    'paw-multimodal-probe': ('construction', 'training', 'execution'),
+    'magenta-wsp': ('construction', 'training', 'execution'),
+    'twig': ('construction', 'training', 'execution'),
+    'doc-to-lora': ('construction', 'training', 'execution'),
+    'skill-to-lora': ('construction', 'training', 'execution'),
     'superdynamics': ('construction', 'training', 'execution'),
     'srwm': ('construction', 'training', 'execution'),
     'metalearning-continual-learning': ('construction', 'training', 'execution'),

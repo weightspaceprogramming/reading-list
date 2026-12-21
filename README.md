@@ -4,7 +4,7 @@ An annotated collection of research on representing and constructing programs in
 
 [Read the guide](https://weightspaceprogramming.tech/) · [Search the collection](https://weightspaceprogramming.tech/research/) · [BibTeX](citations.bib) · [JSON](library.json) · [Dated releases](https://github.com/weightspaceprogramming/reading-list/releases)
 
-160 resources. Updated 2026-12-14.
+176 resources. Updated 2026-12-21.
 
 ## Start here
 
@@ -169,6 +169,16 @@ nesformer implements the NES 6502 processor in a Qwen3.5 network. Registers, RAM
 
 [Code](https://github.com/dbreunig/nesformer) · [Research profile](https://weightspaceprogramming.tech/research/nesformer/)
 
+### [Twig: A Weight-Space Programming Language](https://github.com/k-oconnor/WSPL/tree/main/paper)
+
+Kevin O’Connor, Mohammad Askari, Daniel Song, Guang Cheng.
+
+Working paper · 2026-12-21
+
+Twig programs build neural networks or edit existing weights. One loop sets 128 different neuron thresholds as Twig builds the network. GPT-6 Astra revised a 9×9 Go program using results against two practice opponents. The resulting transformer won 4,081 of 6,000 games against three new opponents.
+
+[Paper](https://github.com/k-oconnor/WSPL/tree/main/paper) · [Code](https://github.com/k-oconnor/WSPL) · [Data and experiment artifacts](https://github.com/k-oconnor/WSPL/releases/tag/evidence-2026-12-21) · [Research profile](https://weightspaceprogramming.tech/research/twig/)
+
 ## Trained compilers and weight generators
 
 ### [HyperNetworks](https://arxiv.org/abs/1609.09106)
@@ -299,7 +309,7 @@ arXiv · 2026-11-20
 
 A compiler watches a video once and generates LoRA weights and optional prefix tokens for a frozen vision-language model. Video-as-Weights adapts PAW’s compiler–interpreter design to video. The compiler reads the video before seeing any questions.
 
-[Paper](https://arxiv.org/abs/2611.28221) · [Full text](https://arxiv.org/html/2611.28221v1) · [PAW citation](https://arxiv.org/html/2611.28221v1#S3.SS1.SSS0.Px1) · [Research profile](https://weightspaceprogramming.tech/research/video-as-weights/)
+[Paper](https://arxiv.org/abs/2611.28221) · [Full text](https://arxiv.org/html/2611.28221v2) · [PAW citation](https://arxiv.org/html/2611.28221v2#S3.SS1.SSS0.Px1.p1) · [Research profile](https://weightspaceprogramming.tech/research/video-as-weights/)
 
 ### [Latent Merger: Latent-Space Composition of Hypernetwork-Generated LoRAs](https://arxiv.org/abs/2611.33048)
 
@@ -441,7 +451,7 @@ vSFT turns natural-language feedback on failed agent trials into replacement LoR
 
 [Paper](https://arxiv.org/abs/2611.34440) · [Full text](https://arxiv.org/html/2611.34440v1) · [Research profile](https://weightspaceprogramming.tech/research/vsft/)
 
-### [Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/)
+### [Theta: A Foundation Model of Neural Networks](https://arxiv.org/abs/2612.25075)
 
 Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth.
 
@@ -449,7 +459,7 @@ Weight Space Labs technical blog · 2026-12-08
 
 Weight autoencoder trained on 50,000 networks, with 200M, 1B and 3B parameter releases. Encode existing weights into latent tokens, then decode a reconstructed network. Reconstruction and variational losses train the autoencoder. Refinement matches original weights; task optimization updates latents through the frozen decoder. Load the decoded weights into the target architecture for ordinary inference.
 
-[Article](https://weightspacelabs.ai/theta/) · [Code](https://github.com/weightspacelabs/theta) · [Model](https://huggingface.co/weightspacelabs/theta-200M) · [Research profile](https://weightspaceprogramming.tech/research/theta/)
+[Article](https://weightspacelabs.ai/theta/) · [Paper](https://arxiv.org/abs/2612.25075) · [Code](https://github.com/weightspacelabs/theta) · [Model](https://huggingface.co/weightspacelabs/theta-200M) · [Research profile](https://weightspaceprogramming.tech/research/theta/)
 
 ### [WeightCLIP: Aligning Datasets and Models for Weight Space Learning](https://arxiv.org/abs/2607.03551)
 
@@ -580,6 +590,46 @@ arXiv · 2024-03-22
 DOFA adapts a vision transformer to different satellite sensors. A hypernetwork maps each spectral band’s wavelength to input projection weights. Pretraining combines masked image reconstruction and distillation. The same backbone processes images with different numbers of bands.
 
 [Paper](https://arxiv.org/abs/2403.15356) · [Full text](https://arxiv.org/html/2403.15356v3) · [Code](https://github.com/zhu-xlab/DOFA) · [Research profile](https://weightspaceprogramming.tech/research/dofa/)
+
+### [PureByte: SLMs Are the Future](https://zenodo.org/records/23020056)
+
+Pablo Sirvent Jiménez.
+
+Zenodo · 2026-09-28
+
+PureByte trains a small byte-level model for each task. In Vibe Training, a coding agent turns a task description into labeled examples and tests. Each model trains from scratch and fits in a single file of 1 to 29 MiB. One model flags personal data for redaction on a CPU.
+
+[Paper](https://zenodo.org/records/23020056) · [Full text](https://zenodo.org/records/23020056/files/PureByte-SLMs-Are-the-Future.pdf) · [Code](https://github.com/purebyte-ai/purebyte) · [Training code](https://github.com/purebyte-ai/purebyte-train) · [Research profile](https://weightspaceprogramming.tech/research/purebyte/)
+
+### [Probing ProgramAsWeights: text programs vs. the image path](https://github.com/magicalcatboss/paw-multimodal-probe)
+
+Yingxuan Wang.
+
+GitHub · 2026-12-14
+
+Wang compares five compiled functions with direct prompting on Qwen3-0.6B. The tasks include repairing JSON and converting durations to minutes. PAW generates a LoRA adapter for each English function description. On 47 inputs, the compiled functions gave 38 correct answers and direct prompting gave 14.
+
+[Code](https://github.com/magicalcatboss/paw-multimodal-probe) · [Data and experiment artifacts](https://github.com/magicalcatboss/paw-multimodal-probe/blob/main/results/hard_results.json) · [Research profile](https://weightspaceprogramming.tech/research/paw-multimodal-probe/)
+
+### [Doc-to-LoRA: Learning to Instantly Internalize Contexts](https://proceedings.mlr.press/v306/charakorn26a.html)
+
+Rujikorn Charakorn, Edoardo Cetin, Shinnosuke Uesaka, Robert Tjarko Lange.
+
+ICML 2026 · 2026-02-13
+
+Doc-to-LoRA turns a document into a reusable adapter. A hypernetwork reads the frozen model’s activations and generates LoRA weights. Training teaches the hypernetwork to match the predictions the model makes with the document in context. The model answers new questions without rereading the document.
+
+[Paper](https://proceedings.mlr.press/v306/charakorn26a.html) · [Code](https://github.com/SakanaAI/doc-to-lora) · [Research profile](https://weightspaceprogramming.tech/research/doc-to-lora/)
+
+### [Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents](https://arxiv.org/abs/2606.16769)
+
+Tianyi Zhang, Zhonghao Qi.
+
+arXiv · 2026-06-15
+
+Skill-to-LoRA trains one adapter per agent skill. A teacher follows SKILL.md to generate examples. Training updates LoRA weights on the teacher’s responses, keeping the base model frozen. The agent loads the adapter by skill ID and leaves the instructions out of the prompt.
+
+[Paper](https://arxiv.org/abs/2606.16769) · [Research profile](https://weightspaceprogramming.tech/research/skill-to-lora/)
 
 ## Numerical weight editing and task adaptation
 
@@ -713,7 +763,7 @@ CRANE transfers reasoning behavior from a Thinking checkpoint into its paired In
 
 [Paper](https://arxiv.org/html/2605.14084v3) · [Code](https://github.com/rpi-nsl/CRANE) · [Research profile](https://weightspaceprogramming.tech/research/crane/)
 
-### [Suppression Is Not Erasure: Mechanistic Analysis and Reactivation Boundaries of Subspace Projection for LoRA Backdoor Defense](https://arxiv.org/html/2611.12807v2)
+### [Suppression Is Not Erasure: Mechanistic Analysis and Reactivation Boundaries of Subspace Projection for LoRA Backdoor Defense](https://arxiv.org/html/2611.12807v3)
 
 Junsheng Fu, Shuangshuang Gao.
 
@@ -721,7 +771,7 @@ arXiv preprint · 2026-11-09
 
 This study edits LoRA factors to suppress backdoors and measures their return during subsequent fine-tuning. Dual-subspace projection removes trigger-related input and output directions. Benign subspace anchoring fills adapter channels from a trained benign reference. The repair uses matrix decompositions and projections. A separate five-example fine-tuning experiment measures reactivation. The repaired adapter runs with its base model. Experiments compare immediate attack success, later reactivation, and retained task behavior.
 
-[Paper](https://arxiv.org/html/2611.12807v2) · [Research profile](https://weightspaceprogramming.tech/research/lora-backdoor-subspace-repair/)
+[Paper](https://arxiv.org/html/2611.12807v3) · [Research profile](https://weightspaceprogramming.tech/research/lora-backdoor-subspace-repair/)
 
 ### [DynEdit: Dynamic Entropy-Guided Sequential Editing for Large Language Models](https://arxiv.org/html/2610.34768v2)
 
@@ -782,6 +832,36 @@ arXiv preprint · 2026-12-11
 WεFix finds visual shortcuts in CLIP. It traces contextual cues to individual attention components. It replaces selected responses with their means over reference images. Mean worst-group accuracy reaches 66.7% versus 55.4% for B2T.
 
 [Paper](https://arxiv.org/html/2612.18990v1) · [Research profile](https://weightspaceprogramming.tech/research/wefix-clip/)
+
+### [ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption](https://arxiv.org/abs/2612.29914)
+
+Ziyang Huang, Xuan Yang, Yubin Guo, Kaiming Xu, Jiachen Zeng, Yifei Tong, Dinglong Fang, Wei Yin, Xun Cao, Xiao-Xiao Long.
+
+arXiv · 2026-12-18
+
+ASPIRE patches a robot policy when a wrist camera fails. It frees channels by transferring their contributions to other neurons. The patch uses reconstructed visual features without retraining. In simulated outages, task success rose from 16% to 89.5%.
+
+[Paper](https://arxiv.org/abs/2612.29914) · [Full text](https://arxiv.org/html/2612.29914v1) · [Project](https://nju3dv-humanoidgroup.github.io/ASPIRE/) · [Research profile](https://weightspaceprogramming.tech/research/aspire/)
+
+### [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369)
+
+Dengzhe Hou, Kazunori D Yamada.
+
+arXiv · 2026-12-13
+
+MSP lets agents change a model’s architecture and weights. A molecule and its mirror image have identical pairwise distances. An agent adds a branch that computes signed volumes without training. The new branch distinguishes mirror images while Uni-Mol predicts solubility.
+
+[Paper](https://arxiv.org/abs/2612.20369) · [Full text](https://arxiv.org/html/2612.20369v1) · [Code](https://github.com/dengzhe-hou/Model-Space-Programming) · [Research profile](https://weightspaceprogramming.tech/research/model-space-programming/)
+
+### [Piano to flute, one weight edit](https://manaskarra.com/blog/magenta-wsp)
+
+Manas Karra.
+
+Technical post · 2026-11-08
+
+Karra edits Magenta RealTime 2 so a piano prompt produces flute music. A rank-one update changes one matrix in the style adapter. Karra fits the edit using 432 text encodings and nine synthetic audio clips. Compare the original and edited recordings made with the same prompt and random seed.
+
+[Article](https://manaskarra.com/blog/magenta-wsp) · [Demo](https://manaskarra.com/projects/magenta-wsp) · [Code](https://github.com/manaskarra/magenta-wsp) · [Research profile](https://weightspaceprogramming.tech/research/magenta-wsp/)
 
 ## LLM reasoning over weights and experimental feedback
 
@@ -965,15 +1045,15 @@ A language model edited a cell classifier’s weights to recognize three cell ty
 
 [Paper](https://arxiv.org/abs/2612.02470) · [Full text](https://arxiv.org/html/2612.02470v1) · [Code](https://github.com/daanishaqureshi/weight-space-biology) · [Research profile](https://weightspaceprogramming.tech/research/cell-type-weight-editing/)
 
-### [StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220)
+### [StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL](https://arxiv.org/abs/2612.04220)
 
 Qihong Lin, Xinyu Xie, Huabing Yan.
 
-arXiv · 2026-12-03
+arXiv · 2026-12-02
 
 StratEdit uses reasoning traces from easy and hard problems to identify weights that control how long a model reasons. Editing 0.24% of Qwen3.5-35B-A3B’s weights cut the mean reasoning length on MATH-512 from 7,745 tokens to 3,337. Accuracy rose from 83.3% to 93.3%.
 
-[Paper](https://arxiv.org/abs/2612.04220) · [Full text](https://arxiv.org/html/2612.04220v1) · [Research profile](https://weightspaceprogramming.tech/research/stratedit/)
+[Paper](https://arxiv.org/abs/2612.04220) · [Full text](https://arxiv.org/pdf/2612.04220v2) · [Research profile](https://weightspaceprogramming.tech/research/stratedit/)
 
 ### [Weight-Space Programming of LoRA Adapters](https://zenodo.org/records/24816051)
 
@@ -1103,7 +1183,7 @@ arXiv preprint · 2026-12-07
 
 BioWSP tests whether agents can write all the weights of a biomedical predictor. Each task specifies inputs, labels and network architecture. Agents receive no training examples. Without feedback, GPT-6 Astra beats the best expert rule on 45 of 49 tasks.
 
-[Paper](https://arxiv.org/html/2612.10537v1) · [Research profile](https://weightspaceprogramming.tech/research/biowsp/)
+[Paper](https://arxiv.org/html/2612.10537v1) · [Code](https://github.com/tomtommyyuan/bioWSP) · [Project](https://tomtommyyuan.github.io/bioWSP/) · [Research profile](https://weightspaceprogramming.tech/research/biowsp/)
 
 ### [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/html/2612.12289v1)
 
@@ -1194,6 +1274,36 @@ arXiv preprint · 2026-12-09
 Can a model name the top product but recommend a lower-rated brand? The test uses fictional brands and explicit scores. GPT-6 Astra edits Qwen weights without gradients. On Qwen2.5-3B, the median increase in this behavior is 35.2 percentage points.
 
 [Paper](https://arxiv.org/html/2612.15908v1) · [Research profile](https://weightspaceprogramming.tech/research/wsp-product-bias/)
+
+### [Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights](https://arxiv.org/abs/2612.26840)
+
+Yue Lin, Baoxiang Wang, Wenhao Li, Shaokui Wei, Shuhui Zhu, Ang Li, Hongyuan Zha.
+
+arXiv · 2026-12-16
+
+In WSRO, players commit to a strategy by publishing a network’s weights. An LLM reads the opposing networks and their selection probabilities, then writes or edits the weights of a ReLU network. Each new strategy plays against every strategy in the opposing pool. A solver correctly identified which of the 22 networks reciprocated cooperation and which always defected.
+
+[Paper](https://arxiv.org/abs/2612.26840) · [Full text](https://arxiv.org/html/2612.26840v1) · [Research profile](https://weightspaceprogramming.tech/research/wsro/)
+
+### [Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773)
+
+Chandrahas Aroori, Kirah Sapong.
+
+arXiv · 2026-12-14
+
+Nine tools help agents inspect and edit model weights. The agent compares successful and failed runs to locate a layer. It computes a rank-one update without gradients. On loop repair variant 3, the toolkit raised Sonnet’s score from 0.1096 to 0.5422.
+
+[Paper](https://arxiv.org/abs/2612.22773) · [Full text](https://arxiv.org/html/2612.22773v1) · [Code](https://github.com/Exorust/wsp-toolkit) · [Research profile](https://weightspaceprogramming.tech/research/wsp-standard-library/)
+
+### [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](https://arxiv.org/abs/2612.29333)
+
+Ziqian Wang, Haoyang Wu, Fan Yang, Dmitry Berenson.
+
+arXiv · 2026-12-17
+
+WISP writes controllers for a robotic hand. A vision-language model designs the network and sets its weights. It revises the controller between trials using video and sensor traces. After four trials, the hand rotated a tennis ball in all 30 tests.
+
+[Paper](https://arxiv.org/abs/2612.29333) · [Full text](https://arxiv.org/html/2612.29333v1) · [Project](https://um-arm-lab.github.io/wisp/) · [Research profile](https://weightspaceprogramming.tech/research/wisp/)
 
 ## Replications, criticism and responses
 
@@ -1506,6 +1616,56 @@ GitHub · 2026-11-23
 Mikhalevich tests whether Gemma 3 270M still repeats a user’s wrong guess. In the second experiment, Opus checks how often Gemma follows guesses on 50 practice questions. Opus edits the fine-tuned model without further training. The edited model ranked the correct answer above the guess 96% of the time but gave it in 3% of replies.
 
 [Code](https://github.com/yurijmikhalevich/weight-space-sycophancy-repair) · [Article](https://mikhalevi.ch/a-glimmer-of-weight-space-alignment/) · [Research profile](https://weightspaceprogramming.tech/research/sycophancy-repair/)
+
+### [paw-local-eval](https://github.com/manojbade/paw-local-eval)
+
+Manoj Bade.
+
+GitHub · 2026-07-04
+
+Does a landlord promise a repair or stall? The PAW specification requires a concrete time frame for a commitment. Bade compiled the same rule with three PAW compilers. On 100 replies, Compact classified 85 correctly, Standard 94 and Finetuned 97.
+
+[Code](https://github.com/manojbade/paw-local-eval) · [Report](https://github.com/manojbade/paw-local-eval/blob/b7c25f57765762701a8e0d17b9e8fe3a3f4854ed/REPORT.md) · [Research profile](https://weightspaceprogramming.tech/research/paw-local-eval/)
+
+### [From Sequence Tagging to Fine-Tuned and Compiled Language Models: A Review and Evaluation of Product Attribute Value Extraction](https://raw.githubusercontent.com/nanangn57/product-attribute-extraction/24d3095862798a2cc4dec3c1b3cf5fd45384744a/reports/report_product_attribute_extraction.pdf)
+
+Nguyễn Ngọc Anh.
+
+CO5087 report, Ho Chi Minh City University of Technology · 2026-12-15
+
+PAW extracts attributes such as brand and size from product titles. Each product category gets its own compiled program. PAW and few-shot prompting use the same 35 OA-Mine examples. On OA-Mine, Qwen3-0.6B scored 0.666 F1 with PAW and 0.586 with prompting.
+
+[Paper](https://raw.githubusercontent.com/nanangn57/product-attribute-extraction/24d3095862798a2cc4dec3c1b3cf5fd45384744a/reports/report_product_attribute_extraction.pdf) · [Code](https://github.com/nanangn57/product-attribute-extraction) · [Research profile](https://weightspaceprogramming.tech/research/paw-product-attributes/)
+
+### [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)
+
+Martin Krüger, David Exler, Markus Reischl, Mark Schutera.
+
+arXiv · 2026-12-16
+
+Fourteen open-weight models tackle the original Sparks tasks. One task asks which of two models flatters the user. The models inspect weights and attention in Python. With the attention tool, they answered 85 of 126 questions correctly.
+
+[Paper](https://arxiv.org/abs/2612.27474) · [Full text](https://arxiv.org/html/2612.27474v1) · [Research profile](https://weightspaceprogramming.tech/research/open-weight-tools/)
+
+### [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](https://arxiv.org/abs/2612.26234)
+
+Luis Sobrecueva Menéndez.
+
+arXiv · 2026-12-16
+
+Can column names help an LLM write a classifier? Nine datasets contain rows collected after the model’s training cutoff. Claude writes network weights from 32 labeled rows. Showing column names improved ROC AUC on eight of nine tasks.
+
+[Paper](https://arxiv.org/abs/2612.26234) · [Full text](https://arxiv.org/html/2612.26234v1) · [Code](https://github.com/lusob/wsp-automl) · [Research profile](https://weightspaceprogramming.tech/research/post-cutoff-tables/)
+
+### [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872)
+
+Kuiye Ding, Zhen Huang, Han Chen, Ying Zhang, Lu Qin, Hanchen Wang.
+
+arXiv · 2026-12-16
+
+Do weight edits improve answers or their formatting? An agent edits weights across five models and four benchmarks. The comparison uses GRPO to train LoRA adapters. For questions with a parseable baseline answer, accuracy rose significantly in 12 of 20 settings with GRPO and one with direct edits.
+
+[Paper](https://arxiv.org/abs/2612.25872) · [Full text](https://arxiv.org/html/2612.25872v1) · [Code](https://github.com/Day333/wsp-vs-grpo) · [Research profile](https://weightspaceprogramming.tech/research/grpo-weight-editing/)
 
 ## Tutorials, tools and collections
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "entries": [
     {
       "id": "hypernetworks",
@@ -1764,12 +1764,12 @@
         },
         {
           "label": "Full text",
-          "url": "https://arxiv.org/html/2611.28221v1",
+          "url": "https://arxiv.org/html/2611.28221v2",
           "kind": "source"
         },
         {
           "label": "PAW citation",
-          "url": "https://arxiv.org/html/2611.28221v1#S3.SS1.SSS0.Px1",
+          "url": "https://arxiv.org/html/2611.28221v2#S3.SS1.SSS0.Px1.p1",
           "kind": "source"
         }
       ],
@@ -2561,13 +2561,13 @@
     },
     {
       "id": "stratedit",
-      "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+      "title": "StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL",
       "authors": [
         "Qihong Lin",
         "Xinyu Xie",
         "Huabing Yan"
       ],
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "kind": "paper",
       "venue": "arXiv",
       "mechanisms": [
@@ -2592,12 +2592,12 @@
         },
         {
           "label": "Full text",
-          "url": "https://arxiv.org/html/2612.04220v1",
+          "url": "https://arxiv.org/pdf/2612.04220v2",
           "kind": "source"
         }
       ],
       "featured": false,
-      "bibtex": "@misc{stratedit,\n  title = {{StratEdit: Curing Overthinking via 0.3\\% Weight Edits Without RL}},\n  author = {Lin, Qihong and Xie, Xinyu and Yan, Huabing},\n  year = {2026},\n  date = {2026-12-03},\n  eprint = {2612.04220},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.04220}\n}\n"
+      "bibtex": "@misc{stratedit,\n  title = {{StratEdit: Curbing Overthinking Across 8B-550B LLMs via \\textless{}0.3\\% Static Weight Edits Without RL}},\n  author = {Lin, Qihong and Xie, Xinyu and Yan, Huabing},\n  year = {2026},\n  date = {2026-12-02},\n  eprint = {2612.04220},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.04220}\n}\n"
     },
     {
       "id": "writing-lora-adapters",
@@ -4551,6 +4551,11 @@
           "kind": "source"
         },
         {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.25075",
+          "kind": "paper"
+        },
+        {
           "label": "Code",
           "url": "https://github.com/weightspacelabs/theta",
           "kind": "code"
@@ -5246,12 +5251,12 @@
       "links": [
         {
           "label": "Paper",
-          "url": "https://arxiv.org/html/2611.12807v2",
+          "url": "https://arxiv.org/html/2611.12807v3",
           "kind": "paper"
         }
       ],
       "featured": false,
-      "bibtex": "@misc{lora-backdoor-subspace-repair,\n  title = {{Suppression Is Not Erasure: Mechanistic Analysis and Reactivation Boundaries of Subspace Projection for LoRA Backdoor Defense}},\n  author = {Junsheng Fu and Shuangshuang Gao},\n  year = {2026},\n  date = {2026-11-09},\n  url = {https://arxiv.org/html/2611.12807v2},\n  eprint = {2611.12807},\n  archivePrefix = {arXiv}\n}\n"
+      "bibtex": "@misc{lora-backdoor-subspace-repair,\n  title = {{Suppression Is Not Erasure: Mechanistic Analysis and Reactivation Boundaries of Subspace Projection for LoRA Backdoor Defense}},\n  author = {Junsheng Fu and Shuangshuang Gao},\n  year = {2026},\n  date = {2026-11-09},\n  url = {https://arxiv.org/html/2611.12807v3},\n  eprint = {2611.12807},\n  archivePrefix = {arXiv}\n}\n"
     },
     {
       "id": "dynedit",
@@ -6243,6 +6248,16 @@
           "label": "Paper",
           "kind": "paper",
           "url": "https://arxiv.org/html/2612.10537v1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tomtommyyuan/bioWSP",
+          "kind": "code"
+        },
+        {
+          "label": "Project",
+          "url": "https://tomtommyyuan.github.io/bioWSP/",
+          "kind": "source"
         }
       ],
       "featured": false,
@@ -6916,6 +6931,726 @@
       ],
       "featured": false,
       "bibtex": "@misc{sycophancy-repair,\n  title = {{Weight-space sycophancy repair}},\n  author = {Mikhalevich, Yurij},\n  year = {2026},\n  date = {2026-11-23},\n  howpublished = {GitHub},\n  url = {https://github.com/yurijmikhalevich/weight-space-sycophancy-repair},\n  urldate = {2026-12-14}\n}\n"
+    },
+    {
+      "id": "wsro",
+      "title": "Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights",
+      "authors": [
+        "Yue Lin",
+        "Baoxiang Wang",
+        "Wenhao Li",
+        "Shaokui Wei",
+        "Shuhui Zhu",
+        "Ang Li",
+        "Hongyuan Zha"
+      ],
+      "date": "2026-12-16",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "In WSRO, players commit to a strategy by publishing a network’s weights.",
+        "construction": "An LLM reads the opposing networks and their selection probabilities, then writes or edits the weights of a ReLU network.",
+        "training": "Each new strategy plays against every strategy in the opposing pool.",
+        "execution": "A solver correctly identified which of the 22 networks reciprocated cooperation and which always defected."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.26840",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://arxiv.org/html/2612.26840v1",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wsro,\n  title = {{Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights}},\n  author = {Lin, Yue and Wang, Baoxiang and Li, Wenhao and Wei, Shaokui and Zhu, Shuhui and Li, Ang and Zha, Hongyuan},\n  year = {2026},\n  date = {2026-12-16},\n  howpublished = {arXiv},\n  eprint = {2612.26840},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.26840}\n}\n"
+    },
+    {
+      "id": "purebyte",
+      "title": "PureByte: SLMs Are the Future",
+      "authors": [
+        "Pablo Sirvent Jiménez"
+      ],
+      "date": "2026-09-28",
+      "kind": "paper",
+      "venue": "Zenodo",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "PureByte trains a small byte-level model for each task.",
+        "construction": "In Vibe Training, a coding agent turns a task description into labeled examples and tests.",
+        "training": "Each model trains from scratch and fits in a single file of 1 to 29 MiB.",
+        "execution": "One model flags personal data for redaction on a CPU."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/23020056",
+          "kind": "paper"
+        },
+        {
+          "label": "Full text",
+          "url": "https://zenodo.org/records/23020056/files/PureByte-SLMs-Are-the-Future.pdf",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/purebyte-ai/purebyte",
+          "kind": "code"
+        },
+        {
+          "label": "Training code",
+          "url": "https://github.com/purebyte-ai/purebyte-train",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{purebyte,\n  title = {{PureByte: SLMs Are the Future}},\n  author = {Sirvent Jiménez, Pablo},\n  year = {2026},\n  date = {2026-09-28},\n  howpublished = {Zenodo},\n  doi = {10.5281/zenodo.23020056},\n  url = {https://zenodo.org/records/23020056}\n}\n"
+    },
+    {
+      "id": "paw-local-eval",
+      "title": "paw-local-eval",
+      "authors": [
+        "Manoj Bade"
+      ],
+      "date": "2026-07-04",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter",
+        "program"
+      ],
+      "en": {
+        "summary": "Does a landlord promise a repair or stall?",
+        "construction": "The PAW specification requires a concrete time frame for a commitment.",
+        "training": "Bade compiled the same rule with three PAW compilers.",
+        "execution": "On 100 replies, Compact classified 85 correctly, Standard 94 and Finetuned 97."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/manojbade/paw-local-eval",
+          "kind": "code"
+        },
+        {
+          "label": "Report",
+          "url": "https://github.com/manojbade/paw-local-eval/blob/b7c25f57765762701a8e0d17b9e8fe3a3f4854ed/REPORT.md",
+          "kind": "source"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{paw-local-eval,\n  title = {{paw-local-eval}},\n  author = {Bade, Manoj},\n  year = {2026},\n  date = {2026-07-04},\n  howpublished = {GitHub},\n  url = {https://github.com/manojbade/paw-local-eval}\n}\n"
+    },
+    {
+      "id": "paw-product-attributes",
+      "title": "From Sequence Tagging to Fine-Tuned and Compiled Language Models: A Review and Evaluation of Product Attribute Value Extraction",
+      "authors": [
+        "Nguyễn Ngọc Anh"
+      ],
+      "date": "2026-12-15",
+      "kind": "paper",
+      "venue": "CO5087 report, Ho Chi Minh City University of Technology",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter",
+        "program"
+      ],
+      "en": {
+        "summary": "PAW extracts attributes such as brand and size from product titles.",
+        "construction": "Each product category gets its own compiled program.",
+        "training": "PAW and few-shot prompting use the same 35 OA-Mine examples.",
+        "execution": "On OA-Mine, Qwen3-0.6B scored 0.666 F1 with PAW and 0.586 with prompting."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://raw.githubusercontent.com/nanangn57/product-attribute-extraction/24d3095862798a2cc4dec3c1b3cf5fd45384744a/reports/report_product_attribute_extraction.pdf",
+          "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/nanangn57/product-attribute-extraction",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{paw-product-attributes,\n  title = {{From Sequence Tagging to Fine-Tuned and Compiled Language Models: A Review and Evaluation of Product Attribute Value Extraction}},\n  author = {Nguyễn, Ngọc Anh},\n  year = {2026},\n  date = {2026-12-15},\n  howpublished = {CO5087 report, Ho Chi Minh City University of Technology},\n  url = {https://raw.githubusercontent.com/nanangn57/product-attribute-extraction/24d3095862798a2cc4dec3c1b3cf5fd45384744a/reports/report_product_attribute_extraction.pdf}\n}\n"
+    },
+    {
+      "id": "wsp-standard-library",
+      "title": "Weight-Space Programming Needs a Standard Library",
+      "authors": [
+        "Chandrahas Aroori",
+        "Kirah Sapong"
+      ],
+      "date": "2026-12-14",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Nine tools help agents inspect and edit model weights.",
+        "construction": "The agent compares successful and failed runs to locate a layer.",
+        "training": "It computes a rank-one update without gradients.",
+        "execution": "On loop repair variant 3, the toolkit raised Sonnet’s score from 0.1096 to 0.5422."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.22773"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.22773v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Exorust/wsp-toolkit"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wsp-standard-library,\n  title = {{Weight-Space Programming Needs a Standard Library}},\n  author = {Aroori, Chandrahas and Sapong, Kirah},\n  year = {2026},\n  date = {2026-12-14},\n  howpublished = {arXiv},\n  eprint = {2612.22773},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.22773}\n}\n"
+    },
+    {
+      "id": "open-weight-tools",
+      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+      "authors": [
+        "Martin Krüger",
+        "David Exler",
+        "Markus Reischl",
+        "Mark Schutera"
+      ],
+      "date": "2026-12-16",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit",
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Fourteen open-weight models tackle the original Sparks tasks.",
+        "construction": "One task asks which of two models flatters the user.",
+        "training": "The models inspect weights and attention in Python.",
+        "execution": "With the attention tool, they answered 85 of 126 questions correctly."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.27474"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.27474v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{open-weight-tools,\n  title = {{Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs}},\n  author = {Krüger, Martin and Exler, David and Reischl, Markus and Schutera, Mark},\n  year = {2026},\n  date = {2026-12-16},\n  howpublished = {arXiv},\n  eprint = {2612.27474},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.27474}\n}\n"
+    },
+    {
+      "id": "post-cutoff-tables",
+      "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
+      "authors": [
+        "Luis Sobrecueva Menéndez"
+      ],
+      "date": "2026-12-16",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Can column names help an LLM write a classifier?",
+        "construction": "Nine datasets contain rows collected after the model’s training cutoff.",
+        "training": "Claude writes network weights from 32 labeled rows.",
+        "execution": "Showing column names improved ROC AUC on eight of nine tasks."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.26234"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.26234v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/lusob/wsp-automl"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{post-cutoff-tables,\n  title = {{Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data}},\n  author = {Sobrecueva Menéndez, Luis},\n  year = {2026},\n  date = {2026-12-16},\n  howpublished = {arXiv},\n  eprint = {2612.26234},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.26234}\n}\n"
+    },
+    {
+      "id": "wisp",
+      "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+      "authors": [
+        "Ziqian Wang",
+        "Haoyang Wu",
+        "Fan Yang",
+        "Dmitry Berenson"
+      ],
+      "date": "2026-12-17",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "WISP writes controllers for a robotic hand.",
+        "construction": "A vision-language model designs the network and sets its weights.",
+        "training": "It revises the controller between trials using video and sensor traces.",
+        "execution": "After four trials, the hand rotated a tennis ball in all 30 tests."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.29333"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.29333v1"
+        },
+        {
+          "label": "Project",
+          "kind": "source",
+          "url": "https://um-arm-lab.github.io/wisp/"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wisp,\n  title = {{WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming}},\n  author = {Wang, Ziqian and Wu, Haoyang and Yang, Fan and Berenson, Dmitry},\n  year = {2026},\n  date = {2026-12-17},\n  howpublished = {arXiv},\n  eprint = {2612.29333},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.29333}\n}\n"
+    },
+    {
+      "id": "grpo-weight-editing",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "authors": [
+        "Kuiye Ding",
+        "Zhen Huang",
+        "Han Chen",
+        "Ying Zhang",
+        "Lu Qin",
+        "Hanchen Wang"
+      ],
+      "date": "2026-12-16",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Do weight edits improve answers or their formatting?",
+        "construction": "An agent edits weights across five models and four benchmarks.",
+        "training": "The comparison uses GRPO to train LoRA adapters.",
+        "execution": "For questions with a parseable baseline answer, accuracy rose significantly in 12 of 20 settings with GRPO and one with direct edits."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.25872"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.25872v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Day333/wsp-vs-grpo"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{grpo-weight-editing,\n  title = {{Can Weight-Space Programming Replace GRPO for LLM Post-Training?}},\n  author = {Ding, Kuiye and Huang, Zhen and Chen, Han and Zhang, Ying and Qin, Lu and Wang, Hanchen},\n  year = {2026},\n  date = {2026-12-16},\n  howpublished = {arXiv},\n  eprint = {2612.25872},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.25872}\n}\n"
+    },
+    {
+      "id": "aspire",
+      "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+      "authors": [
+        "Ziyang Huang",
+        "Xuan Yang",
+        "Yubin Guo",
+        "Kaiming Xu",
+        "Jiachen Zeng",
+        "Yifei Tong",
+        "Dinglong Fang",
+        "Wei Yin",
+        "Xun Cao",
+        "Xiao-Xiao Long"
+      ],
+      "date": "2026-12-18",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "ASPIRE patches a robot policy when a wrist camera fails.",
+        "construction": "It frees channels by transferring their contributions to other neurons.",
+        "training": "The patch uses reconstructed visual features without retraining.",
+        "execution": "In simulated outages, task success rose from 16% to 89.5%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.29914"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.29914v1"
+        },
+        {
+          "label": "Project",
+          "kind": "source",
+          "url": "https://nju3dv-humanoidgroup.github.io/ASPIRE/"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{aspire,\n  title = {{ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption}},\n  author = {Huang, Ziyang and Yang, Xuan and Guo, Yubin and Xu, Kaiming and Zeng, Jiachen and Tong, Yifei and Fang, Dinglong and Yin, Wei and Cao, Xun and Long, Xiao-Xiao},\n  year = {2026},\n  date = {2026-12-18},\n  howpublished = {arXiv},\n  eprint = {2612.29914},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.29914}\n}\n"
+    },
+    {
+      "id": "model-space-programming",
+      "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+      "authors": [
+        "Dengzhe Hou",
+        "Kazunori D Yamada"
+      ],
+      "date": "2026-12-13",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "MSP lets agents change a model’s architecture and weights.",
+        "construction": "A molecule and its mirror image have identical pairwise distances.",
+        "training": "An agent adds a branch that computes signed volumes without training.",
+        "execution": "The new branch distinguishes mirror images while Uni-Mol predicts solubility."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.20369"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.20369v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/dengzhe-hou/Model-Space-Programming"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{model-space-programming,\n  title = {{MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models}},\n  author = {Hou, Dengzhe and Yamada, Kazunori D},\n  year = {2026},\n  date = {2026-12-13},\n  howpublished = {arXiv},\n  eprint = {2612.20369},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.20369}\n}\n"
+    },
+    {
+      "id": "paw-multimodal-probe",
+      "title": "Probing ProgramAsWeights: text programs vs. the image path",
+      "authors": [
+        "Yingxuan Wang"
+      ],
+      "date": "2026-12-14",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter",
+        "program"
+      ],
+      "en": {
+        "summary": "Wang compares five compiled functions with direct prompting on Qwen3-0.6B.",
+        "construction": "The tasks include repairing JSON and converting durations to minutes.",
+        "training": "PAW generates a LoRA adapter for each English function description.",
+        "execution": "On 47 inputs, the compiled functions gave 38 correct answers and direct prompting gave 14."
+      },
+      "links": [
+        {
+          "url": "https://github.com/magicalcatboss/paw-multimodal-probe",
+          "label": "Code",
+          "kind": "code"
+        },
+        {
+          "url": "https://github.com/magicalcatboss/paw-multimodal-probe/blob/main/results/hard_results.json",
+          "label": "Data and experiment artifacts",
+          "kind": "dataset"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{paw-multimodal-probe,\n  title = {{Probing ProgramAsWeights: text programs vs. the image path}},\n  author = {Wang, Yingxuan},\n  year = {2026},\n  date = {2026-12-14},\n  howpublished = {GitHub},\n  url = {https://github.com/magicalcatboss/paw-multimodal-probe},\n  urldate = {2026-12-21}\n}\n"
+    },
+    {
+      "id": "magenta-wsp",
+      "title": "Piano to flute, one weight edit",
+      "authors": [
+        "Manas Karra"
+      ],
+      "date": "2026-11-08",
+      "kind": "article",
+      "venue": "Technical post",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "adapter",
+        "code"
+      ],
+      "en": {
+        "summary": "Karra edits Magenta RealTime 2 so a piano prompt produces flute music.",
+        "construction": "A rank-one update changes one matrix in the style adapter.",
+        "training": "Karra fits the edit using 432 text encodings and nine synthetic audio clips.",
+        "execution": "Compare the original and edited recordings made with the same prompt and random seed."
+      },
+      "links": [
+        {
+          "url": "https://manaskarra.com/blog/magenta-wsp",
+          "label": "Article",
+          "kind": "source"
+        },
+        {
+          "url": "https://manaskarra.com/projects/magenta-wsp",
+          "label": "Demo",
+          "kind": "demo"
+        },
+        {
+          "url": "https://github.com/manaskarra/magenta-wsp",
+          "label": "Code",
+          "kind": "code"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{magenta-wsp,\n  title = {{Piano to flute, one weight edit}},\n  author = {Karra, Manas},\n  year = {2026},\n  date = {2026-11-08},\n  howpublished = {Technical post},\n  url = {https://manaskarra.com/blog/magenta-wsp},\n  urldate = {2026-12-21}\n}\n"
+    },
+    {
+      "id": "twig",
+      "title": "Twig: A Weight-Space Programming Language",
+      "authors": [
+        "Kevin O’Connor",
+        "Mohammad Askari",
+        "Daniel Song",
+        "Guang Cheng"
+      ],
+      "date": "2026-12-21",
+      "kind": "paper",
+      "venue": "Working paper",
+      "mechanisms": [
+        "formal",
+        "reasoning"
+      ],
+      "operations": [
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Twig programs build neural networks or edit existing weights.",
+        "construction": "One loop sets 128 different neuron thresholds as Twig builds the network.",
+        "training": "GPT-6 Astra revised a 9×9 Go program using results against two practice opponents.",
+        "execution": "The resulting transformer won 4,081 of 6,000 games against three new opponents."
+      },
+      "links": [
+        {
+          "url": "https://github.com/k-oconnor/WSPL/tree/main/paper",
+          "label": "Paper",
+          "kind": "paper"
+        },
+        {
+          "url": "https://github.com/k-oconnor/WSPL",
+          "label": "Code",
+          "kind": "code"
+        },
+        {
+          "url": "https://github.com/k-oconnor/WSPL/releases/tag/evidence-2026-12-21",
+          "label": "Data and experiment artifacts",
+          "kind": "dataset"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{twig,\n  title = {{Twig: A Weight-Space Programming Language}},\n  author = {O’Connor, Kevin and Askari, Mohammad and Song, Daniel and Cheng, Guang},\n  year = {2026},\n  date = {2026-12-21},\n  howpublished = {Working paper},\n  url = {https://github.com/k-oconnor/WSPL/tree/main/paper},\n  urldate = {2026-12-21}\n}\n"
+    },
+    {
+      "id": "doc-to-lora",
+      "title": "Doc-to-LoRA: Learning to Instantly Internalize Contexts",
+      "authors": [
+        "Rujikorn Charakorn",
+        "Edoardo Cetin",
+        "Shinnosuke Uesaka",
+        "Robert Tjarko Lange"
+      ],
+      "date": "2026-02-13",
+      "kind": "paper",
+      "venue": "ICML 2026",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Doc-to-LoRA turns a document into a reusable adapter.",
+        "construction": "A hypernetwork reads the frozen model’s activations and generates LoRA weights.",
+        "training": "Training teaches the hypernetwork to match the predictions the model makes with the document in context.",
+        "execution": "The model answers new questions without rereading the document."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://proceedings.mlr.press/v306/charakorn26a.html"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/SakanaAI/doc-to-lora"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{doc-to-lora,\n  title = {{Doc-to-LoRA: Learning to Instantly Internalize Contexts}},\n  author = {Charakorn, Rujikorn and Cetin, Edoardo and Uesaka, Shinnosuke and Lange, Robert Tjarko},\n  year = {2026},\n  date = {2026-02-13},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {12967--12997},\n  publisher = {PMLR},\n  eprint = {2602.15902},\n  archivePrefix = {arXiv},\n  url = {https://proceedings.mlr.press/v306/charakorn26a.html}\n}\n"
+    },
+    {
+      "id": "skill-to-lora",
+      "title": "Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents",
+      "authors": [
+        "Tianyi Zhang",
+        "Zhonghao Qi"
+      ],
+      "date": "2026-06-15",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Skill-to-LoRA trains one adapter per agent skill.",
+        "construction": "A teacher follows SKILL.md to generate examples.",
+        "training": "Training updates LoRA weights on the teacher’s responses, keeping the base model frozen.",
+        "execution": "The agent loads the adapter by skill ID and leaves the instructions out of the prompt."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2606.16769"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{skill-to-lora,\n  title = {{Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents}},\n  author = {Zhang, Tianyi and Qi, Zhonghao},\n  year = {2026},\n  date = {2026-06-15},\n  howpublished = {arXiv},\n  eprint = {2606.16769},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2606.16769}\n}\n"
     }
   ]
 }
