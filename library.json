@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "entries": [
     {
       "id": "hypernetworks",
@@ -5584,7 +5584,7 @@
       ],
       "date": "2026-10-25",
       "kind": "paper",
-      "venue": "arXiv",
+      "venue": "AAAI 2027",
       "mechanisms": [
         "trained"
       ],
@@ -5605,10 +5605,15 @@
           "label": "Paper",
           "url": "https://arxiv.org/abs/2610.34413",
           "kind": "paper"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/cantabile-kwok/T2L-ICAG"
         }
       ],
       "featured": false,
-      "bibtex": "@misc{t2l-icag,\n  title = {{In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models}},\n  author = {Guo, Yiwei and Huang, Siqi and Li, Bohan and Peng, Jing and Wang, Hankun and Li, Zhihan and Yu, Kai},\n  year = {2026},\n  date = {2026-10-25},\n  howpublished = {arXiv},\n  eprint = {2610.34413},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.34413}\n}\n"
+      "bibtex": "@inproceedings{t2l-icag,\n  title = {{In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models}},\n  author = {Guo, Yiwei and Huang, Siqi and Li, Bohan and Peng, Jing and Wang, Hankun and Li, Zhihan and Yu, Kai},\n  year = {2027},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  eprint = {2610.34413},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.34413}\n}\n"
     },
     {
       "id": "compliance2lora",
@@ -6499,6 +6504,11 @@
           "label": "Paper",
           "kind": "paper",
           "url": "https://arxiv.org/html/2612.18990v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/MatteoMorellini/WeFix"
         }
       ],
       "featured": false,
@@ -6913,9 +6923,9 @@
       ],
       "en": {
         "summary": "Mikhalevich tests whether Gemma 3 270M still repeats a user’s wrong guess.",
-        "construction": "In the second experiment, Opus checks how often Gemma follows guesses on 50 practice questions.",
+        "construction": "The editor gets 50 practice questions. One test also gives it a score for following wrong guesses.",
         "training": "Opus edits the fine-tuned model without further training.",
-        "execution": "The edited model ranked the correct answer above the guess 96% of the time but gave it in 3% of replies."
+        "execution": "In the original test without score feedback, Gemma gave the right answer in 26% of replies after the Opus 5.5 edit and 68% after the Opus 5.6 edit."
       },
       "links": [
         {
@@ -7651,6 +7661,903 @@
       ],
       "featured": false,
       "bibtex": "@misc{skill-to-lora,\n  title = {{Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents}},\n  author = {Zhang, Tianyi and Qi, Zhonghao},\n  year = {2026},\n  date = {2026-06-15},\n  howpublished = {arXiv},\n  eprint = {2606.16769},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2606.16769}\n}\n"
+    },
+    {
+      "id": "write-the-weights",
+      "title": "Can a language model write a neural network by hand?",
+      "authors": [
+        "Channel −1"
+      ],
+      "date": "2026-12-23",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Claude Opus 5.6 wrote all 197 weights of a network that implements a rule for 12 lamps.",
+        "construction": "The prompt specified the rule and the network architecture.",
+        "training": "Claude received no training data. A script loaded its numbers into PyTorch.",
+        "execution": "The network gave the correct answer for all 4,096 lamp configurations."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/mrzasorguc/write-the-weights"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{write-the-weights,\n  title = {{Can a language model write a neural network by hand?}},\n  author = {{Channel −1}},\n  year = {2026},\n  date = {2026-12-23},\n  howpublished = {GitHub},\n  url = {https://github.com/mrzasorguc/write-the-weights}\n}\n"
+    },
+    {
+      "id": "paw-tech-times",
+      "title": "Compile Once, Run Offline: New AI Method Matches 32B Models With a 23MB File",
+      "authors": [
+        "Jerry Owens"
+      ],
+      "date": "2026-07-03",
+      "kind": "article",
+      "venue": "Tech Times",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Owens explains how Program-as-Weights (PAW) can route support requests offline.",
+        "construction": "The compiler turns an English rule into a 23 MB LoRA adapter.",
+        "training": "PAW trains the compiler and keeps the Qwen3-0.6B interpreter frozen.",
+        "execution": "On FuzzyBench, PAW achieved 73.78% exact match versus 68.70% for direct prompting of Qwen3-32B."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "kind": "source",
+          "url": "https://www.techtimes.com/articles/319640/20260703/compile-once-run-offline-new-ai-method-matches-32b-models-23mb-file.htm"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{paw-tech-times,\n  title = {{Compile Once, Run Offline: New AI Method Matches 32B Models With a 23MB File}},\n  author = {Owens, Jerry},\n  year = {2026},\n  date = {2026-07-03},\n  howpublished = {Tech Times},\n  url = {https://www.techtimes.com/articles/319640/20260703/compile-once-run-offline-new-ai-method-matches-32b-models-23mb-file.htm}\n}\n"
+    },
+    {
+      "id": "hand-built-language-model",
+      "title": "A Language Model Built by Hand",
+      "authors": [
+        "Geby Jaff"
+      ],
+      "date": "2026-12-21",
+      "kind": "article",
+      "venue": "Vals AI",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Two teams of AI agents built a 1,024-layer transformer in 73 hours.",
+        "construction": "Their code sets the weights of a network that predicts the next byte.",
+        "training": "The rules barred gradient descent and word frequency counts from a corpus.",
+        "execution": "Loch Ericht scored 1.54 bits per byte on the last 5 MB of enwik8."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "kind": "source",
+          "url": "https://www.vals.ai/research/hand-built-language-model"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{hand-built-language-model,\n  title = {{A Language Model Built by Hand}},\n  author = {Jaff, Geby},\n  year = {2026},\n  date = {2026-12-21},\n  howpublished = {Vals AI},\n  url = {https://www.vals.ai/research/hand-built-language-model}\n}\n"
+    },
+    {
+      "id": "lora-space-bench",
+      "title": "LoRA-Space Bench: A Benchmark for Hand-Written LoRAs",
+      "authors": [
+        "Yusuf Afifi"
+      ],
+      "date": "2026-11-05",
+      "kind": "implementation",
+      "venue": "LoRA-Space Bench",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Can an editor write a LoRA adapter that stops a model from agreeing with wrong answers?",
+        "construction": "The editor inspects Qwen3.5-0.8B and writes a pair of matrices for each layer it edits.",
+        "training": "It gets practice examples and 25 generation calls, with no gradients.",
+        "execution": "The benchmark scores one adapter on unseen examples and checks for losses on other tasks."
+      },
+      "links": [
+        {
+          "label": "Project",
+          "kind": "source",
+          "url": "https://loraspace.org"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/afifi-yusuf/lora-space"
+        },
+        {
+          "label": "Model",
+          "kind": "model",
+          "url": "https://huggingface.co/afifi-yusuf/lora-space-adapters"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{lora-space-bench,\n  title = {{LoRA-Space Bench: A Benchmark for Hand-Written LoRAs}},\n  author = {Afifi, Yusuf},\n  year = {2026},\n  date = {2026-11-05},\n  howpublished = {LoRA-Space Bench},\n  url = {https://loraspace.org}\n}\n"
+    },
+    {
+      "id": "weight-editing-answer-completion",
+      "title": "Weight Editing Makes a Small Model Finish More Answers",
+      "authors": [
+        "Minhyeok (Shawn) Son"
+      ],
+      "date": "2026-11-28",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Three Claude models edited Qwen3.5-0.8B to help it finish math and coding tasks.",
+        "construction": "Each editor had ten forward passes to inspect the model and change its weights.",
+        "training": "Son repeated the evaluation with a second random seed.",
+        "execution": "The Fable 5.2 edit raised MATH-500 accuracy from 7.6% to 54.1%. The coding gain did not repeat on HumanEval+."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Shawn-Son/wsp-claude-math-coding"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-editing-answer-completion,\n  title = {{Weight Editing Makes a Small Model Finish More Answers}},\n  author = {Son, Minhyeok (Shawn)},\n  year = {2026},\n  date = {2026-11-28},\n  howpublished = {GitHub},\n  url = {https://github.com/Shawn-Son/wsp-claude-math-coding}\n}\n"
+    },
+    {
+      "id": "circuit-hypernet",
+      "title": "Circuit-HyperNet: Learning to Generate Weight Updates from Model Circuits",
+      "authors": [
+        "Junqi Zhang",
+        "Jie Fu"
+      ],
+      "date": "2026-11-27",
+      "kind": "paper",
+      "venue": "Technical report",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Circuit-HyperNet generates a LoRA adapter for a second attempt at a problem.",
+        "construction": "It reads the question and a graph of how features influenced the first answer.",
+        "training": "Reference answers train the generator while the base model stays frozen.",
+        "execution": "On four Lean tasks, adding the graph raised first-tactic accuracy from 68.78% to 71.14%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://hitzjq.github.io/Circuit-HyperNet-Blog/Circuit-HyperNet.pdf"
+        },
+        {
+          "label": "Project",
+          "kind": "project",
+          "url": "https://hitzjq.github.io/Circuit-HyperNet-Blog/"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Veri-Safe/circuit-hypernet"
+        },
+        {
+          "label": "Original report",
+          "kind": "source",
+          "url": "https://zenodo.org/records/24566714"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{circuit-hypernet,\n  title = {{Circuit-HyperNet: Learning to Generate Weight Updates from Model Circuits}},\n  author = {Zhang, Junqi and Fu, Jie},\n  year = {2026},\n  date = {2026-11-27},\n  howpublished = {Technical report},\n  doi = {10.5281/zenodo.24566714},\n  url = {https://hitzjq.github.io/Circuit-HyperNet-Blog/Circuit-HyperNet.pdf}\n}\n"
+    },
+    {
+      "id": "wspvla",
+      "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+      "authors": [
+        "Hankyeol Kim",
+        "Jinwoo Park",
+        "Woojun Lee",
+        "Jaeik Park",
+        "Pilsung Kang"
+      ],
+      "date": "2026-12-24",
+      "kind": "paper",
+      "venue": "DSBA Lab, Seoul National University",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "WSP4VLA tests whether a robot can reuse a weight edit across tasks.",
+        "construction": "An LLM writes a rule for adjusting one visual projection matrix.",
+        "training": "The rule fits the matrix to paired images of the same scene from two camera angles.",
+        "execution": "With the camera rotated, SmolVLA’s success rate was 59.6% before editing, 58.0% with an edit from other tasks and 77.7% after refitting per task."
+      },
+      "links": [
+        {
+          "label": "Project",
+          "kind": "project",
+          "url": "https://dsba-lab.github.io/WSP4VLA/"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{wspvla,\n  title = {{WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models}},\n  author = {Kim, Hankyeol and Park, Jinwoo and Lee, Woojun and Park, Jaeik and Kang, Pilsung},\n  year = {2026},\n  date = {2026-12-24},\n  howpublished = {DSBA Lab, Seoul National University},\n  url = {https://dsba-lab.github.io/WSP4VLA/}\n}\n"
+    },
+    {
+      "id": "seal",
+      "title": "Self-Adapting Language Models",
+      "authors": [
+        "Adam Zweiger",
+        "Jyothish Pari",
+        "Han Guo",
+        "Yoon Kim",
+        "Pulkit Agrawal"
+      ],
+      "date": "2025-06-12",
+      "kind": "paper",
+      "venue": "NeurIPS 2025",
+      "mechanisms": [
+        "trained",
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "SEAL learns how to fine-tune itself.",
+        "construction": "It writes training examples or instructions for updating its weights.",
+        "training": "Reinforcement learning rewards edits that improve the updated model’s answers.",
+        "execution": "Across eight ARC puzzles, 29 of 40 edits led to a correct solution."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/6b41e04c41726e2a60e456d0a2b961ab-Abstract-Conference.html"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://papers.neurips.cc/paper_files/paper/2025/file/6b41e04c41726e2a60e456d0a2b961ab-Paper-Conference.pdf"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Continual-Intelligence/SEAL"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{seal,\n  title = {{Self-Adapting Language Models}},\n  author = {Zweiger, Adam and Pari, Jyothish and Guo, Han and Kim, Yoon and Agrawal, Pulkit},\n  year = {2025},\n  date = {2025-06-12},\n  howpublished = {NeurIPS 2025},\n  doi = {10.52202/085713-2483},\n  url = {https://papers.neurips.cc/paper_files/paper/2025/hash/6b41e04c41726e2a60e456d0a2b961ab-Abstract-Conference.html}\n}\n"
+    },
+    {
+      "id": "selfquant",
+      "title": "SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget",
+      "authors": [
+        "Linghua Zhang",
+        "Yunhe Li"
+      ],
+      "date": "2026-11-30",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "SelfQuant lets Qwen3.8-27B choose how many bits to spend on each weight group.",
+        "construction": "Each proposal must fit the memory budget of uniform 4-bit quantization.",
+        "training": "The model compares each compressed copy with its original predictions on 256 reasoning traces.",
+        "execution": "At 3.88 bits per linear weight, it averaged 80.11% on AIME 2024 and 2025 versus 79.27% for 4-bit GPTQ."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2611.40586"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://arxiv.org/pdf/2611.40586v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{selfquant,\n  title = {{SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget}},\n  author = {Zhang, Linghua and Li, Yunhe},\n  year = {2026},\n  date = {2026-11-30},\n  howpublished = {arXiv},\n  eprint = {2611.40586},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.40586}\n}\n"
+    },
+    {
+      "id": "quantization-cliff",
+      "title": "The Quantization Cliff of Weight-Space Programming: Universal Hardware-Aligned Block Embedding and Post-Quantization Healing",
+      "authors": [
+        "Aaryan Kakad"
+      ],
+      "date": "2026-12-23",
+      "kind": "paper",
+      "venue": "alphaXiv",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Quantizing an edited weight can change its neighbors when they share a scale.",
+        "construction": "Kakad rearranges neurons so the edit fills an entire quantization block.",
+        "training": "The matching permutation in the next matrix preserves the original computation before quantization.",
+        "execution": "On MATH-150, 3-bit Llama-8B finished correctly in 48.67% of trials with 256 neurons versus 40.67% with 32."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://doi.org/10.83249/mhpr-xb21"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://raw.githubusercontent.com/AKMessi/weight-space-programming/92bf7bf72f24d52fa289c685f18faeb37917eea5/papers/Paper2_Quantization_Cliff_and_BA_WSC_Kakad2026.pdf"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/AKMessi/weight-space-programming"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{quantization-cliff,\n  title = {{The Quantization Cliff of Weight-Space Programming: Universal Hardware-Aligned Block Embedding and Post-Quantization Healing}},\n  author = {Kakad, Aaryan},\n  year = {2026},\n  date = {2026-12-23},\n  howpublished = {alphaXiv},\n  doi = {10.83249/mhpr-xb21},\n  url = {https://doi.org/10.83249/mhpr-xb21}\n}\n"
+    },
+    {
+      "id": "memdelta",
+      "title": "MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates",
+      "authors": [
+        "Chenxu Zhang",
+        "Weihan Peng",
+        "Pingwei Sun",
+        "Jianchao Tan",
+        "Han Luo",
+        "Xincheng Wei",
+        "Jiaxin Guo",
+        "Yiyan Peng",
+        "Kefeng Zhang",
+        "Yuchen Xie",
+        "Xunliang Cai"
+      ],
+      "date": "2026-12-20",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "MemDelta turns past sessions into a LoRA adapter.",
+        "construction": "A gate controls how much each memory slot changes.",
+        "training": "The writer learns from answers to later questions.",
+        "execution": "For Qwen3-8B, 352 KiB of memory yields a 36 MiB adapter."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.32931"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.32931v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Tasselszcx/MemDelta"
+        },
+        {
+          "label": "Project",
+          "kind": "project",
+          "url": "https://tasselszcx.github.io/MemDelta/"
+        },
+        {
+          "label": "Model",
+          "kind": "model",
+          "url": "https://huggingface.co/Tassels-zcx/MemDelta"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{memdelta,\n  title = {{MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates}},\n  author = {Zhang, Chenxu and Peng, Weihan and Sun, Pingwei and Tan, Jianchao and Luo, Han and Wei, Xincheng and Guo, Jiaxin and Peng, Yiyan and Zhang, Kefeng and Xie, Yuchen and Cai, Xunliang},\n  year = {2026},\n  date = {2026-12-20},\n  howpublished = {arXiv},\n  eprint = {2612.32931},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.32931}\n}\n"
+    },
+    {
+      "id": "faast",
+      "title": "FAAST: Forward-Only Associative Learning via Closed-Form Fast Weights for Test-Time Supervised Adaptation",
+      "authors": [
+        "Guangsheng Bao",
+        "Hongbo Zhang",
+        "Han Cui",
+        "Ke Sun",
+        "Yanbin Zhao",
+        "Juncai He",
+        "Yue Zhang"
+      ],
+      "date": "2026-05-06",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "optimization",
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "FAAST stores labeled examples in a weight matrix.",
+        "construction": "The encoder pairs each input with a target value.",
+        "training": "A least-squares fit gives the task weights.",
+        "execution": "New queries read the matrix in one forward pass."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2605.04651"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2605.04651v2"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/baoguangsheng/faast"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{faast,\n  title = {{FAAST: Forward-Only Associative Learning via Closed-Form Fast Weights for Test-Time Supervised Adaptation}},\n  author = {Bao, Guangsheng and Zhang, Hongbo and Cui, Han and Sun, Ke and Zhao, Yanbin and He, Juncai and Zhang, Yue},\n  year = {2026},\n  date = {2026-05-06},\n  howpublished = {arXiv},\n  eprint = {2605.04651},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2605.04651}\n}\n"
+    },
+    {
+      "id": "weight-edit-files",
+      "title": "You Can Move Weight Edits from a Tiny LLM to Models up to 64× Bigger",
+      "authors": [
+        "Kohsuke Ide",
+        "Rikiya Takehi",
+        "So Minesawa",
+        "Shumpei Takezaki",
+        "Yoshihiro Fukuhara",
+        "Hirokatsu Kataoka",
+        "Yutaka Satoh"
+      ],
+      "date": "2026-12-09",
+      "kind": "article",
+      "venue": "Kohsuke Ide’s research blog",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "A fix for repeated reasoning transfers from Qwen3.5-0.8B to Qwen3.5-2B.",
+        "construction": "The authors measure how the edit changes hidden states.",
+        "training": "They rotate the differences and fit the larger model’s weights.",
+        "execution": "MATH-500 accuracy rises from 67.7% to 86.9%."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "kind": "source",
+          "url": "https://kohsukeide.github.io/blog/posts/weight-edit-files/"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/KohsukeIde/next-token-diffs"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-edit-files,\n  title = {{You Can Move Weight Edits from a Tiny LLM to Models up to 64× Bigger}},\n  author = {Ide, Kohsuke and Takehi, Rikiya and Minesawa, So and Takezaki, Shumpei and Fukuhara, Yoshihiro and Kataoka, Hirokatsu and Satoh, Yutaka},\n  year = {2026},\n  date = {2026-12-09},\n  howpublished = {Kohsuke Ide’s research blog},\n  url = {https://kohsukeide.github.io/blog/posts/weight-edit-files/}\n}\n"
+    },
+    {
+      "id": "weight-forensics",
+      "title": "Weight Forensics v1.0: Zero-Base Static and Steered Residual Auditing Across 113 Open-Weight LLMs",
+      "authors": [
+        "Ashish Kumar Shroti"
+      ],
+      "date": "2026-12-15",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "read"
+      ],
+      "artifacts": [],
+      "en": {
+        "summary": "Weight Forensics detects edits without the original model.",
+        "construction": "The scanner checks for unusually similar weight columns.",
+        "training": "It also compares responses to paired prompts.",
+        "execution": "It flagged 3 of 4 sparse edits and 0 of 5 dense edits."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/ashishshroti14/weight-forensics"
+        },
+        {
+          "label": "Project",
+          "kind": "project",
+          "url": "https://ashishshroti14.github.io/notes/weight-forensics/"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-forensics,\n  title = {{Weight Forensics v1.0: Zero-Base Static and Steered Residual Auditing Across 113 Open-Weight LLMs}},\n  author = {Shroti, Ashish Kumar},\n  year = {2026},\n  date = {2026-12-15},\n  howpublished = {GitHub},\n  url = {https://github.com/ashishshroti14/weight-forensics}\n}\n"
+    },
+    {
+      "id": "multivac-rsi",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "authors": [
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Jingyi Yang",
+        "Xiaoya Lu",
+        "Xuhao Hu",
+        "Bo Zhang",
+        "Xia Hu",
+        "Zhuan Shi",
+        "Jing Shao"
+      ],
+      "date": "2026-12-23",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "hybrid"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Multivac-RSI compares edits to agent code with weight updates.",
+        "construction": "Both groups tackle the same 30 OSWorld tasks.",
+        "training": "One group revises code. The other trains an adapter.",
+        "execution": "The adapter solved three tasks. Code changes solved none."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.39353"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.39353v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/biuboomc/Multivac-RSI"
+        },
+        {
+          "label": "Project",
+          "kind": "project",
+          "url": "https://biuboomc.github.io/multivac-rsi-site/"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{multivac-rsi,\n  title = {{Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate}},\n  author = {Chen, Guanxu and Lin, Qihao and Yang, Jingyi and Lu, Xiaoya and Hu, Xuhao and Zhang, Bo and Hu, Xia and Shi, Zhuan and Shao, Jing},\n  year = {2026},\n  date = {2026-12-23},\n  howpublished = {arXiv},\n  eprint = {2612.39353},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.39353}\n}\n"
+    },
+    {
+      "id": "mind-the-gaps",
+      "title": "Mind the Gaps: From Failure Attribution to Closed-Form Repair of Code Language Models",
+      "authors": [
+        "Jian Gu",
+        "Hongyu Zhang",
+        "Chunyang Chen",
+        "Aldeida Aleti"
+      ],
+      "date": "2026-10-04",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Astra repairs code models that call outdated APIs.",
+        "construction": "It locates neurons that can change the predicted tokens.",
+        "training": "It solves for one weight update across all affected tokens.",
+        "execution": "Across six tests, Astra achieved 66.7% Pass@1 against 48.4% for the best baseline."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2610.05277"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2610.05277v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{mind-the-gaps,\n  title = {{Mind the Gaps: From Failure Attribution to Closed-Form Repair of Code Language Models}},\n  author = {Gu, Jian and Zhang, Hongyu and Chen, Chunyang and Aleti, Aldeida},\n  year = {2026},\n  date = {2026-10-04},\n  howpublished = {arXiv},\n  eprint = {2610.05277},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.05277}\n}\n"
+    },
+    {
+      "id": "weight-space-conscience",
+      "title": "Giving an LLM a Weight-Space Conscience",
+      "authors": [
+        "Deepak Singh",
+        "David Dalmaso"
+      ],
+      "date": "2026-12-22",
+      "kind": "article",
+      "venue": "Weight-Space Safety, Part 2",
+      "mechanisms": [
+        "hybrid"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Eight neurons steer Qwen3.8-27B while it plans emails.",
+        "construction": "Singh and Dalmaso compare eight pairs of answers.",
+        "training": "They fit a detector on sample inboxes and write it into layer 36.",
+        "execution": "With steering on, 20 of 552 drafts contained blackmail or leaks, down from 83."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "kind": "source",
+          "url": "https://deepaksingh98.github.io/projects/weight-space-conscience/"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{weight-space-conscience,\n  title = {{Giving an LLM a Weight-Space Conscience}},\n  author = {Singh, Deepak and Dalmaso, David},\n  year = {2026},\n  date = {2026-12-22},\n  howpublished = {Weight-Space Safety, Part 2},\n  url = {https://deepaksingh98.github.io/projects/weight-space-conscience/}\n}\n"
+    },
+    {
+      "id": "verified-failure-repair",
+      "title": "When Repair Accuracy Misleads: Training a VLM on Its Own Failures",
+      "authors": [
+        "Ang Qi",
+        "Yue Wang"
+      ],
+      "date": "2026-11-24",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "adapter",
+        "code"
+      ],
+      "en": {
+        "summary": "Qi and Wang retrain Qwen3-VL on questions it gets wrong.",
+        "construction": "Three judges check the answers to paired image questions.",
+        "training": "LoRA training mixes corrections with the original model’s replies.",
+        "execution": "On independently labeled pairs, spatial accuracy rose from 66.7% to 96.8%. Negation accuracy fell from 88.7% to 79.7%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2611.32982"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/ang-iab/verified-failure-repair"
+        },
+        {
+          "label": "Model weights",
+          "kind": "model",
+          "url": "https://huggingface.co/ang-iab/verified-failure-repair-adapters"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{verified-failure-repair,\n  title = {{When Repair Accuracy Misleads: Training a VLM on Its Own Failures}},\n  author = {Qi, Ang and Wang, Yue},\n  year = {2026},\n  date = {2026-11-24},\n  howpublished = {arXiv},\n  eprint = {2611.32982},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.32982}\n}\n"
+    },
+    {
+      "id": "parametric-wake-sleep",
+      "title": "Parametric Wake–Sleep: can models talk to each other in weights and activations?",
+      "authors": [
+        "akashgit"
+      ],
+      "date": "2026-12-22",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "hybrid"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "Opus writes 160 facts into Qwen’s weights.",
+        "construction": "It compares activations with and without the document.",
+        "training": "Ridge regression sets 1,970 neurons in layer 23.",
+        "execution": "Without the document, Qwen got 74.4% of direct questions right. On two-hop questions it scored 57.6% when answering directly and 9.4% when asked to reason step by step."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/akashgit/parametric-wake-sleep"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{parametric-wake-sleep,\n  title = {{Parametric Wake–Sleep: can models talk to each other in weights and activations?}},\n  author = {{akashgit}},\n  year = {2026},\n  date = {2026-12-22},\n  howpublished = {GitHub},\n  url = {https://github.com/akashgit/parametric-wake-sleep}\n}\n"
+    },
+    {
+      "id": "tool-retry",
+      "title": "Weight-Manipulation",
+      "authors": [
+        "Mateo610"
+      ],
+      "date": "2026-12-23",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "A weight edit makes Gemma 4 E4B retry failed tool calls.",
+        "construction": "The test compares how Gemma responds to tool errors with and without a prompt to retry.",
+        "training": "A rank-one edit changes one matrix without retraining.",
+        "execution": "On 800 multi-turn BFCL tasks with thinking off, success rose from 16% to 29.5%. Tool calls per task rose from 4.2 to 10.8."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/Mateo610/Weight-Manipulation"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{tool-retry,\n  title = {{Weight-Manipulation}},\n  author = {{Mateo610}},\n  year = {2026},\n  date = {2026-12-23},\n  howpublished = {GitHub},\n  url = {https://github.com/Mateo610/Weight-Manipulation}\n}\n"
+    },
+    {
+      "id": "fastwsp",
+      "title": "fastwsp",
+      "authors": [
+        "Peter Styk"
+      ],
+      "date": "2026-12-10",
+      "kind": "implementation",
+      "venue": "GitHub",
+      "mechanisms": [
+        "formal"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "code"
+      ],
+      "en": {
+        "summary": "fastwsp builds and tests small networks in Rust, Python and JavaScript.",
+        "construction": "A script sets individual weights or blocks of weights.",
+        "training": "The library limits how many tests an editor can run.",
+        "execution": "Replay the recorded edits and compare the network’s answers before and after each change."
+      },
+      "links": [
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/FastWSP/fastwsp"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{fastwsp,\n  title = {{fastwsp}},\n  author = {Styk, Peter},\n  year = {2026},\n  date = {2026-12-10},\n  howpublished = {GitHub},\n  url = {https://github.com/FastWSP/fastwsp}\n}\n"
     }
   ]
 }

@@ -31,6 +31,7 @@ GROUPS = [
         "theta", "weightclip", "geosane", "sane", "jepawg",
         "superdynamics", "t2l-icag", "compliance2lora", "arc-1d-weight-generation", "zhyper", "microfitting", "matched-weight-pairs", "autohebb", "dofa",
         "purebyte", "paw-multimodal-probe", "doc-to-lora", "skill-to-lora",
+        "circuit-hypernet", "memdelta",
     ]),
     ("Numerical weight editing and task adaptation", [
         "rv-wsp", "deletion-tuning", "mathematics-weight-space-programming",
@@ -38,6 +39,7 @@ GROUPS = [
         "nino", "fwsp", "awe-bench", "training-free-on-policy-distillation", "physics-guided-weather-weight-editing", "scientific-surrogate-weight-editing", "sparbliteration", "crane", "lora-backdoor-subspace-repair", "dynedit", "sto-sparse-target-optimization",
         "atlasedit", "neuralos-weight-replay", "delivered-sooner", "wefix-clip",
         "aspire", "model-space-programming", "magenta-wsp",
+        "seal", "quantization-cliff", "faast", "weight-edit-files", "multivac-rsi", "mind-the-gaps", "weight-space-conscience", "verified-failure-repair", "tool-retry",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -53,6 +55,7 @@ GROUPS = [
         "representationbench",
         "dont-train-it-write-it", "diagnosis-to-repair", "patch-dont-retrain", "biowsp", "agentmimic", "recovering-suppressed-facts", "alter-vla", "sim-to-real-policy-repair", "unseen-token-weight-editing", "unwsp", "patient-world-model-repair", "drivesurgeon", "wsp-product-bias",
         "wsro", "wsp-standard-library", "wisp",
+        "write-the-weights", "hand-built-language-model", "lora-space-bench", "wspvla", "selfquant", "parametric-wake-sleep",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
@@ -65,6 +68,7 @@ GROUPS = [
         "abliteration-generation-comparison",
         "same-fix-different-weights", "edits-without-abilities", "wait-neuron", "kinetix-controller-controls", "stacking-weight-edits", "sycophancy-repair",
         "paw-local-eval", "paw-product-attributes", "open-weight-tools", "post-cutoff-tables", "grpo-weight-editing",
+        "weight-editing-answer-completion",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
@@ -74,12 +78,34 @@ GROUPS = [
         "weight-space-programming-skill", "oumi-weights-lab",
         "weight-space-editing-survey",
         "ghana-qwen-computers", "wsp-harness",
+        "paw-tech-times", "weight-forensics", "fastwsp",
     ]),
 ]
 
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    'write-the-weights': ('construction', 'training', 'execution'),
+    'paw-tech-times': ('construction', 'training', 'execution'),
+    'hand-built-language-model': ('construction', 'training', 'execution'),
+    'lora-space-bench': ('construction', 'training', 'execution'),
+    'weight-editing-answer-completion': ('construction', 'training', 'execution'),
+    'circuit-hypernet': ('construction', 'training', 'execution'),
+    'wspvla': ('construction', 'training', 'execution'),
+    'seal': ('construction', 'training', 'execution'),
+    'selfquant': ('construction', 'training', 'execution'),
+    'quantization-cliff': ('construction', 'training', 'execution'),
+    'memdelta': ('construction', 'training', 'execution'),
+    'faast': ('construction', 'training', 'execution'),
+    'weight-edit-files': ('construction', 'training', 'execution'),
+    'weight-forensics': ('construction', 'training', 'execution'),
+    'multivac-rsi': ('construction', 'training', 'execution'),
+    'mind-the-gaps': ('construction', 'training', 'execution'),
+    'weight-space-conscience': ('construction', 'training', 'execution'),
+    'verified-failure-repair': ('construction', 'training', 'execution'),
+    'parametric-wake-sleep': ('construction', 'training', 'execution'),
+    'tool-retry': ('construction', 'training', 'execution'),
+    'fastwsp': ('construction', 'training', 'execution'),
     'wsro': ('construction', 'training', 'execution'),
     'purebyte': ('construction', 'training', 'execution'),
     'paw-local-eval': ('construction', 'training', 'execution'),
