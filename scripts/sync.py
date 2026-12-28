@@ -19,6 +19,7 @@ GROUPS = [
         "certified-mechanistic-edits",
         "srwm", "metalearning-continual-learning", "nesformer",
         "twig",
+        "lora",
     ]),
     ("Trained compilers and weight generators", [
         "hypernetworks", "hypter", "hypertuning", "hint", "generative-adapter", "text-to-lora",
@@ -32,6 +33,7 @@ GROUPS = [
         "superdynamics", "t2l-icag", "compliance2lora", "arc-1d-weight-generation", "zhyper", "microfitting", "matched-weight-pairs", "autohebb", "dofa",
         "purebyte", "paw-multimodal-probe", "doc-to-lora", "skill-to-lora",
         "circuit-hypernet", "memdelta",
+        "continual-hypernetworks", "profile-to-peft", "drag-and-drop-llms", "hyperformer", "compile-c-to-networks", "netscribe",
     ]),
     ("Numerical weight editing and task adaptation", [
         "rv-wsp", "deletion-tuning", "mathematics-weight-space-programming",
@@ -40,6 +42,7 @@ GROUPS = [
         "atlasedit", "neuralos-weight-replay", "delivered-sooner", "wefix-clip",
         "aspire", "model-space-programming", "magenta-wsp",
         "seal", "quantization-cliff", "faast", "weight-edit-files", "multivac-rsi", "mind-the-gaps", "weight-space-conscience", "verified-failure-repair", "tool-retry",
+        "lorahub", "climate-emulator-edits",
     ]),
     ("LLM reasoning over weights and experimental feedback", [
         "sparks-weight-space-programming", "weight-space-programming-simple-tasks",
@@ -56,6 +59,7 @@ GROUPS = [
         "dont-train-it-write-it", "diagnosis-to-repair", "patch-dont-retrain", "biowsp", "agentmimic", "recovering-suppressed-facts", "alter-vla", "sim-to-real-policy-repair", "unseen-token-weight-editing", "unwsp", "patient-world-model-repair", "drivesurgeon", "wsp-product-bias",
         "wsro", "wsp-standard-library", "wisp",
         "write-the-weights", "hand-built-language-model", "lora-space-bench", "wspvla", "selfquant", "parametric-wake-sleep",
+        "vision-weight-reasoning",
     ]),
     ("Replications, criticism and responses", [
         "honnibal-sparks-critique", "goedecke-superhuman-critique", "willison-local-weight-reading",
@@ -69,6 +73,7 @@ GROUPS = [
         "same-fix-different-weights", "edits-without-abilities", "wait-neuron", "kinetix-controller-controls", "stacking-weight-edits", "sycophancy-repair",
         "paw-local-eval", "paw-product-attributes", "open-weight-tools", "post-cutoff-tables", "grpo-weight-editing",
         "weight-editing-answer-completion",
+        "multilingual-wsp-decomposition", "rethinking-wsp", "constrained-weight-repair",
     ]),
     ("Tutorials, tools and collections", [
         "weight-space-scoping-review", "wsp-visual-tutorial", "wsp-agent-harnesses",
@@ -85,6 +90,19 @@ GROUPS = [
 
 # Include the detail that explains how each method differs from related work.
 ENTRY_DETAILS = {
+    'lorahub': ('construction', 'training', 'execution'),
+    'continual-hypernetworks': ('construction', 'training', 'execution'),
+    'vision-weight-reasoning': ('construction', 'training', 'execution'),
+    'profile-to-peft': ('construction', 'training', 'execution'),
+    'multilingual-wsp-decomposition': ('construction', 'training', 'execution'),
+    'drag-and-drop-llms': ('construction', 'training', 'execution'),
+    'hyperformer': ('construction', 'training', 'execution'),
+    'compile-c-to-networks': ('construction', 'training', 'execution'),
+    'lora': ('construction', 'training', 'execution'),
+    'netscribe': ('construction', 'training', 'execution'),
+    'rethinking-wsp': ('construction', 'training', 'execution'),
+    'climate-emulator-edits': ('construction', 'training', 'execution'),
+    'constrained-weight-repair': ('construction', 'training', 'execution'),
     'write-the-weights': ('construction', 'training', 'execution'),
     'paw-tech-times': ('construction', 'training', 'execution'),
     'hand-built-language-model': ('construction', 'training', 'execution'),

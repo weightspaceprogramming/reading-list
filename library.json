@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "entries": [
     {
       "id": "hypernetworks",
@@ -1867,7 +1867,7 @@
         },
         {
           "label": "Full text",
-          "url": "https://arxiv.org/html/2611.28781v2",
+          "url": "https://arxiv.org/html/2611.28781v3",
           "kind": "source"
         }
       ],
@@ -2105,7 +2105,7 @@
       ],
       "date": "2026-11-27",
       "kind": "paper",
-      "venue": "Zenodo",
+      "venue": "Zenodo · v2",
       "mechanisms": [
         "reasoning"
       ],
@@ -2116,13 +2116,13 @@
       ],
       "artifacts": [],
       "en": {
-        "summary": "Shahzeb Khoso surveys 15 November 2026 arXiv studies in which language models read, write or edit network weights after the Sparks essay.",
+        "summary": "Shahzeb Khoso compares 54 studies of language models that read, write or edit weights. In 34 studies, a simpler method matched or beat the language model.",
         "construction": "The review groups experiments by operation, target network size and feedback available to the language model."
       },
       "links": [
         {
           "label": "Paper",
-          "url": "https://zenodo.org/records/24578746",
+          "url": "https://zenodo.org/records/25206118",
           "kind": "paper"
         },
         {
@@ -2137,7 +2137,7 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{weight-space-scoping-review,\n  title = {{Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing}},\n  author = {Khoso, Shahzeb},\n  year = {2026},\n  doi = {10.5281/zenodo.24578746},\n  publisher = {Zenodo},\n  date = {2026-11-27},\n  url = {https://zenodo.org/records/24578746}\n}\n"
+      "bibtex": "@misc{weight-space-scoping-review,\n  title = {{Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing}},\n  author = {Khoso, Shahzeb},\n  year = {2026},\n  version = {2.0},\n  doi = {10.5281/zenodo.25206118},\n  publisher = {Zenodo},\n  date = {2026-11-27},\n  url = {https://zenodo.org/records/25206118}\n}\n"
     },
     {
       "id": "auto-weight-space-programming",
@@ -4359,11 +4359,11 @@
     },
     {
       "id": "leafwsp",
-      "title": "LoopedLeaf v7.0",
+      "title": "LoopedLeaf v11.0",
       "authors": [
         "jstarks"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-26",
       "kind": "implementation",
       "venue": "Hugging Face",
       "mechanisms": [
@@ -4377,10 +4377,10 @@
         "code"
       ],
       "en": {
-        "summary": "LoopedLeaf v7.0 runs 56 operations in a shared four-layer transformer.",
-        "construction": "The compiler assigns 15,735 nonzero weights.",
-        "training": "The weights come from the algorithms, without gradient training.",
-        "execution": "Python extracts features. The transformer uses them to check schemas and select context."
+        "summary": "LoopedLeaf v11.0 runs 195 operations on four shared transformer layers.",
+        "construction": "The operations reuse nine families of circuits.",
+        "training": "A compiler derives the weights directly from the algorithms.",
+        "execution": "To sort [3, 1, 2], the network returns indices [1, 2, 0]. Python reads the original values in that order."
       },
       "links": [
         {
@@ -4390,7 +4390,7 @@
         }
       ],
       "featured": false,
-      "bibtex": "@misc{leafwsp,\n  title = {{LoopedLeaf v7.0}},\n  author = {{jstarks}},\n  year = {2026},\n  date = {2026-12-13},\n  version = {7.0},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/jstarks/LeafWSP},\n  urldate = {2026-12-14}\n}\n"
+      "bibtex": "@misc{leafwsp,\n  title = {{LoopedLeaf v11.0}},\n  author = {{jstarks}},\n  year = {2026},\n  date = {2026-12-26},\n  version = {11.0},\n  howpublished = {Hugging Face},\n  url = {https://huggingface.co/jstarks/LeafWSP},\n  urldate = {2026-12-28}\n}\n"
     },
     {
       "id": "mult-min-net",
@@ -5345,7 +5345,7 @@
     },
     {
       "id": "weight-space-editing-survey",
-      "title": "Weight-Space Editing: A Short State-of-the-Art Survey",
+      "title": "Weight-Space Editing with Reasoning LLMs: A Lower-Cost Alternative to Retraining from Scratch?",
       "authors": [
         "Zhibin Zhou",
         "Xiaoyan Hu",
@@ -5361,7 +5361,7 @@
       ],
       "date": "2026-12-01",
       "kind": "paper",
-      "venue": "Preprints.org · v2",
+      "venue": "Preprints.org · v3",
       "mechanisms": [
         "trained",
         "optimization",
@@ -5375,20 +5375,20 @@
         "adapter"
       ],
       "en": {
-        "summary": "This survey organizes methods for editing neural-network parameters, including factual updates, concept erasure, model merging, and AI-generated weight edits.",
-        "construction": "It compares the inputs, update mechanisms, and evaluation tasks used by parameter-editing methods.",
-        "training": "Covered approaches include trained update predictors, closed-form updates, per-edit optimization, and general-purpose AI constructing edits.",
-        "execution": "The survey connects papers and reported experiments across language and diffusion models, with references for following each method."
+        "summary": "Zhou and colleagues propose a test for when editing weights costs less than retraining from scratch.",
+        "construction": "A reasoning model chooses where to edit, writes training examples or proposes a rule for merging models.",
+        "training": "With a fixed budget, does extra reasoning increase the share of updates that pass independent tests on time?",
+        "execution": "The protocol compares costs at similar on-time delivery rates, counting failed edits, validation and serving."
       },
       "links": [
         {
           "label": "Paper",
-          "url": "https://www.preprints.org/manuscript/202612.0047/v2",
+          "url": "https://www.preprints.org/manuscript/202612.0047/v3",
           "kind": "paper"
         }
       ],
       "featured": false,
-      "bibtex": "@misc{weight-space-editing-survey,\n  title = {{Weight-Space Editing: A Short State-of-the-Art Survey}},\n  author = {Zhibin Zhou and Xiaoyan Hu and Ziming Zou and Yunlong Li and Lu Jiang and Pengfei Wang and Pengyang Wang and Dongjie Wang and Wei Fan and Hui Xiong and Yanjie Fu},\n  year = {2026},\n  date = {2026-12-01},\n  url = {https://www.preprints.org/manuscript/202612.0047/v2},\n  doi = {10.20944/preprints202612.0047.v2}\n}\n"
+      "bibtex": "@misc{weight-space-editing-survey,\n  title = {{Weight-Space Editing with Reasoning LLMs: A Lower-Cost Alternative to Retraining from Scratch?}},\n  author = {Zhibin Zhou and Xiaoyan Hu and Ziming Zou and Yunlong Li and Lu Jiang and Pengfei Wang and Pengyang Wang and Dongjie Wang and Wei Fan and Hui Xiong and Yanjie Fu},\n  year = {2026},\n  date = {2026-12-01},\n  version = {3},\n  url = {https://www.preprints.org/manuscript/202612.0047/v3},\n  doi = {10.20944/preprints202612.0047.v3}\n}\n"
     },
     {
       "id": "superdynamics",
@@ -7909,7 +7909,7 @@
       ],
       "date": "2026-12-24",
       "kind": "paper",
-      "venue": "DSBA Lab, Seoul National University",
+      "venue": "arXiv",
       "mechanisms": [
         "reasoning",
         "optimization"
@@ -7928,13 +7928,28 @@
       },
       "links": [
         {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.41035"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.41035v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/DSBA-Lab/WSP4VLA"
+        },
+        {
           "label": "Project",
           "kind": "project",
           "url": "https://dsba-lab.github.io/WSP4VLA/"
         }
       ],
       "featured": false,
-      "bibtex": "@misc{wspvla,\n  title = {{WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models}},\n  author = {Kim, Hankyeol and Park, Jinwoo and Lee, Woojun and Park, Jaeik and Kang, Pilsung},\n  year = {2026},\n  date = {2026-12-24},\n  howpublished = {DSBA Lab, Seoul National University},\n  url = {https://dsba-lab.github.io/WSP4VLA/}\n}\n"
+      "bibtex": "@misc{wspvla,\n  title = {{WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models}},\n  author = {Kim, Hankyeol and Park, Jinwoo and Lee, Woojun and Park, Jaeik and Kang, Pilsung},\n  year = {2026},\n  date = {2026-12-24},\n  eprint = {2612.41035},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.41035}\n}\n"
     },
     {
       "id": "seal",
@@ -8558,6 +8573,641 @@
       ],
       "featured": false,
       "bibtex": "@misc{fastwsp,\n  title = {{fastwsp}},\n  author = {Styk, Peter},\n  year = {2026},\n  date = {2026-12-10},\n  howpublished = {GitHub},\n  url = {https://github.com/FastWSP/fastwsp}\n}\n"
+    },
+    {
+      "id": "lorahub",
+      "title": "LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition",
+      "authors": [
+        "Chengsong Huang",
+        "Qian Liu",
+        "Bill Yuchen Lin",
+        "Tianyu Pang",
+        "Chao Du",
+        "Min Lin"
+      ],
+      "date": "2023-07-25",
+      "kind": "paper",
+      "venue": "COLM 2024",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "LoraHub combines existing LoRA adapters for a new task.",
+        "construction": "It samples 20 adapters trained on other tasks.",
+        "training": "Five examples guide a search for mixing coefficients without gradients.",
+        "execution": "FLAN-T5 runs the combined adapter without repeating the examples."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://proceedings.colm.cc/paper_files/paper/2024/hash/de0e668df3fe63ec89e5a7e68f3d350f-Abstract-Conference.html"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://proceedings.colm.cc/paper_files/paper/2024/file/de0e668df3fe63ec89e5a7e68f3d350f-Paper-Conference.pdf"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/sail-sg/lorahub"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{lorahub,\n  title = {{LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition}},\n  author = {Huang, Chengsong and Liu, Qian and Lin, Bill Yuchen and Pang, Tianyu and Du, Chao and Lin, Min},\n  year = {2024},\n  booktitle = {First Conference on Language Modeling},\n  url = {https://proceedings.colm.cc/paper_files/paper/2024/hash/de0e668df3fe63ec89e5a7e68f3d350f-Abstract-Conference.html}\n}\n"
+    },
+    {
+      "id": "continual-hypernetworks",
+      "title": "Continual learning with hypernetworks",
+      "authors": [
+        "Johannes von Oswald",
+        "Christian Henning",
+        "Benjamin F. Grewe",
+        "João Sacramento"
+      ],
+      "date": "2019-06-03",
+      "kind": "paper",
+      "venue": "ICLR 2020",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "One hypernetwork generates a classifier for each task.",
+        "construction": "A learned vector identifies the task.",
+        "training": "Training penalizes changes to the weights generated for earlier tasks.",
+        "execution": "Selecting an earlier vector recreates the corresponding classifier."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/1906.00695"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://arxiv.org/pdf/1906.00695"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/chrhenning/hypercl"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{continual-hypernetworks,\n  title = {{Continual learning with hypernetworks}},\n  author = {von Oswald, Johannes and Henning, Christian and Grewe, Benjamin F. and Sacramento, João},\n  year = {2020},\n  booktitle = {International Conference on Learning Representations},\n  url = {https://arxiv.org/abs/1906.00695}\n}\n"
+    },
+    {
+      "id": "vision-weight-reasoning",
+      "title": "Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models",
+      "authors": [
+        "Moritz Grävinghoff",
+        "Aron Asefaw",
+        "Tobias Ettling",
+        "Konstantinos Tzevelekakis",
+        "Léo Meynent",
+        "Damian Falk",
+        "Rico Städeli",
+        "Boris Knyazev",
+        "Damian Borth"
+      ],
+      "date": "2026-12-08",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "reasoning"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "GPT-6 Astra wrote all 2,464 weights of a digit classifier.",
+        "construction": "The prompt specified the architecture and included no images.",
+        "training": "The model revised the weights using feedback on 10,000 training images.",
+        "execution": "After one revision, MNIST test accuracy rose from 43% to 51%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.13259"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://arxiv.org/pdf/2612.13259"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{vision-weight-reasoning,\n  title = {{Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models}},\n  author = {Grävinghoff, Moritz and Asefaw, Aron and Ettling, Tobias and Tzevelekakis, Konstantinos and Meynent, Léo and Falk, Damian and Städeli, Rico and Knyazev, Boris and Borth, Damian},\n  year = {2026},\n  eprint = {2612.13259},\n  archivePrefix = {arXiv},\n  date = {2026-12-08},\n  url = {https://arxiv.org/abs/2612.13259}\n}\n"
+    },
+    {
+      "id": "profile-to-peft",
+      "title": "Instant Personalized Large Language Model Adaptation via Hypernetwork",
+      "authors": [
+        "Zhaoxuan Tan",
+        "Zixuan Zhang",
+        "Haoyang Wen",
+        "Zheng Li",
+        "Rongzhi Zhang",
+        "Pei Chen",
+        "Fengran Mo",
+        "Zheyuan Liu",
+        "Qingkai Zeng",
+        "Qingyu Yin",
+        "Meng Jiang"
+      ],
+      "date": "2025-10-18",
+      "kind": "paper",
+      "venue": "ACL 2026",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "Profile-to-PEFT turns a user profile into a LoRA adapter.",
+        "construction": "The profile summarizes past interactions and includes relevant examples.",
+        "training": "The generator learns to predict each user’s later responses.",
+        "execution": "Generating an adapter took 0.57 seconds per user, compared with 20.44 seconds to train one."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://aclanthology.org/2026.acl-long.1081/"
+        },
+        {
+          "label": "PDF",
+          "kind": "source",
+          "url": "https://aclanthology.org/2026.acl-long.1081.pdf"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/TamSiuhin/P2P"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@inproceedings{profile-to-peft,\n  title = {{Instant Personalized Large Language Model Adaptation via Hypernetwork}},\n  author = {Tan, Zhaoxuan and Zhang, Zixuan and Wen, Haoyang and Li, Zheng and Zhang, Rongzhi and Chen, Pei and Mo, Fengran and Liu, Zheyuan and Zeng, Qingkai and Yin, Qingyu and Jiang, Meng},\n  year = {2026},\n  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  doi = {10.18653/v1/2026.acl-long.1081},\n  pages = {23557--23580},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2026.acl-long.1081/}\n}\n"
+    },
+    {
+      "id": "multilingual-wsp-decomposition",
+      "title": "Decomposing Weight-Space Programming of a Multilingual LLM",
+      "authors": [
+        "J. de Curtò",
+        "I. de Zarzà"
+      ],
+      "venue": "Zenodo preprint",
+      "kind": "paper",
+      "bibtex": "@misc{multilingual-wsp-decomposition,\n  title = {{Decomposing Weight-Space Programming of a Multilingual LLM}},\n  author = {de Curtò, J. and de Zarzà, I.},\n  year = {2026},\n  howpublished = {Zenodo preprint},\n  doi = {10.5281/zenodo.25586008},\n  date = {2026-12-24},\n  url = {https://zenodo.org/records/25586008}\n}\n",
+      "date": "2026-12-24",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network",
+        "adapter"
+      ],
+      "en": {
+        "summary": "On 1,248 prompts in 13 languages, a prompt edit raised Qwen3-8B accuracy by 6.4 percentage points.",
+        "construction": "The new instruction says to write null for missing facts.",
+        "training": "The experiment allowed agents to edit up to eight tensors using pretrained adapters.",
+        "execution": "With that instruction, Claude’s edit added zero points and Kimi’s added three."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://zenodo.org/records/25586008",
+          "kind": "paper"
+        },
+        {
+          "label": "PDF",
+          "url": "https://zenodo.org/records/25586008/files/WSPdecomposition_deCurto_and_deZarza.pdf?download=1",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/drdecurto/wsp-decomposition",
+          "kind": "code"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "drag-and-drop-llms",
+      "title": "Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights",
+      "authors": [
+        "Zhiyuan Liang",
+        "Dongwen Tang",
+        "Yuhao Zhou",
+        "Xuanlei Zhao",
+        "Mingjia Shi",
+        "Wangbo Zhao",
+        "Zekai Li",
+        "Peihao Wang",
+        "Konstantin Schürholt",
+        "Damian Borth",
+        "Michael M. Bronstein",
+        "Yang You",
+        "Zhangyang Wang",
+        "Kai Wang"
+      ],
+      "venue": "NeurIPS 2025",
+      "kind": "paper",
+      "bibtex": "@inproceedings{drag-and-drop-llms,\n  title = {{Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights}},\n  author = {Liang, Zhiyuan and Tang, Dongwen and Zhou, Yuhao and Zhao, Xuanlei and Shi, Mingjia and Zhao, Wangbo and Li, Zekai and Wang, Peihao and Schürholt, Konstantin and Borth, Damian and Bronstein, Michael M. and You, Yang and Wang, Zhangyang and Wang, Kai},\n  year = {2025},\n  booktitle = {Advances in Neural Information Processing Systems},\n  volume = {38},\n  pages = {153258--153283},\n  publisher = {Curran Associates, Inc.},\n  doi = {10.52202/085713-5126},\n  url = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/e15b6539e6d61aab5dee4593222ba40e-Abstract-Conference.html}\n}\n",
+      "date": "2025-06-19",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "DnD generates a LoRA adapter from a batch of prompts.",
+        "construction": "A text encoder represents the prompts.",
+        "training": "A decoder learns to reconstruct adapters trained on the same tasks.",
+        "execution": "On ARC-Easy, Qwen2.5-0.5B scored 68.6% with DnD. The training adapters averaged 37.5%."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e15b6539e6d61aab5dee4593222ba40e-Abstract-Conference.html",
+          "kind": "paper"
+        },
+        {
+          "label": "PDF",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e15b6539e6d61aab5dee4593222ba40e-Paper-Conference.pdf",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/jerryliang24/Drag-and-Drop-LLMs",
+          "kind": "code"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "hyperformer",
+      "title": "Parameter-efficient Multi-task Fine-tuning for Transformers via Shared Hypernetworks",
+      "authors": [
+        "Rabeeh Karimi Mahabadi",
+        "Sebastian Ruder",
+        "Mostafa Dehghani",
+        "James Henderson"
+      ],
+      "venue": "ACL-IJCNLP 2021",
+      "kind": "paper",
+      "bibtex": "@inproceedings{hyperformer,\n  title = {{Parameter-efficient Multi-task Fine-tuning for Transformers via Shared Hypernetworks}},\n  author = {Karimi Mahabadi, Rabeeh and Ruder, Sebastian and Dehghani, Mostafa and Henderson, James},\n  year = {2021},\n  booktitle = {Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)},\n  pages = {565--576},\n  publisher = {Association for Computational Linguistics},\n  doi = {10.18653/v1/2021.acl-long.47},\n  url = {https://aclanthology.org/2021.acl-long.47/}\n}\n",
+      "date": "2021-06-08",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "HyperFormer++ generates different adapters for each task and layer.",
+        "construction": "It encodes the task, layer and adapter position.",
+        "training": "The tasks share a hypernetwork trained jointly with these embeddings.",
+        "execution": "On GLUE, T5-Base averaged 86.48 with HyperFormer++ and 84.88 with separate adapters."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://aclanthology.org/2021.acl-long.47/",
+          "kind": "paper"
+        },
+        {
+          "label": "PDF",
+          "url": "https://aclanthology.org/2021.acl-long.47.pdf",
+          "kind": "source"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/rabeehk/hyperformer",
+          "kind": "code"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "compile-c-to-networks",
+      "title": "Learning to Compile Programs to Neural Networks",
+      "authors": [
+        "Logan Weber",
+        "Jesse Michel",
+        "Alex Renda",
+        "Michael Carbin"
+      ],
+      "venue": "ICML 2024",
+      "kind": "paper",
+      "bibtex": "@inproceedings{compile-c-to-networks,\n  title = {{Learning to Compile Programs to Neural Networks}},\n  author = {Weber, Logan and Michel, Jesse and Renda, Alex and Carbin, Michael},\n  year = {2024},\n  booktitle = {Proceedings of the 41st International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {235},\n  pages = {52428--52471},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v235/weber24b.html}\n}\n",
+      "date": "2024-07-21",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "CompNet turns a C function into a neural network that approximates it.",
+        "construction": "A BERT encoder reads the code and a linear layer generates the weights.",
+        "training": "The compiler learns from the outputs of running C programs.",
+        "execution": "The generated network runs independently and can be fine-tuned with more examples."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://proceedings.mlr.press/v235/weber24b.html",
+          "kind": "paper"
+        },
+        {
+          "label": "PDF",
+          "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/weber24b/weber24b.pdf",
+          "kind": "source"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "lora",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": [
+        "Edward J. Hu",
+        "Yelong Shen",
+        "Phillip Wallis",
+        "Zeyuan Allen-Zhu",
+        "Yuanzhi Li",
+        "Shean Wang",
+        "Lu Wang",
+        "Weizhu Chen"
+      ],
+      "date": "2021-06-17",
+      "kind": "paper",
+      "venue": "ICLR 2022",
+      "mechanisms": [
+        "optimization"
+      ],
+      "operations": [
+        "edit"
+      ],
+      "artifacts": [
+        "adapter"
+      ],
+      "en": {
+        "summary": "LoRA adapts a frozen model to a new task.",
+        "construction": "Two small matrices multiply to form a low-rank update.",
+        "training": "Training adjusts both matrices on task examples.",
+        "execution": "At inference, the update can merge into the base weights."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2106.09685"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2106.09685v2"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/microsoft/LoRA"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{lora,\n  title = {{LoRA: Low-Rank Adaptation of Large Language Models}},\n  author = {Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu},\n  year = {2022},\n  howpublished = {ICLR 2022},\n  eprint = {2106.09685},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2106.09685}\n}\n"
+    },
+    {
+      "id": "netscribe",
+      "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+      "authors": [
+        "Wenzhen Li",
+        "Haojian Huang",
+        "Xiaofang Wu",
+        "Chenxu Zhang",
+        "Yunlong Jia",
+        "Weitao Ma",
+        "Xinjie Zhi",
+        "Peiwen Wu",
+        "Ming Li",
+        "Dongfu Yin"
+      ],
+      "date": "2026-12-23",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "trained"
+      ],
+      "operations": [
+        "generate"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "NetScribe writes a robot controller from an instruction and scene images.",
+        "construction": "A task-specific update changes a shared policy.",
+        "training": "The writer learns to predict the weights of expert controllers.",
+        "execution": "The controller reacts to each new frame without calling the writer again."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2612.40615"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2612.40615v1"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/primorLee/NetScribe"
+        },
+        {
+          "label": "Project",
+          "kind": "project",
+          "url": "https://primorlee.github.io/NetScribe/"
+        },
+        {
+          "label": "Model",
+          "kind": "model",
+          "url": "https://huggingface.co/wenqqqq/NetScribe"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{netscribe,\n  title = {{NetScribe: Learning to Write Robot Policy Networks from Expert Networks}},\n  author = {Li, Wenzhen and Huang, Haojian and Wu, Xiaofang and Zhang, Chenxu and Jia, Yunlong and Ma, Weitao and Zhi, Xinjie and Wu, Peiwen and Li, Ming and Yin, Dongfu},\n  year = {2026},\n  date = {2026-12-23},\n  howpublished = {arXiv},\n  eprint = {2612.40615},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.40615}\n}\n"
+    },
+    {
+      "id": "rethinking-wsp",
+      "title": "Rethinking Weight-Space Programming: Re-running the experiments with baselines and controls",
+      "authors": [
+        "Yiqun Zhang"
+      ],
+      "date": "2026-11-05",
+      "kind": "article",
+      "venue": "Independent technical report",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Zhang reran the MinAtar games from Sparks.",
+        "construction": "He tested the published networks against tuned PPO agents.",
+        "training": "He trained PPO for 500 million steps with five seeds.",
+        "execution": "In Seaquest, PPO scored 99.2–114.4 against Astra’s 53.1."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "kind": "source",
+          "url": "https://zhangyiqun018.github.io/rethinking-weight-space-programming/"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/zhangyiqun018/rethinking-weight-space-programming"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{rethinking-wsp,\n  title = {{Rethinking Weight-Space Programming: Re-running the experiments with baselines and controls}},\n  author = {Zhang, Yiqun},\n  year = {2026},\n  date = {2026-11-05},\n  howpublished = {Independent technical report},\n  url = {https://zhangyiqun018.github.io/rethinking-weight-space-programming/}\n}\n"
+    },
+    {
+      "id": "climate-emulator-edits",
+      "title": "Language-model agents map and edit the weights of climate emulators",
+      "authors": [
+        "Dmitrii Pantiukhin",
+        "Ivan Kuznetsov",
+        "Kacper Nowak",
+        "Boris Shapkin",
+        "Nikolay Koldunov"
+      ],
+      "date": "2026-11-30",
+      "kind": "paper",
+      "venue": "arXiv",
+      "mechanisms": [
+        "hybrid"
+      ],
+      "operations": [
+        "read",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Researchers used language agents to edit climate models.",
+        "construction": "They targeted the ocean decoder to reduce Arctic warming bias in DLESyM.",
+        "training": "They refit 12 tensors by least squares and adjusted two biases.",
+        "execution": "Global near-surface temperature error fell 35–38% in five multiyear runs."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "kind": "paper",
+          "url": "https://arxiv.org/abs/2611.41428"
+        },
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://arxiv.org/html/2611.41428v1"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{climate-emulator-edits,\n  title = {{Language-model agents map and edit the weights of climate emulators}},\n  author = {Pantiukhin, Dmitrii and Kuznetsov, Ivan and Nowak, Kacper and Shapkin, Boris and Koldunov, Nikolay},\n  year = {2026},\n  date = {2026-11-30},\n  howpublished = {arXiv},\n  eprint = {2611.41428},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2611.41428}\n}\n"
+    },
+    {
+      "id": "constrained-weight-repair",
+      "title": "Can Language Models Repair Neural-Network Weights from Numerical Values? A Controlled Negative Result",
+      "authors": [
+        "Anonymous authors"
+      ],
+      "date": "2026-11-07",
+      "kind": "paper",
+      "venue": "Extended abstract",
+      "mechanisms": [
+        "reasoning",
+        "optimization"
+      ],
+      "operations": [
+        "read",
+        "generate",
+        "edit"
+      ],
+      "artifacts": [
+        "network"
+      ],
+      "en": {
+        "summary": "Two LLMs rebuilt a recurrent network from labeled strings.",
+        "construction": "A second test limited edits to 48 of 321 parameters.",
+        "training": "The models saw weights and errors without running the network.",
+        "execution": "Each gained over 2.24 percentage points on one of five seeds."
+      },
+      "links": [
+        {
+          "label": "Full text",
+          "kind": "source",
+          "url": "https://github.com/hamley241/wsp-harness-public/blob/main/paper/main.tex"
+        },
+        {
+          "label": "Code",
+          "kind": "code",
+          "url": "https://github.com/hamley241/wsp-harness-public"
+        }
+      ],
+      "featured": false,
+      "bibtex": "@misc{constrained-weight-repair,\n  title = {{Can Language Models Repair Neural-Network Weights from Numerical Values? A Controlled Negative Result}},\n  author = {{Anonymous authors}},\n  year = {2026},\n  date = {2026-11-07},\n  howpublished = {Extended abstract},\n  url = {https://github.com/hamley241/wsp-harness-public}\n}\n"
     }
   ]
 }
